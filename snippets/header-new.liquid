@@ -1,0 +1,217 @@
+<header id="header" class="header-new">
+  <nav class="navbar" id="navbar">
+    {% comment %} <div class="navbar-backdrop" id="navbar-backdrop"><div class="inner"></div></div> {% endcomment %}
+    <div class="c-40">
+      <button class="hammy mobile-only" type="button" id="hammy">
+        <svg viewBox="0 0 24 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="24" height="2" fill="#1a1a1a"/>
+          <rect y="6" width="24" height="2" fill="#1a1a1a"/>
+          <rect y="12" width="12" height="2" fill="#1a1a1a"/>
+        </svg>
+      </button>
+      <a href="/" class="logo prefetch-critical" id="main-logo" aria-label="Home">
+        {% render 'global-logo' %}
+      </a>
+
+      <div class="primary-nav" id="primary-nav">
+        {% for link in linklists['new-nav-menu'].links %}
+          {% assign has_children = link.links.size %}
+          <div class="nav-item {% if has_children > 0 %} has-mega{% endif %}" data-nav-item>
+            <a
+              href="{{ link.url }}"
+              class="nav-link prefetch-critical{% if link.active %} active{% endif %}"
+              {% if has_children > 0 %}
+                data-mega-trigger
+              {% endif %}
+            >
+             <span>{{ link.title }}</span> 
+              {% if has_children > 0 %}
+                <span class="">
+                  <svg viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0.485352 3.54002H3.49535V0.460022H4.61535V3.54002H7.62535V4.66002H4.61535V7.74002H3.49535V4.66002H0.485352V3.54002Z" fill="#1A1A1A"/>
+                  </svg>
+                </span>
+              {% endif %}
+            </a>
+
+            {% if has_children > 0 %}
+              <div class="mega-menu" data-mega-panel>
+                <div class="mega-menu-inner">
+                  <div class="mega-columns">
+                    {% for col in link.links %}
+                      <div class="mega-col">
+                        <div class="mega-col-title">{{ col.title }}</div>
+                        <div class="mega-col-links">
+                          {% for sublink in col.links %}
+                            <a href="{{ sublink.url }}" class="mega-col-link">{{ sublink.title }}</a>
+                          {% endfor %}
+                        </div>
+                      </div>
+                    {% endfor %}
+                  </div>
+
+                  {% if settings.mega_menu_promo_image != blank %}
+                    <a href="{{ settings.mega_menu_promo_url | default: '#' }}" class="mega-promo">
+                      <div class="mega-promo-image">
+                        <img
+                          src="{{ settings.mega_menu_promo_image | image_url: width: 600 }}"
+                          srcset="{{ settings.mega_menu_promo_image | image_url: width: 600 }} 1x, {{ settings.mega_menu_promo_image | image_url: width: 1200 }} 2x"
+                          alt="{{ settings.mega_menu_promo_heading | escape }}"
+                          width="600"
+                          height="{{ 600 | divided_by: settings.mega_menu_promo_image.aspect_ratio }}"
+                          loading="lazy"
+                        >
+                      </div>
+                      <div class="mega-promo-text">
+                        <span class="mega-promo-label">
+                          {{- settings.mega_menu_promo_label | default: 'New Arrivals' -}}
+                        </span>
+                        <span class="mega-promo-heading">
+                          {{- settings.mega_menu_promo_heading | default: 'The Spring Edit 2026' -}}
+                        </span>
+                        <span class="mega-promo-cta">
+                          {{- settings.mega_menu_promo_cta | default: 'Shop the Edit' }} →</span
+                        >
+                      </div>
+                    </a>
+                  {% endif %}
+                </div>
+              </div>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+
+      <div class="secondary-links">
+        <a
+          class="account-link"
+          href="{% if customer %}{{ routes.account_url }}{% else %}{{ routes.account_login_url }}{% endif %}"
+          title="Account"
+          data-router-disabled
+        >
+          <svg viewBox="0 0 20 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="10" cy="6" r="5" stroke="#1A1A1A" stroke-width="1.6"/>
+            <path d="M1 21C1 16.0294 4.8 12 10 12C15.2 12 19 16.0294 19 21" stroke="#1A1A1A" stroke-width="1.6"/>
+          </svg>
+        </a>
+        <button
+          class="search expand-hitbox"
+          href="{{ routes.search_url }}"
+          aria-label="Open search"
+          id="search-trigger"
+        >
+          <svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 23">
+            <circle vector-effect="non-scaling-stroke" class="change-color" cx="9" cy="9" r="8" stroke="#1A1A1A" stroke-width="2"/>
+            <path vector-effect="non-scaling-stroke" class="change-color" d="M14.6074 15.8682L20.2643 21.525" stroke="#1A1A1A" stroke-width="2"/>
+          </svg>
+        </button>
+        <button aria-label="Cart trigger" type="button" class="mini-cart-trigger expand-hitbox" id="mini-cart-trigger">
+          <svg viewBox="0 0 18 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect vector-effect="non-scaling-stroke" class="change-color" x="1" y="6" width="16" height="16" stroke="#1A1A1A" stroke-width="2"/>
+            <path vector-effect="non-scaling-stroke" class="change-color" d="M13 9V1H5V9" stroke="#1A1A1A" stroke-width="2"/>
+          </svg>
+          <span class="cart-count">0</span>
+        </button>
+
+        {% comment %}
+          <button class="search expand-hitbox" aria-label="Open search" id="search-trigger">
+              <svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 23">
+                  <circle vector-effect="non-scaling-stroke" class="change-color" cx="9" cy="9" r="8" stroke="#1A1A1A" stroke-width="2"/>
+                  <path vector-effect="non-scaling-stroke" class="change-color" d="M14.6074 15.8682L20.2643 21.525" stroke="#1A1A1A" stroke-width="2"/>
+              </svg>
+          </button>
+          <button aria-label="Cart trigger" type="button" class="mini-cart-trigger expand-hitbox" id="mini-cart-trigger">
+              <svg viewBox="0 0 18 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect vector-effect="non-scaling-stroke" class="change-color" x="1" y="6" width="16" height="16" stroke="#1A1A1A" stroke-width="2"/>
+                  <path vector-effect="non-scaling-stroke" class="change-color" d="M13 9V1H5V9" stroke="#1A1A1A" stroke-width="2"/>
+              </svg>
+              <span class="cart-count">{{ cart.item_count }}</span>
+          </button>
+        {% endcomment %}
+      </div>
+    </div>
+  </nav>
+</header>
+
+<div class="mobile-menu mw" id="mobile-menu">
+  <div class="menu-bg"></div>
+  <div class="inner">
+    <div class="top">
+      {% for link in linklists['main-menu'].links %}
+        <a href="{{ link.url }}" class="item">{{ link.title }}</a>
+      {% endfor %}
+    </div>
+    <div class="bottom">
+      <a class="item contact-item-begin" href="mailto:{{ settings.pencil_bar_link_2 }}">
+        {{- settings.pencil_bar_link_2 -}}
+      </a>
+      <a class="item" href="tel:{{ settings.pencil_bar_link_1 }}">{{ settings.pencil_bar_link_1 }}</a>
+    </div>
+    <a
+      class="login item"
+      href="{% if customer %}{{ routes.account_url }}{% else %}{{ routes.account_login_url }}{% endif %}"
+      data-router-disabled
+      >Login</a
+    >
+  </div>
+</div>
+<div class="header-bg"></div>
+
+{% javascript %}
+document.addEventListener('DOMContentLoaded', function () {
+  var navItems = document.querySelectorAll('[data-nav-item].has-mega');
+  var CLOSE_DELAY = 200; // ms grace period
+
+  function closeAll(except) {
+    navItems.forEach(function (item) {
+      if (item !== except) {
+        item.classList.remove('mega-open');
+      }
+    });
+  }
+
+  navItems.forEach(function (item) {
+    var trigger = item.querySelector('[data-mega-trigger]');
+    var panel = item.querySelector('[data-mega-panel]'); // the WHOLE panel, not links inside it
+    var timer = null;
+
+    function openMenu() {
+      clearTimeout(timer);
+      closeAll(item);
+      item.classList.add('mega-open');
+    }
+
+    function scheduleClose() {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        item.classList.remove('mega-open');
+      }, CLOSE_DELAY);
+    }
+
+    // Bind to the item (trigger link) AND the panel container as a whole —
+    // not to mega-col-link, mega-col, or any inner element individually.
+    item.addEventListener('mouseenter', openMenu);
+    item.addEventListener('mouseleave', scheduleClose);
+
+    if (panel) {
+      panel.addEventListener('mouseenter', openMenu);
+      panel.addEventListener('mouseleave', scheduleClose);
+    }
+
+    if (trigger) {
+      trigger.addEventListener('click', function (e) {
+        var isOpen = item.classList.contains('mega-open');
+        e.preventDefault();
+        closeAll(item);
+        item.classList.toggle('mega-open', !isOpen);
+      });
+    }
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('[data-nav-item]')) {
+      closeAll();
+    }
+  });
+});
+{% endjavascript %}

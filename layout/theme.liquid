@@ -168,6 +168,7 @@
                 font-display: swap;
             }
         </style>
+        {{ 'navigation.css' | asset_url | stylesheet_tag }}
         {{ '_init.css' | asset_url | stylesheet_tag }}
     
         <script>
@@ -273,8 +274,9 @@
         <div id="global-mask" class="global-mask"></div>
         {% render "search-modal" %}
         {% render "mini-cart" %}
-        {% render "header" %}
-        <div id="header-backdrop"></div>
+        {% comment %} {% render "header" %} {% endcomment %}
+        {% render "header-new" %}
+        {% comment %} <div id="header-backdrop"></div> {% endcomment %}
         {% if template.name == "index" %}
             {% assign namespace = "home" %}
         {% elsif template.name == "page" %}
