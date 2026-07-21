@@ -1,0 +1,52 @@
+{%- unless product.metafields.custom.tech_specs == blank and product.metafields.custom.product_detail_drawers == blank -%}
+    <div class="c-40">
+        <div class="header">Details</div>
+        <div class="right">
+            <div class="drawer allow-click{% if product.metafields.custom.spec_link_one == blank and product.metafields.custom.spec_link_two == blank %} starts-open{% endif %}">
+                <div class="title">Product Specifications<span>+</span></div>
+                <div class="drawer-items">
+                    {%- unless product.metafields.custom.tech_specs == blank -%}
+                        <span class="scroll-to-trigger-wrapper">
+                            <button class="scroll-to-trigger btn">View Product Specs<span>↓</span></button>
+                        </span>
+                    {%- endunless -%}
+                    {%- if product.metafields.custom.spec_link_one != blank or product.metafields.custom.spec_link_two != blank -%}
+                        <div class="btn-wrapper">
+                            {%- if product.metafields.custom.spec_link_one != blank -%}
+                                <a class="download-link" href="{{ product.metafields.custom.spec_link_one.value.url }}" target="_blank">Download {{ product.metafields.custom.spec_link_one.value.text }}</a>
+                            {%- endif -%}
+                            {%- if product.metafields.custom.spec_link_two != blank -%}
+                                <a class="download-link" href="{{ product.metafields.custom.spec_link_two.value.url }}" target="_blank">Download {{ product.metafields.custom.spec_link_two.value.text }}</a>
+                            {%- endif -%}
+                        </div>
+                    {%- endif -%}
+                </div>
+            </div>
+
+            {% if product.metafields.custom.product_detail_drawers != blank %}
+                {% assign details = product.metafields.custom.product_detail_drawers.value %}
+                {% for details in details %}
+                    <div class="drawer">
+                        <div class="title">{{ details.header.value }}<span>+</span></div>
+                        <div class="drawer-items">
+                            <div class="rich-text">{{ details.rich_text | metafield_tag }}</div>
+                        </div>
+                    </div>
+                {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+{%- endunless -%}
+
+{% schema %}
+  {
+    "name": "PDP Details",
+    "tag": "section",
+    "class": "pdp-details title-drawers mw",
+    "presets": [
+        {
+            "name": "PDP Details"
+        }
+    ]
+  }
+{% endschema %}

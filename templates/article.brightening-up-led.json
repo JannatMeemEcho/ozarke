@@ -1,0 +1,118 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_4XA4YB": {
+      "type": "article-hero",
+      "settings": {
+        "intro_text": "In recent years, LED (Light Emitting Diode) technology has revolutionized the lighting industry, offering a range of benefits that traditional incandescent and fluorescent lights simply can't match. From energy efficiency to longevity, LED lights have become the go-to choice for residential, commercial, and industrial lighting solutions. Let's delve into some of the key advantages of LED lights and why they are illuminating the way forward."
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong> Energy Efficiency<\/strong><\/p><p>One of the most significant benefits of LED lights is their energy efficiency. Unlike traditional lighting options that waste a lot of energy in the form of heat, LED lights convert the majority of the energy they consume into light. This means they require less electricity to produce the same amount of brightness, resulting in lower energy bills and reduced carbon emissions. In fact, LED lights are estimated to be up to 80% more energy-efficient than traditional lighting sources, making them an eco-friendly choice for conscientious consumers.<\/p>"
+          }
+        },
+        "richtext_efjXQ4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Longevity<\/strong><\/p><p>LED lights are built to last. Thanks to their solid-state construction and durable materials, LED bulbs have an impressive lifespan that far exceeds that of traditional incandescent and fluorescent lights. While incandescent bulbs typically last around 1,000 hours and fluorescent bulbs around 8,000 hours, LED lights can last anywhere from 25,000 to 50,000 hours or more. This means fewer replacements are needed, resulting in cost savings and less waste.<\/p>"
+          }
+        },
+        "richtext_h8AGVa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Durability<\/strong><\/p><p>LED lights are incredibly durable and resilient to shocks, vibrations, and external impacts. Unlike fragile incandescent and fluorescent bulbs, which can break easily if dropped or bumped, LED lights are made from sturdy materials that can withstand rough handling. This makes them ideal for use in rugged environments such as construction sites, <a href=\"https:\/\/ozarke.com\/collections\/outdoor-lighting\" title=\"outdoor lighting fixtures\"><strong>outdoor lighting fixtures<\/strong><\/a>, and automotive applications.<\/p>"
+          }
+        },
+        "richtext_mJBt9F": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Instant Lighting<\/strong><\/p><p>Say goodbye to waiting for lights to warm up. LED lights illuminate instantly with full brightness as soon as they are switched on, unlike some traditional bulbs that can take a few seconds or minutes to reach their full output. This instant lighting feature is not only convenient but also enhances safety and security in environments where quick illumination is essential.<\/p>"
+          }
+        },
+        "richtext_aP4pd8": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Design Flexibility<\/strong><\/p><p>LED technology offers unparalleled design flexibility, allowing for a wide range of shapes, sizes, colors, and brightness levels. From tiny LED chips used in electronics to large-scale LED panels used in architectural lighting, the versatility of LED lights enables innovative and creative lighting solutions for any application. Whether you're looking for sleek recessed lighting, <a href=\"https:\/\/ozarke.com\/collections\/wall-lighting\" title=\"decorative accent lighting\"><strong>decorative accent lighting<\/strong><\/a>, or customizable LED displays, there's a perfect LED solution to suit your needs.<\/p>"
+          }
+        },
+        "richtext_rKmQi4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Environmentally Friendly<\/strong><\/p><p>In addition to their energy efficiency, LED lights are also environmentally friendly in other ways. Unlike fluorescent lights, which contain harmful mercury that can be released into the environment if broken, LED lights are mercury-free and pose no threat to human health or the ecosystem. Furthermore, LED lights are fully recyclable, making them a sustainable choice for conscientious consumers looking to reduce their environmental footprint.<\/p>"
+          }
+        },
+        "richtext_gE8Be6": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>In conclusion, the benefits of LED lights are clear: they are energy-efficient, long-lasting, durable, instantly illuminating, versatile in design, and environmentally friendly. Whether you're looking to save money on energy bills, reduce maintenance costs, or simply brighten up your space with eco-friendly lighting, LED lights are the ideal choice for modern lighting solutions.<\/p><p>So why wait? Make the switch to LED lights today and experience the bright future of lighting technology!<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "richtext_efjXQ4",
+        "richtext_h8AGVa",
+        "richtext_mJBt9F",
+        "richtext_aP4pd8",
+        "richtext_rKmQi4",
+        "richtext_gE8Be6"
+      ],
+      "settings": {
+        "cta_text": "Shop Lightning",
+        "cta_link": "shopify:\/\/collections\/lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_4XA4YB",
+    "article-body",
+    "our-promise"
+  ]
+}

@@ -1,0 +1,110 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "blog-parent-main": {
+      "type": "blog-parent-main",
+      "settings": {
+        "header": "",
+        "hero_image": "shopify://shop_images/Lorna12in_LifestyleImage_Outdoor.png"
+      }
+    },
+    "article_body_LtXtJm": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_9tiQNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>Why Choosing the Right Outdoor Lighting Matters</strong></h2><p>Outdoor lighting is no longer just about safety. In 2025, modern homeowners see lighting as a design feature, one that sets the mood, enhances curb appeal, and reflects personal style. The right fixtures combine form, function, and innovation to create spaces that are as beautiful as they are practical.</p><p>If you’re looking for lights that align with a modern aesthetic, this guide covers the top outdoor lighting styles and products that stand out in 2025.</p><p>For a complete overview of lighting styles and placement, see our<a href=\"https://ozarke.com/blogs/our-blog/complete-guide-outdoor-lighting\"> <em><strong>Complete Guide to Outdoor Lighting</strong></em></a><em><strong>.</strong></em></p><p></p><h2><strong>1. Minimalist Linear Wall Lamps</strong></h2><p>Minimalist fixtures remain a top choice for modern homes. Their clean lines and subtle finishes add sophistication without overwhelming your exterior.</p><ul><li><br/>Top Pick:<a href=\"https://ozarke.com/products/new-outdoor-minimalist-linear-wall-lamp-led-atmosphere\"> <em>New Outdoor Minimalist Linear Wall Lamp</em></a><br/></li><li><br/>Why It Works: Blends seamlessly with contemporary architecture, delivering focused yet ambient light.<br/><br/></li></ul><h2><strong>2. Solar-Powered Fixtures</strong></h2><p>Solar outdoor lights have moved from “budget option” to mainstream modern design. They’re eco-conscious, cost-efficient, and easy to install.</p><ul><li><br/>Top Pick:<a href=\"https://ozarke.com/products/immense-solar-outdoor-minimalist-linear-wall-lamp-led-atmosphere-lighting-ip65\"><em> Immense Solar Outdoor Lamp</em></a><br/></li><li><br/>Why It Works: No wiring required, weather-resistant, and provides reliable brightness year-round.<br/><br/><br/></li></ul><h2><strong>3. Smart Outdoor Wall Lights</strong></h2><p>Smart lighting brings convenience and flexibility. Controlled by apps or voice assistants, these fixtures let you adjust brightness and color instantly.</p><ul><li><br/>Top Pick:<a href=\"https://ozarke.com/products/svelte-smart-outdoor-wall-lamp\"> <em>Svelte Smart Outdoor Wall Lamp</em></a><br/></li><li><br/>Why It Works: Programmable schedules, RGB settings for ambiance, and compatibility with Alexa & Google Home.<br/><br/><br/></li></ul><h2><strong>4. Statement Fixtures for Curb Appeal</strong></h2><p>Sometimes, bigger is better. Large sconces, bold pendants, or creative shapes act as focal points, elevating your home’s curb appeal while serving practical lighting needs.</p><ul><li><br/>Top Pick: Explore the<a href=\"https://ozarke.com/collections/wall-lighting\"> <em>Wall Lighting Collection</em></a><em> </em>for unique designs that double as art pieces.<br/><br/></li></ul><h2><strong>5. Affordable Options That Look High-End</strong></h2><p>Modern doesn’t have to mean expensive. Inexpensive lighting solutions now offer sleek finishes, durable materials, and efficient LED technology.</p><ul><li><br/>Top Pick:<a href=\"https://ozarke.com/blogs/our-blog/inexpensive-outdoor-lighting-modern\"> <em>Inexpensive Outdoor Lighting Collection</em></a><br/><br/></li><li><br/>Why It Works: Budget-friendly, yet still stylish and long-lasting.<br/><br/></li></ul><h2><strong>Quick Tips for Modern Outdoor Lighting</strong></h2><ul><li><br/>Stick to LED or solar for sustainability and energy efficiency.<br/><br/><br/></li><li><br/>Choose warm white (2700–3000K) for ambiance, cool white for security.<br/><br/><br/></li><li><br/>Keep designs consistent across fixtures to maintain a cohesive look.<br/><br/><br/></li><li><br/>Layer different lighting types: pathway + wall sconces + accents.<br/><br/><br/></li></ul><p>For more placement ideas, check out<a href=\"https://ozarke.com/blogs/our-blog/backyard-lighting-ideas\"><em> Backyard Lighting Ideas to Transform Your Space</em></a><em>.</em></p><h2><strong>FAQs About Modern Outdoor Lighting</strong></h2><p>Q: What outdoor lights are most popular in 2025?<br/> Minimalist wall lamps, smart lights, and solar-powered fixtures lead the trend.</p><p>Q: Can modern outdoor lights be inexpensive?<br/> Yes. Affordable fixtures now offer modern finishes, LED efficiency, and durability.</p><p>Q: Do smart outdoor lights need special wiring?<br/> Most connect to standard wiring but can also be solar-powered or rechargeable for flexibility.</p><h2>Final Takeaway</h2><p>Modern outdoor lighting in 2025 is about simplicity, technology, and style. Whether you prefer a sleek wall lamp, an eco-friendly solar solution, or a bold statement fixture, the right choice will elevate your home’s exterior.</p><p>Browse our<a href=\"https://ozarke.com/collections/outdoor-lighting\"> <em>Outdoor Lighting Collection</em></a><em> </em>today and shop customer favorites like:</p><ul><li><a href=\"https://ozarke.com/products/new-outdoor-minimalist-linear-wall-lamp-led-atmosphere\"><em>New Outdoor Minimalist Linear Wall Lamp</em></a><br/></li><li><a href=\"https://ozarke.com/products/immense-solar-outdoor-minimalist-linear-wall-lamp-led-atmosphere-lighting-ip65\"><em>Immense Solar Outdoor Lamp</em></a><br/></li><li><a href=\"https://ozarke.com/products/svelte-smart-outdoor-wall-lamp\"><em>Svelte Smart Outdoor Wall Lamp</em></a><br/></li></ul><p> </p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_9tiQNa"
+      ],
+      "name": "Article Body",
+      "settings": {
+        "cta_text": "Why Choosing the Right Outdoor Lighting Matters",
+        "cta_link": ""
+      }
+    },
+    "three_small_article_Vkh4wg": {
+      "type": "three-small-article",
+      "blocks": {
+        "articles_8Gf7iB": {
+          "type": "articles",
+          "settings": {
+            "article": "our-blog/inexpensive-outdoor-lighting-modern"
+          }
+        },
+        "articles_NVzPRr": {
+          "type": "articles",
+          "settings": {
+            "article": "our-blog/complete-guide-outdoor-lighting"
+          }
+        },
+        "articles_j4gfLK": {
+          "type": "articles",
+          "settings": {
+            "article": "our-blog/best-outdoor-lighting-modern-homes-2025"
+          }
+        }
+      },
+      "block_order": [
+        "articles_8Gf7iB",
+        "articles_NVzPRr",
+        "articles_j4gfLK"
+      ],
+      "settings": {
+        "empty": "4"
+      }
+    },
+    "our_promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_fheC9W": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_xHMm3Y": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_bm6BTR": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_fheC9W",
+        "bottom_text_xHMm3Y",
+        "bottom_text_bm6BTR"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "blog-parent-main",
+    "article_body_LtXtJm",
+    "three_small_article_Vkh4wg",
+    "our_promise"
+  ]
+}

@@ -1,0 +1,37 @@
+<div class="global-backdrop" id="global-backdrop"></div>
+<aside class="mini-cart" id="mini-cart" style="--borderColor: rgb(239, 239, 239)">
+    <div class="wrapper">
+        <div class="backdrop"></div>
+        <span class="cart-cover"></span>
+        <div class="head fade-el">
+            <div class="head-inner">
+                <div class="title">Cart <span>(<span class="cart-count" id="cart-count">0</span>)</span></div>
+                <button aria-label="Close mini cart" type="button" class="close expand-hitbox">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M2.0493 0.636245L0.635088 2.05046L5.58484 7.00021L0.635294 11.9497L2.04951 13.364L6.99905 8.41442L11.9488 13.3642L13.363 11.95L8.41326 7.00021L13.3632 2.05025L11.949 0.63604L6.99905 5.58599L2.0493 0.636245Z" fill="#1A1A1A"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div class="content">
+            <div class="items" id="products-wrapper">
+
+            </div>
+            <p class="no-items fade-el" id="empty-wrapper">Your cart is currently empty.</p>
+        </div>
+        <div class="bottom fade-el">
+            <div class="checkout">
+                <div class="price-wrapper">
+                    <span>Subtotal</span>
+                    <span id="mini-cart-total">$0.00</span>
+                </div>
+                <form action="/cart" method="post" class="checkout-btn">
+                    <button class="btn blue submit" id="checkout-btn" name="checkout">
+                        Checkout
+                        {% comment %}<span>Going to checkout...</span>{% endcomment %}
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</aside>

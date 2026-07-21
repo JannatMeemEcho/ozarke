@@ -1,0 +1,27 @@
+<img class="preload-critical" {% if section.settings.hero_image_image.alt %} alt="{{ section.settings.hero_image.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.hero_image | image_url: width: 1800 }}" data-preload-mobile="https:{{ section.settings.hero_image | image_url: width: 500 }}">
+<div class="inner">
+    <div class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 27 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.695 0h3.342v9.335l6.602-6.601 2.363 2.362-6.6 6.6h9.332v3.342H17.4l6.6 6.6L21.636 24l-7.807-7.808c.76-1.883 2.463-2.825 5.108-2.825-3.713 0-5.57-1.857-5.57-5.57 0 3.713-1.856 5.57-5.569 5.57 2.644 0 4.347.941 5.108 2.824L5.098 24l-2.363-2.363 6.6-6.6H0v-3.341h9.333l-6.6-6.6 2.364-2.362 6.598 6.598V0Z" fill="#1A1A1A"/></svg></div>
+    <h1>{{ section.settings.header }}</h1>
+</div>
+
+
+
+{% schema %}
+{
+  "name": "Blog Parent Hero",
+  "tag": "section",
+  "class": "blog-parent-hero no-blend-dist mw",
+  "settings": [
+    {
+        "id": "header",
+        "type": "text",
+        "label": "Header"
+    },
+    {
+        "id": "hero_image",
+        "type": "image_picker",
+        "label": "Hero Image"
+    }
+  ]
+}
+{% endschema %}

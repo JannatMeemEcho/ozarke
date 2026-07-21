@@ -1,0 +1,61 @@
+<div class="collection-grid c-60">
+    <div class="grid mw">
+        {% paginate search.results by 1000 %}
+            {% assign resultsCount = search.results | size %}
+            {% if resultsCount > 0 %}
+                {% for item in search.results %}
+                    {%- if item.object_type == 'product' -%}
+                        {% assign product = item %}
+                        {% unless product.available %}{% continue %}{% endunless %}
+
+                    {%- endif -%}
+                {% endfor %}
+            {% else %}
+                <div class="collection-empty">
+                    <div>{{ 'collections.general.no_matches' | t }}</div>
+                    {% comment %}<a data-clear="true">{{ 'filters.clear_filters' | t }}</a>{% endcomment %}
+                </div>
+            {% endif %}
+        {% endpaginate %}
+        {% for thisProduct in collection.products %}
+            {%- assign hide_from_search = thisProduct.metafields.custom.hide_from_search -%}
+            {%- if hide_from_search != true -%}
+                {% render 'product-card', cardProduct: thisProduct %}
+            {%- endif -%}
+        {% endfor %}
+        <div class="product-card dummy"></div>
+        <div class="product-card dummy"></div>
+    </div>
+</div>
+
+{% schema %}
+{
+  "name": "Search main section",
+  "class": "collection-wrapper mw",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Sidebar"
+    },
+    {
+      "id": "show_filter",
+      "type": "checkbox",
+      "label": "t:sections.main_collection_grid.settings.show_filter.label",
+      "default": true,
+      "info": "t:sections.main_collection_grid.settings.show_filter.info"
+    },
+    {
+      "id": "show_sort",
+      "type": "checkbox",
+      "label": "t:sections.main_collection_grid.settings.show_sort.label",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "t:sections.main_collection_grid.settings.header_grid.content"
+    }
+  ]
+}
+{% endschema %}
+
+

@@ -1,0 +1,104 @@
+{% assign variantPics = "0,1 || 4,5 || 6,7 || 8,9 || 10,11 || 12,13 || 14,15 || 16,17 || 18,19 || 20,21" | split: " || " %}
+<div class="slider no-drag-free no-loop-mobile">
+    <div class="slides">
+        <div class="inner">
+            {% for image in product.images %}
+                <div class="slide">
+                    <img class="preload-critical"{% if image.alt %} alt="{{ image.alt }}"{% endif %} data-preload-desktop="https:{{ image | image_url }}" data-preload-mobile="https:{{ image | image_url }}">
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+<div class="sticky-wrapper">
+    <div class="buy-bar c-40">
+        <div class="">Add to Cart - {{ product.first_available_variant.price | money | strip_html }}</div>
+        <div class="hover-state">
+            <div class="product-name">{{ product.title }}
+                {% comment %}<button><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 22 20"><path d="M2.639 10.214C1.63 9.218 1 7.862 1 6.359 1 3.4 3.4 1 6.36 1a5.34 5.34 0 0 1 3.847 1.631l.707.73.022-.022.022.022.707-.73a5.359 5.359 0 1 1 7.576 7.575l-.007.008-.007.007-8.289 8.357-.377-.382c-.666-.676-1.579-1.6-2.562-2.594a875.253 875.253 0 0 0-5.36-5.388Zm0 0-.703.711.703-.711Z" stroke="#EFEFEF" stroke-width="2"/></svg></button>{% endcomment %}
+            </div>
+            <div class="sku">SKU: {{ product.id }}</div>
+            <div class="price-wrapper">
+                <span>{{ product.first_available_variant.price | money | strip_html }}</span>
+                <div class="compare-at-price">{% if product.first_available_variant.compare_at_price != blank %}{{ product.first_available_variant.compare_at_price | money | strip_html }}{% endif %}</div>
+            </div>
+            <div class="text-wrapper">
+                <div class="shipping"><span>{{ section.settings.shipping }}</span></div>
+                <div class="payment"><span>{{ section.settings.payment }}</span></div>
+            </div>
+            <div class="bottom">
+                <div class="all-options">
+                    {% if product.has_only_default_variant == false %}
+                        {% for option in product.options_with_values %}
+                        <div class="option-group">
+                            <p class="option-name">{{ option.name }}:</p>
+                            <div class="drawer replace-label">
+                                <button type="button" class="label">
+                                    <span class="current-label">Selection</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 9 6"><path fill-rule="evenodd" clip-rule="evenodd" d="m1.121.95-.707.707L3.95 5.192l.707.707.707-.707 3.535-3.535L8.192.95 4.657 4.485 1.12.95Z" fill="#1A1A1A"/></svg>
+                                </button>
+                                <div class="drawer-items">
+                                    {% for value in option.values %}
+                                        {% if forloop.first %}
+                                            <button class="option active" data-value="{{ value }}">{{ value }}</button>
+                                        {% else %}
+                                            <button class="option" data-value="{{ value }}">{{ value }}</button>
+                                        {% endif %}
+                                    {%- endfor %}
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    {% endif %}
+                </div>
+                <div class="left">
+                    <form class="atc-form">
+                        <div class="btn not-hover quantity increment-wrapper">
+                            <button type="button" class="decrease">–</button>
+                            <div class="count">1</div>
+                            <button type="button" class="increase">+</button>
+                        </div>
+                        <button class="btn add-to-cart{% unless product.available %} disabled{% endunless %}"
+                                data-id="{{ product.first_available_variant.id }}"
+                                data-variants="{% for variant in product.variants %}{% if forloop.last == true %}{{ variant.id }}||{{ variant.title }}||{{ variant.price }}||{% if variant.compare_at_price != blank %}{{ variant.compare_at_price }}{% else %}false{% endif %}||{{ variant.available }}{% else %}{{ variant.id }}||{{ variant.title }}||{{ variant.price }}||{% if variant.compare_at_price != blank %}{{ variant.compare_at_price }}{% else %}false{% endif %}||||{{ variant.available }}|||{% endif %}{% endfor %}"
+                                type="submit">
+                            <div class="in-stock">Add To Cart</div>
+                            <div class="out-of-stock">Sold out</div>
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="review-overview" data-id="{{ product.id }}">
+    <span>*</span>
+    <span>*</span>
+    <span>*</span>
+    <span>*</span>
+    <span>*</span>
+    <p>(24)</p>
+</div>
+
+{% schema %}
+    {
+        "name": "PDP Hero Romance",
+        "tag": "section",
+        "class": "pdp-hero-romance",
+        "settings": [
+            {
+                "type": "text",
+                "id": "shipping",
+                "label": "Shipping text"
+            },
+            {
+                "type": "richtext",
+                "id": "payment",
+                "label": "Payment Plan"
+            }
+
+        ]
+    }
+{% endschema %}

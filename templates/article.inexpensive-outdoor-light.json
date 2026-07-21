@@ -1,0 +1,78 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_xkYiaY": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/outdoor-light.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>Affordable Doesn’t Mean Ordinary</strong></h2><p>Outdoor lighting is often associated with big budgets, but in 2025, modern design and affordability finally meet. Thanks to advancements in LED and solar technology, you can brighten your home’s exterior without overspending — and without sacrificing style.</p><p>In this guide, we’ll show you the best inexpensive outdoor lighting options that still look sleek, durable, and modern.</p><h2><strong>1. Solar-Powered Fixtures</strong></h2><p>Solar lights are a budget-friendly favorite. They cost less upfront, require no wiring, and save money on electricity.</p><ul><li>Best Choice:<a href=\"https://ozarke.com/products/immense-solar-outdoor-minimalist-linear-wall-lamp-led-atmosphere-lighting-ip65\"> <em>Immense Solar Outdoor Lamp</em></a></li><li>Why It Works: Low-maintenance, reliable brightness, and eco-conscious.</li></ul><h2><strong>2. Smart Wall Sconces on a Budget</strong></h2><p>Smart lighting used to be a luxury, but affordable options now make it accessible. These sconces combine modern design with features like dimming, color control, and timers.</p><ul><li>Best Choice:<a href=\"https://ozarke.com/products/svelte-smart-outdoor-wall-lamp\"><em> Svelte Smart Outdoor Wall Lamp</em></a></li><li>Why It Works: Flexible control without high costs.</li></ul><h2><strong>3. Minimalist Wall Lamps</strong></h2><p>Minimalist fixtures are sleek, simple, and surprisingly cost-effective. They pair well with modern homes and work as both task and accent lighting.</p><ul><li>Best Choice<em>:</em><a href=\"https://ozarke.com/products/new-outdoor-minimalist-linear-wall-lamp-led-atmosphere\"><em> New Outdoor Minimalist Linear Wall Lamp</em></a></li><li>Why It Works: Affordable, versatile, and stylish.</li></ul><h2><strong>4. Accent Lighting for Gardens</strong></h2><p>Small garden and pathway lights provide plenty of impact at a fraction of the cost. They can highlight plants, water features, or walkways with subtle charm.</p><ul><li>Best Choice: Browse our<a href=\"https://ozarke.com/collections/outdoor-lighting\"><em> Outdoor Lighting Collection</em></a><em> </em>for budget-friendly accent options.</li></ul><h2><strong>Tips for Budget-Friendly Outdoor Lighting</strong></h2><ul><li>Go solar first: Skip wiring costs and lower your bills.</li><li>Layer light strategically: A few well-placed fixtures can replace many.</li><li>Choose LED: Long-lasting and more efficient than traditional bulbs.</li><li>Invest in durability: Cheap doesn’t mean disposable — look for IP65-rated fixtures.</li></ul><p>For more placement tips, see<a href=\"https://ozarke.com/blogs/our-blog/backyard-lighting-ideas\"> <em>Backyard Lighting Ideas to Transform Your Space</em></a><em>.</em></p><h2><strong>FAQs About Inexpensive Outdoor Lighting</strong></h2><p><strong>Q: What’s the cheapest type of outdoor light?</strong><br/> Solar stake lights are typically the most affordable, requiring no wiring or electricity.</p><p><strong>Q: Can inexpensive lights still be durable?</strong><br/> Yes. Look for weatherproof (IP65) fixtures made with rust-resistant materials.</p><p><strong>Q: How do I make my outdoor space look modern on a budget?</strong><br/> Focus on minimalist designs, consistent finishes, and warm lighting temperatures.</p><h2><strong>Final Takeaway</strong></h2><p>You don’t need a big budget to achieve a stylish, well-lit outdoor space. Inexpensive outdoor lighting options — from solar fixtures to minimalist sconces — can deliver both modern aesthetics and long-term value.</p><p>Shop Ozarke’s<a href=\"https://ozarke.com/collections/outdoor-lighting\"> <em>Outdoor Lighting Collection</em></a> for affordable favorites like:</p><ul><li><a href=\"https://ozarke.com/products/immense-solar-outdoor-minimalist-linear-wall-lamp-led-atmosphere-lighting-ip65\"><em>Immense Solar Outdoor Lamp</em></a></li><li><a href=\"https://ozarke.com/products/svelte-smart-outdoor-wall-lamp\"><em>Svelte Smart Outdoor Wall Lamp</em></a></li><li><a href=\"https://ozarke.com/products/new-outdoor-minimalist-linear-wall-lamp-led-atmosphere\"><em>New Outdoor Minimalist Linear Wall Lamp</em></a><br/></li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa"
+      ],
+      "settings": {
+        "cta_text": "Shop Outdoor Lighting",
+        "cta_link": "shopify://collections/outdoor-lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_xkYiaY",
+    "article-body",
+    "our-promise"
+  ]
+}

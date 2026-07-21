@@ -1,0 +1,383 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "home-hero": {
+      "type": "home-hero",
+      "blocks": {
+        "slides_nt6bGA": {
+          "type": "slides",
+          "settings": {
+            "image": "shopify://shop_images/SummerSale_Prancheta_2_copia_3.png"
+          }
+        },
+        "slides_GxUJ3Q": {
+          "type": "slides",
+          "settings": {
+            "image": "shopify://shop_images/EasterBanner_Prancheta_2_copia_7_252df83b-4d80-43f0-97f2-499db95766e1.png"
+          }
+        },
+        "slides_BXVE4E": {
+          "type": "slides",
+          "settings": {
+            "image": "shopify://shop_images/EasterBanner_Prancheta_2_copia_8_b4921007-a67d-4bfd-8ea9-ff014ca594a8.png"
+          }
+        },
+        "slides_xQX9nF": {
+          "type": "slides",
+          "settings": {
+            "image": "shopify://shop_images/EasterBanner_Prancheta_2_copia_4.png"
+          }
+        },
+        "slides_yqHajX": {
+          "type": "slides",
+          "settings": {
+            "image": "shopify://shop_images/EasterBanner_Prancheta_2_copia_6_a7754af1-1a33-413f-a0b7-b8517281c290.png"
+          }
+        },
+        "slides_QJ7q9i": {
+          "type": "slides",
+          "settings": {
+            "image": "shopify://shop_images/EasterBanner_Prancheta_2_copia_5_3a3f2a7f-edea-4ee5-840d-fe27265254aa.png"
+          }
+        }
+      },
+      "block_order": [
+        "slides_nt6bGA",
+        "slides_GxUJ3Q",
+        "slides_BXVE4E",
+        "slides_xQX9nF",
+        "slides_yqHajX",
+        "slides_QJ7q9i"
+      ],
+      "settings": {
+        "header": "Shop Outdoor Lighting",
+        "text_1": "Transform Your Home.",
+        "below_image_text": "Book a free interior design consultation.",
+        "text_2": "",
+        "promo_code": "",
+        "promo_image": "shopify://shop_images/Rectangle_31_f9f3e04a-45b4-48c4-9c68-755dc7ae60e4.jpg",
+        "promo_link": "shopify://pages/consultation",
+        "cta_header": "Explore the Outdoor Lighting Collection",
+        "text": "Shop Now",
+        "url": "/collections/outdoor-lighting"
+      }
+    },
+    "high-level-about-us": {
+      "type": "high-level-about-us",
+      "blocks": {
+        "subheaders_c8yALf": {
+          "type": "subheaders",
+          "settings": {
+            "text": "Modern<br>Lighting"
+          }
+        },
+        "subheaders_6hFD8r": {
+          "type": "subheaders",
+          "settings": {
+            "text": "Minimalist<br>Decor"
+          }
+        },
+        "subheaders_VyNdeD": {
+          "type": "subheaders",
+          "settings": {
+            "text": "Unique<br>Designs"
+          }
+        },
+        "copy_LdnY6C": {
+          "type": "copy",
+          "settings": {
+            "text": "We are Ozarké, a high-quality, modern decor and lighting brand dedicated to helping you achieve your dream home. "
+          }
+        },
+        "copy_YaiwgN": {
+          "type": "copy",
+          "settings": {
+            "text": "It’s easier and more affordable than you might think. You don’t even have to do too much searching, because we’ve done it for you."
+          }
+        }
+      },
+      "block_order": [
+        "subheaders_c8yALf",
+        "subheaders_6hFD8r",
+        "subheaders_VyNdeD",
+        "copy_LdnY6C",
+        "copy_YaiwgN"
+      ],
+      "settings": {
+        "header": "Welcome Home"
+      }
+    },
+    "featured_products_qLfzTi": {
+      "type": "featured-products",
+      "settings": {
+        "collection": "new-arrivals"
+      }
+    },
+    "about-paragraph": {
+      "type": "about-paragraph",
+      "settings": {
+        "copy": "<p><strong>We are constantly searching for new ways to create beautiful products that won’t blow your budget.</strong> By working with the best materials and the latest designs, we can help you achieve a unique look and feel for your home that leaves a lasting impact on everyone who visits.</p>"
+      }
+    },
+    "featured_products_cVEDeW": {
+      "type": "featured-products",
+      "settings": {
+        "collection": "featured"
+      }
+    },
+    "shop_by_category_jeynpn": {
+      "type": "shop-by-category",
+      "blocks": {
+        "collections_bYqYhJ": {
+          "type": "collections",
+          "settings": {
+            "collection": "lighting",
+            "image": "shopify://shop_images/scene3_3000k.jpg"
+          }
+        },
+        "collections_XrGBdF": {
+          "type": "collections",
+          "settings": {
+            "collection": "wall-panels",
+            "image": "shopify://shop_images/88__6TEAK_WOODSLATSV2R1.webp"
+          }
+        },
+        "collections_RzATxB": {
+          "type": "collections",
+          "settings": {
+            "collection": "hardware"
+          }
+        },
+        "collections_RPffpk": {
+          "type": "collections",
+          "settings": {
+            "collection": "smart-fan-chandeliers",
+            "image": "shopify://shop_images/1_caf17f24-d73d-4d62-99ea-8049ff0b9253.jpg"
+          }
+        },
+        "collections_w8nQkh": {
+          "type": "collections",
+          "settings": {
+            "collection": "tables",
+            "image": "shopify://shop_images/carrara_and_pietra_coffee_table_01.jpg"
+          }
+        },
+        "collections_pFWkHw": {
+          "type": "collections",
+          "settings": {
+            "collection": "led-mirrors",
+            "image": "shopify://shop_images/FloorLEDMirror_1.jpg"
+          }
+        },
+        "collections_BAU6wE": {
+          "type": "collections",
+          "settings": {
+            "collection": "dining"
+          }
+        },
+        "collections_YB4ttY": {
+          "type": "collections",
+          "settings": {
+            "collection": "blankets-throws"
+          }
+        },
+        "collections_hHBp4h": {
+          "type": "collections",
+          "settings": {
+            "collection": "all-items"
+          }
+        }
+      },
+      "block_order": [
+        "collections_bYqYhJ",
+        "collections_XrGBdF",
+        "collections_RzATxB",
+        "collections_RPffpk",
+        "collections_w8nQkh",
+        "collections_pFWkHw",
+        "collections_BAU6wE",
+        "collections_YB4ttY",
+        "collections_hHBp4h"
+      ],
+      "settings": {
+        "header": "Shop by Category"
+      }
+    },
+    "featured_grid": {
+      "type": "featured-grid",
+      "blocks": {
+        "cards_Ph7fdB": {
+          "type": "cards",
+          "settings": {
+            "empty": "2",
+            "logo_1": "shopify://shop_images/gq-logo-png-transparent.png",
+            "title_1": "The best lighting stores in 2025",
+            "copy_1": "GQ Magazine",
+            "logo_2": "shopify://shop_images/Business-Insider-Logo-2017.png",
+            "title_2": "Turn your home into a New York loft",
+            "copy_2": "Business Insider",
+            "logo_3": "shopify://shop_images/yahoo-finance-logo-D576345001-seeklogo.com.png",
+            "title_3": "US lighting brands in Canada",
+            "copy_3": "Yahoo Finance"
+          }
+        },
+        "cards_pdDyrY": {
+          "type": "cards",
+          "settings": {
+            "empty": "3",
+            "logo_1": "shopify://shop_images/PopSugar-Logo_1.png",
+            "title_1": "26 Unique and Thoughtful Gifts For Men",
+            "copy_1": "Popsugar",
+            "logo_2": "shopify://shop_images/buzzfeed_logo.png",
+            "title_2": "15 Lamps To Brighten Up Your Life",
+            "copy_2": "BuzzFeed",
+            "logo_3": "shopify://shop_images/American_Broadcasting_Company_Logo_svg.png",
+            "title_3": "Ozarke Expands into Canada",
+            "copy_3": "ABC News"
+          }
+        }
+      },
+      "block_order": [
+        "cards_Ph7fdB",
+        "cards_pdDyrY"
+      ],
+      "settings": {
+        "header": "As Featured In"
+      }
+    },
+    "sustainability_section_RJey3M": {
+      "type": "sustainability-section",
+      "settings": {
+        "header": "Ethical & Sustainable",
+        "copy": "We   leverage   sustainable   materials   and   ethical   manufacturing   practices   because   we   believe   in   making   a   positive   impact   on   the   world   through   what   we   create.",
+        "bg_img": "shopify://shop_images/sus-bg.jpg",
+        "fg_img": "shopify://shop_images/sus-fg.jpg"
+      }
+    },
+    "17552001184d3e0fad": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_ugc_media_grid_CExAQe": {
+          "type": "shopify://apps/judge-me-reviews/blocks/ugc_media_grid/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_ugc_media_grid_CExAQe"
+      ],
+      "settings": {}
+    },
+    "location-section": {
+      "type": "location-section",
+      "settings": {
+        "header": "Based in Houston, Texas",
+        "address": "3800 Distribution Blvd Houston, TX 77018",
+        "address_link": "",
+        "phone": "(800) 604 7271",
+        "line_1": "Mon – Fri",
+        "line_2": "9am-5pm CT",
+        "email": "info@ozarke.com",
+        "image": "shopify://shop_images/Store_Image.jpg"
+      }
+    },
+    "our_promise_9HPXBK": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_fheC9W": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_xHMm3Y": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_bm6BTR": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_fheC9W",
+        "bottom_text_xHMm3Y",
+        "bottom_text_bm6BTR"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    },
+    "trustpilot_section_BTJian": {
+      "type": "trustpilot-section",
+      "settings": {
+        "header": "Loved on Trustpilot"
+      }
+    },
+    "from-the-blog": {
+      "type": "from-the-blog",
+      "blocks": {
+        "blogs_rdViQL": {
+          "type": "blogs",
+          "settings": {
+            "article": "our-blog/a-minimalist-s-guide-to-interior-home-decor"
+          }
+        },
+        "blogs_Yn74DX": {
+          "type": "blogs",
+          "settings": {
+            "article": "our-blog/embracing-nature-the-organic-modern-trend-in-interior-design"
+          }
+        },
+        "blogs_FDtVP9": {
+          "type": "blogs",
+          "settings": {
+            "article": "our-blog/brightening-up-exploring-the-benefits-of-led-lights"
+          }
+        }
+      },
+      "block_order": [
+        "blogs_rdViQL",
+        "blogs_Yn74DX",
+        "blogs_FDtVP9"
+      ],
+      "settings": {
+        "header": "From the Blog"
+      }
+    },
+    "17461547987ec23acf": {
+      "type": "apps",
+      "settings": {}
+    }
+  },
+  "order": [
+    "home-hero",
+    "high-level-about-us",
+    "featured_products_qLfzTi",
+    "about-paragraph",
+    "featured_products_cVEDeW",
+    "shop_by_category_jeynpn",
+    "featured_grid",
+    "sustainability_section_RJey3M",
+    "17552001184d3e0fad",
+    "location-section",
+    "our_promise_9HPXBK",
+    "trustpilot_section_BTJian",
+    "from-the-blog",
+    "17461547987ec23acf"
+  ]
+}

@@ -1,0 +1,48 @@
+<div class="c-40">
+    <h3>{{ section.settings.header }}</h3>
+    <div class="inner">
+        {% for block in section.blocks %}
+            {% assign thisArticle = block.settings.article %}
+            <a href="/blogs/{{ thisArticle.handle }}" class="prefetch-inview">
+                <div class="img-wrapper">
+                    <img class="preload" data-preload-desktop="https:{{ thisArticle.image | image_url }}" data-preload-mobile="https:{{ thisArticle.image | image_url }}"{% if thisArticle.image.alt %} alt="{{ thisArticle.image.alt }}"{% endif %}>
+                </div>
+                <p class="title">{{ thisArticle.title }}</p>
+            </a>
+        {% endfor %}
+    </div>
+</div>
+
+{% schema %}
+{
+  "name": "From the blog",
+  "tag": "section",
+  "class": "from-the-blog mw",
+  "settings": [
+    {
+        "type": "text",
+        "id": "header",
+        "label": "Header"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Blogs",
+      "type": "blogs",
+      "limit": 3,
+      "settings": [
+        {
+          "type": "article",
+          "id": "article",
+          "label": "Blog"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "From the blog"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,54 @@
+{%- case section.settings.empty -%}
+  {%- when '1' -%}
+    {% assign emptyIdx = 0 %}
+  {%- when '2' -%}
+    {% assign emptyIdx = 1 %}
+  {%- when '3' -%}
+    {% assign emptyIdx = 2 %}
+  {%- when '4' -%}
+    {% assign emptyIdx = 3 %}
+{% endcase %}
+
+<div class="c-40 product-grid">
+    {% for block in section.blocks %}
+        {% if forloop.index0 == emptyIdx %}
+          <div class="product-card dummy"></div>
+        {% endif %}
+        {% assign thisProduct = block.settings.product %}
+        {% render 'product-card', cardProduct: thisProduct %}
+    {% endfor %}
+</div>
+
+{% schema %}
+{
+  "name": "Product row: Three small",
+  "tag": "section",
+  "class": "three-small",
+  "settings": [
+    {
+      "type": "text",
+      "id": "empty",
+      "label": "Empty Block"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Products",
+      "type": "products",
+      "limit": 3,
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Product"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product row: Three small"
+    }
+  ]
+}
+{% endschema %}

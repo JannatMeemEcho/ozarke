@@ -1,0 +1,8 @@
+<a href="{{ cardArticle.url }}" class="product-card{% if isWide %} wide{% endif %}">
+    <div class="product-image">
+        <img class="preload"{% if cardArticle.image.alt %} alt="{{ cardArticle.image.alt }}"{% endif %} data-preload-desktop="https:{{ cardArticle.image | image_url: width: 800 }}" data-preload-mobile="https:{{ cardArticle.image | image_url: width: 550 }}">
+    </div>
+    <div class="bottom">
+        <div class="product-name article">{{ cardArticle.title }}</div>
+    </div>
+</a>

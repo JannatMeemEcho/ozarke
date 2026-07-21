@@ -1,0 +1,89 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_xkYiaY": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/outdoor-light.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>Why Backyard Lighting Matters</strong></h2><p>Backyards are more than just outdoor spaces — they’re extensions of your home. The right lighting can make your patio more functional, more inviting, and more stylish. Whether you’re hosting friends, enjoying dinner outdoors, or simply relaxing under the stars, backyard lighting creates the atmosphere you need.</p><p>For a complete breakdown of styles and placement, visit our<a href=\"https://ozarke.com/blogs/our-blog/complete-guide-outdoor-lighting\"> <em>Complete Guide to Outdoor Lighting</em></a><em>.</em></p><h2><strong>1. Pathway Lighting for Safety & Flow</strong></h2><p>Guide guests through your backyard with well-placed pathway lights. Not only do they make walking at night safer, but they also create a natural flow through your outdoor space.</p><ul><li><br/>Best Choice:<a href=\"https://ozarke.com/products/immense-solar-outdoor-minimalist-linear-wall-lamp-led-atmosphere-lighting-ip65\"><em> Immense Solar Outdoor Lamp</em></a><em> </em>— solar-powered, weatherproof, and easy to install.</li></ul><h2><strong>2. Patio Wall Lights for Warm Evenings</strong></h2><p>Wall sconces or mounted fixtures add layers of light that make patios usable well after sunset. Warm tones create a cozy atmosphere, while modern designs keep the space feeling sleek.</p><ul><li>Best Choice:<a href=\"https://ozarke.com/products/svelte-smart-outdoor-wall-lamp\"> <em>Svelte Smart Outdoor Wall Lamp</em></a> — app-controlled and perfect for setting the mood.</li></ul><h2><strong>3. Accent Lights for Landscaping</strong></h2><p>Highlight what makes your backyard unique — trees, plants, or architectural features — with spotlights or stake lights. Proper accent lighting adds depth and sophistication.</p><ul><li>Best Choice: Explore our<a href=\"https://ozarke.com/collections/outdoor-lighting\"> <em>Outdoor Lighting Collection</em></a><em> </em>for fixtures that double as design elements.</li></ul><h2><strong>4. String Lights for Entertaining</strong></h2><p>Nothing says backyard gathering like string lights. Hung over patios, pergolas, or fences, they add charm and instantly set the mood for entertaining.</p><ul><li>Style Tip: Mix string lights with wall sconces for both ambiance and functional lighting.</li></ul><h2><strong>5. Garden Lights to Extend Outdoor Living</strong></h2><p>Soft garden lights bring life to greenery and flower beds, making your garden visible even at night. They’re especially effective when layered with pathway and wall lights.</p><ul><li>Best Choice:<a href=\"https://ozarke.com/products/nordic-moon-wall-light\"> <em>Nordic Moon Wall Light</em></a><em> </em>— a stylish option for blending garden design with functional illumination.</li></ul><h2><strong>Quick Tips for Backyard Lighting</strong></h2><ul><li>Layer lighting types: Combine pathway, wall, and accent lights for balance.</li><li>Choose warm temperatures (2700–3000K): Creates a cozy, inviting atmosphere.</li><li>Use solar where possible: Saves energy and makes installation easy.</li><li>Highlight focal points: Trees, water features, or pergolas stand out at night.</li></ul><h2><strong>FAQs About Backyard Lighting</strong></h2><p><strong>Q: How do I light my backyard on a budget?</strong><br/> Solar lights and string lights are affordable, easy to install, and energy-efficient.</p><p><strong>Q: What’s the best way to light a patio?</strong><br/> Layer wall sconces with string or pendant lights for both function and mood.</p><p><strong>Q: Can backyard lights be left on all night?</strong><br/> Yes, especially LED or solar-powered fixtures. For energy savings, use smart timers.</p><h2><strong>Final Takeaway</strong></h2><p>Backyard lighting is about more than visibility — it’s about creating a space that feels alive after dark. With the right mix of pathway, patio, and accent lighting, your outdoor space can transform into a true extension of your home.</p><p>Start planning today with Ozarke’s<a href=\"https://ozarke.com/collections/outdoor-lighting\"> <em>Outdoor Lighting Collection</em></a><em> </em>and shop bestsellers like:</p><ul><li><a href=\"https://ozarke.com/products/immense-solar-outdoor-minimalist-linear-wall-lamp-led-atmosphere-lighting-ip65\"><em>Immense Solar Outdoor Lamp</em></a></li><li><a href=\"https://ozarke.com/products/svelte-smart-outdoor-wall-lamp\"><em>Svelte Smart Outdoor Wall Lamp</em></a></li><li><a href=\"https://ozarke.com/products/nordic-moon-wall-light\"><em>Nordic Moon Wall Light</em></a><br/></li></ul>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/outdoor-light-3.jpg",
+            "small_img_2": "shopify://shop_images/outdoor-light-2.jpg",
+            "big_img": "shopify://shop_images/outdoor-light.jpg",
+            "caption": "Picture your living room with these teak acoustic wall slats...gorgeous right?"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m"
+      ],
+      "settings": {
+        "cta_text": "Shop Outdoor Lighting",
+        "cta_link": "shopify://collections/outdoor-lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_xkYiaY",
+    "article-body",
+    "our-promise"
+  ]
+}

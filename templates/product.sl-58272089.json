@@ -1,0 +1,170 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "pdp-hero-romance": {
+      "type": "pdp-hero-romance",
+      "disabled": true,
+      "settings": {
+        "shipping": "",
+        "payment": ""
+      }
+    },
+    "pdp-hero": {
+      "type": "pdp-hero",
+      "blocks": {
+        "judge_me_reviews_preview_badge_dUNWBa": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/preview_badge\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_preview_badge_dUNWBa"
+      ],
+      "settings": {
+        "modal_image": "shopify:\/\/shop_images\/Color-Temperature-Guide.jpg"
+      }
+    },
+    "17513810208bfda4c0": {
+      "type": "apps",
+      "blocks": {
+        "angi_ozarke_prod_pdp_widget_MhpiVp": {
+          "type": "shopify:\/\/apps\/angi-ozarke\/blocks\/pdp_widget\/cfcfb331-9b4c-437d-9871-c4adc27b64da",
+          "settings": {
+            "color_scheme": "light",
+            "product_form_selector": "#fixed-atc",
+            "width": "custom",
+            "custom_width": 40,
+            "horizontal_alignment": "flex-start",
+            "vertical_spacing": 2.4
+          }
+        }
+      },
+      "block_order": [
+        "angi_ozarke_prod_pdp_widget_MhpiVp"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".angi-upsell-widget--justify-flex-start {padding-left: 2.7777777778vw; font-family: RiformaLLSub-Regular, sans-serif;}",
+        ".angi-upsell-widget {background-color: transparent; --angi-upsell-text-color: black; border: 0.1em solid #000; border-radius: 0;}"
+      ],
+      "settings": {}
+    },
+    "title_copy_6g3bLf": {
+      "type": "title-copy",
+      "settings": {
+        "title": "",
+        "copy": "",
+        "button_text": "",
+        "button_link": "",
+        "button": true
+      }
+    },
+    "1734643577c975f190": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_ugc_media_grid_dLdWjW": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/ugc_media_grid\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "judge_me_reviews_review_widget_aLjqXy": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/review_widget\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "real_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_ugc_media_grid_dLdWjW",
+        "judge_me_reviews_review_widget_aLjqXy"
+      ],
+      "settings": {}
+    },
+    "pdp-details": {
+      "type": "pdp-details",
+      "settings": {}
+    },
+    "video-section": {
+      "type": "video-section",
+      "settings": {}
+    },
+    "technical-specs": {
+      "type": "technical-specs",
+      "settings": {}
+    },
+    "pdp-recirc": {
+      "type": "pdp-recirc",
+      "settings": {
+        "heading": "Related Products"
+      }
+    },
+    "social-proof-imagery": {
+      "type": "social-proof-imagery",
+      "settings": {}
+    },
+    "faq-section": {
+      "type": "faq-section",
+      "settings": {
+        "header": ""
+      }
+    },
+    "our_promise_gzEpTy": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_tN3TRW": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_PKtrQ7": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_JQLfHD": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_tN3TRW",
+        "bottom_text_PKtrQ7",
+        "bottom_text_JQLfHD"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "pdp-hero-romance",
+    "pdp-hero",
+    "17513810208bfda4c0",
+    "title_copy_6g3bLf",
+    "pdp-details",
+    "video-section",
+    "technical-specs",
+    "pdp-recirc",
+    "1734643577c975f190",
+    "social-proof-imagery",
+    "faq-section",
+    "our_promise_gzEpTy"
+  ]
+}

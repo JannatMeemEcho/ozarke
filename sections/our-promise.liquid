@@ -1,0 +1,51 @@
+<div>
+    <div class="header">{{ section.settings.header }}</div>
+    <div class="right">
+      {% for block in section.blocks %}
+        <div class="block">
+            <p>{{ block.settings.title }}</p>
+            <p>{{ block.settings.copy }}</p>
+        </div>
+      {% endfor %}
+    </div>
+</div>
+
+
+{% schema %}
+  {
+    "name": "Our promise",
+    "tag": "section",
+    "class": "our-promise c-40 mw",
+    "settings": [
+      {
+        "id": "header",
+        "type": "text",
+        "label": "Header"
+      }
+    ],
+    "blocks": [
+      {
+          "name": "Bottom Text",
+          "type": "bottom-text",
+          "limit": 3,
+          "settings": [
+              {
+                "type": "text",
+                "id": "title",
+                "label": "Title"
+              },
+              {
+                "type": "text",
+                "id": "copy",
+                "label": "Copy"
+              }
+          ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Our promise"
+      }
+    ]
+  }
+{% endschema %}

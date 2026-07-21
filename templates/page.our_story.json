@@ -1,0 +1,159 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "text-image-hero": {
+      "type": "text-image-hero",
+      "settings": {
+        "header": "Our Story",
+        "text": "<p><strong>Founded with a passion for design and a commitment to quality, Ozarké is a leading home decor brand based in Houston, Texas.</strong> From lighting and furniture to brighten your home to blankets that keep you warm and cozy on those cold days - we're here to bring you the best in home goods.</p>",
+        "btn_text": "Scroll for more.",
+        "hero_image": "shopify://shop_images/our-story.jpg",
+        "hero_image_mobile": "shopify://shop_images/our-story.jpg"
+      }
+    },
+    "title_copy": {
+      "type": "title-copy",
+      "settings": {
+        "title": "Our Story",
+        "copy": "<p><strong>Founded with a passion for design and a commitment to quality, Ozarké is a leading home decor brand based in Houston, Texas.</strong> </p><p>We’re proud to offer a wide range of unique and stylish home decor products that are both functional and beautiful. From elegant lighting fixtures and cozy throws to modern furniture and chic wall art, our products are designed to help you create the home of your dreams. </p><p>We do this with a focus on sustainable materials and ethical manufacturing practices because we believe in making a positive impact on the world through what we create.</p><p>Whether you're looking to update just one room or transform your entire home, Ozarké has the products and expertise you need. </p><p>Let’s design your dream home, together. </p>"
+      }
+    },
+    "fifty-fifty-img": {
+      "type": "fifty-fifty-img",
+      "settings": {
+        "left_img": "shopify://shop_images/about-1.jpg",
+        "right_img": "shopify://shop_images/about-2.jpg"
+      }
+    },
+    "title_copy_iEGjXE": {
+      "type": "title-copy",
+      "settings": {
+        "title": "Our Mission",
+        "copy": "<p><strong>Simply put, our mission is to help you design your dream home.</strong> </p><p>We’re here because we have a passion for creating beautiful and functional decor that enhances your space, and your life.</p><p>We believe everyone can achieve a beautiful, comfortable home that reflects their style and values. It’s our genuine pleasure to help as many people as we can to make that dream a reality by providing high-quality, affordable decor. </p>"
+      }
+    },
+    "our_promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_fheC9W": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_xHMm3Y": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_bm6BTR": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_fheC9W",
+        "bottom_text_xHMm3Y",
+        "bottom_text_bm6BTR"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    },
+    "images_grid": {
+      "type": "images-grid",
+      "blocks": {
+        "images_AiUUUx": {
+          "type": "images",
+          "settings": {
+            "empty": "2",
+            "image_1": "shopify://shop_images/img1.jpg",
+            "image_2": "shopify://shop_images/img2.jpg",
+            "image_3": "shopify://shop_images/img3.jpg",
+            "image_4": "shopify://shop_images/img4.jpg"
+          }
+        },
+        "images_XT4g7c": {
+          "type": "images",
+          "settings": {
+            "empty": "4",
+            "image_1": "shopify://shop_images/img5.jpg",
+            "image_2": "shopify://shop_images/img6.jpg",
+            "image_3": "shopify://shop_images/img7.jpg",
+            "image_4": "shopify://shop_images/img8.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "images_AiUUUx",
+        "images_XT4g7c"
+      ],
+      "settings": {}
+    },
+    "featured_grid": {
+      "type": "featured-grid",
+      "blocks": {
+        "cards_Ph7fdB": {
+          "type": "cards",
+          "settings": {
+            "empty": "2",
+            "logo_1": "shopify://shop_images/gq-logo-png-transparent.png",
+            "title_1": "Turn your home into a New York loft",
+            "copy_1": "GQ Magazine",
+            "logo_2": "shopify://shop_images/Business-Insider-Logo-2017.png",
+            "title_2": "US Brands in Canada",
+            "copy_2": "Business Insider",
+            "logo_3": "shopify://shop_images/yahoo-finance-logo-D576345001-seeklogo.com.png",
+            "title_3": "US Home good brand expands to Canada",
+            "copy_3": "Yahoo Finance"
+          }
+        },
+        "cards_pdDyrY": {
+          "type": "cards",
+          "settings": {
+            "empty": "3",
+            "logo_1": "shopify://shop_images/PopSugar-Logo.png",
+            "title_1": "26 Unique and Thoughtful Gifts For Men",
+            "copy_1": "Popsugar",
+            "logo_2": "shopify://shop_images/buzzfeed_logo.png",
+            "title_2": "15 Lamps To Brighten Up Your Life",
+            "copy_2": "BuzzFeed",
+            "logo_3": "shopify://shop_images/American_Broadcasting_Company_Logo_svg.png",
+            "title_3": "Ozarke Expands into Canada",
+            "copy_3": "ABC News"
+          }
+        }
+      },
+      "block_order": [
+        "cards_Ph7fdB",
+        "cards_pdDyrY"
+      ],
+      "settings": {
+        "header": "As Featured In"
+      }
+    }
+  },
+  "order": [
+    "text-image-hero",
+    "title_copy",
+    "fifty-fifty-img",
+    "title_copy_iEGjXE",
+    "our_promise",
+    "images_grid",
+    "featured_grid"
+  ]
+}

@@ -1,0 +1,179 @@
+<div class="c-40">
+    <h3>{{ section.settings.header }}</h3>
+    {% for block in section.blocks %}
+        <div class="row">
+            {%- case block.settings.empty -%}
+            {%- when '1' -%}
+                <div class="card dummy"></div>
+                <div class="card">
+                    <div class="img-wrapper">
+                        <img class="preload" {% if block.settings.logo_1.alt %} alt="{{ block.settings.logo_1.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.logo_1 | image_url: width: 500 }}" data-preload-mobile="https:{{ block.settings.logo_1 | image_url: width: 500 }}">
+                    </div>
+                    <p>{{ block.settings.title_1 }}</p>
+                    <p>{{ block.settings.copy_1 }}</p>
+                </div>
+                <div class="card">
+                    <div class="img-wrapper">
+                        <img class="preload" {% if block.settings.logo_2.alt %} alt="{{ block.settings.logo_2.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.logo_2 | image_url: width: 500 }}" data-preload-mobile="https:{{ block.settings.logo_2 | image_url: width: 500 }}">
+                    </div>
+                    <p>{{ block.settings.title_2 }}</p>
+                    <p>{{ block.settings.copy_2 }}</p>
+                </div>
+                <div class="card">
+                    <div class="img-wrapper">
+                        <img class="preload" {% if block.settings.logo_3.alt %} alt="{{ block.settings.logo_3.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.logo_3 | image_url: width: 500 }}" data-preload-mobile="https:{{ block.settings.logo_3 | image_url: width: 500 }}">
+                    </div>
+                    <p>{{ block.settings.title_3 }}</p>
+                    <p>{{ block.settings.copy_3 }}</p>
+                </div>
+            {%- when '2' -%}
+                <div class="card">
+                    <div class="img-wrapper">
+                        <img class="preload" {% if block.settings.logo_1.alt %} alt="{{ block.settings.logo_1.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.logo_1 | image_url: width: 500 }}" data-preload-mobile="https:{{ block.settings.logo_1 | image_url: width: 500 }}">
+                    </div>
+                    <p>{{ block.settings.title_1 }}</p>
+                    <p>{{ block.settings.copy_1 }}</p>
+                </div>
+                <div class="card dummy"></div>
+                <div class="card">
+                    <div class="img-wrapper">
+                        <img class="preload" {% if block.settings.logo_2.alt %} alt="{{ block.settings.logo_2.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.logo_2 | image_url: width: 500 }}" data-preload-mobile="https:{{ block.settings.logo_2 | image_url: width: 500 }}">
+                    </div>
+                    <p>{{ block.settings.title_2 }}</p>
+                    <p>{{ block.settings.copy_2 }}</p>
+                </div>
+                <div class="card">
+                    <div class="img-wrapper">
+                        <img class="preload" {% if block.settings.logo_3.alt %} alt="{{ block.settings.logo_3.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.logo_3 | image_url: width: 500 }}" data-preload-mobile="https:{{ block.settings.logo_3 | image_url: width: 500 }}">
+                    </div>
+                    <p>{{ block.settings.title_3 }}</p>
+                    <p>{{ block.settings.copy_3 }}</p>
+                </div>
+            {%- when '3' -%}
+                <div class="card">
+                    <div class="img-wrapper">
+                        <img class="preload" {% if block.settings.logo_1.alt %} alt="{{ block.settings.logo_1.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.logo_1 | image_url: width: 500 }}" data-preload-mobile="https:{{ block.settings.logo_1 | image_url: width: 500 }}">
+                    </div>
+                    <p>{{ block.settings.title_1 }}</p>
+                    <p>{{ block.settings.copy_1 }}</p>
+                </div>
+                <div class="card">
+                    <div class="img-wrapper">
+                        <img class="preload" {% if block.settings.logo_2.alt %} alt="{{ block.settings.logo_2.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.logo_2 | image_url: width: 500 }}" data-preload-mobile="https:{{ block.settings.logo_2 | image_url: width: 500 }}">
+                    </div>
+                    <p>{{ block.settings.title_2 }}</p>
+                    <p>{{ block.settings.copy_2 }}</p>
+                </div>
+                <div class="card dummy"></div>
+                <div class="card">
+                    <div class="img-wrapper">
+                        <img class="preload" {% if block.settings.logo_3.alt %} alt="{{ block.settings.logo_3.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.logo_3 | image_url: width: 500 }}" data-preload-mobile="https:{{ block.settings.logo_3 | image_url: width: 500 }}">
+                    </div>
+                    <p>{{ block.settings.title_3 }}</p>
+                    <p>{{ block.settings.copy_3 }}</p>
+                </div>
+            {%- when '4' -%}
+                <div class="card">
+                    <div class="img-wrapper">
+                        <img class="preload" {% if block.settings.logo_1.alt %} alt="{{ block.settings.logo_1.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.logo_1 | image_url: width: 500 }}" data-preload-mobile="https:{{ block.settings.logo_1 | image_url: width: 500 }}">
+                    </div>
+                    <p>{{ block.settings.title_1 }}</p>
+                    <p>{{ block.settings.copy_1 }}</p>
+                </div>
+                <div class="card">
+                    <div class="img-wrapper">
+                        <img class="preload" {% if block.settings.logo_2.alt %} alt="{{ block.settings.logo_2.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.logo_2 | image_url: width: 500 }}" data-preload-mobile="https:{{ block.settings.logo_2 | image_url: width: 500 }}">
+                    </div>
+                    <p>{{ block.settings.title_2 }}</p>
+                    <p>{{ block.settings.copy_2 }}</p>
+                </div>
+                <div class="card">
+                    <div class="img-wrapper">
+                        <img class="preload" {% if block.settings.logo_3.alt %} alt="{{ block.settings.logo_3.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.logo_3 | image_url: width: 500 }}" data-preload-mobile="https:{{ block.settings.logo_3 | image_url: width: 500 }}">
+                    </div>
+                    <p>{{ block.settings.title_3 }}</p>
+                    <p>{{ block.settings.copy_3 }}</p>
+                </div>
+                <div class="card dummy"></div>
+            {% endcase %}
+        </div>
+    {% endfor %}
+</div>
+
+{% schema %}
+{
+    "name": "Featured grid",
+    "tag": "section",
+    "class": "featured-grid mw",
+    "settings": [
+        {
+            "type": "text",
+            "id": "header",
+            "label": "Header"
+        }
+    ],
+    "blocks": [
+        {
+            "name": "Cards",
+            "type": "cards",
+            "settings": [
+                {
+                    "type": "text",
+                    "id": "empty",
+                    "label": "Empty card"
+                },
+                {
+                    "type": "image_picker",
+                    "id": "logo_1",
+                    "label": "Logo"
+                },
+                {
+                    "type": "text",
+                    "id": "title_1",
+                    "label": "Title of article"
+                },
+                {
+                    "type": "text",
+                    "id": "copy_1",
+                    "label": "Title of publication"
+                },
+                {
+                    "type": "image_picker",
+                    "id": "logo_2",
+                    "label": "Logo"
+                },
+                {
+                    "type": "text",
+                    "id": "title_2",
+                    "label": "Title of article"
+                },
+                {
+                    "type": "text",
+                    "id": "copy_2",
+                    "label": "Title of publication"
+                },
+                {
+                    "type": "image_picker",
+                    "id": "logo_3",
+                    "label": "Logo"
+                },
+                {
+                    "type": "text",
+                    "id": "title_3",
+                    "label": "Title of article"
+                },
+                {
+                    "type": "text",
+                    "id": "copy_3",
+                    "label": "Title of publication"
+                }
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "Featured grid"
+        }
+    ]
+}
+{% endschema %}

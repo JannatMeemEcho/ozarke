@@ -1,0 +1,130 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_JGpjgW": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p></p><p></p><p>Lighting is the most impactful (and underrated) element in home design. It influences your mood, sets the tone for each room, and can make your home feel luxurious and layered or flat and forgotten.</p><p>But here’s the catch: lighting isn’t universal. <strong>Each room in your home serves a different purpose</strong>, and your chosen lighting should support that. From a bedroom's cozy warmth to a kitchen's crisp clarity, lighting must be tailored to its environment.</p><p>Let’s walk through how to light your home, room by room, just like a designer would, using elevated and functional pieces from Ozarké.</p><h2><strong>1. Living Room: Layered and Flexible</strong></h2><p>The living room is your most dynamic space. It’s where you unwind, host friends, binge-watch your favorite series, and maybe even catch up on work. So, the lighting needs to adapt.</p><p>Relying on a single overhead fixture can make the space flat and one-dimensional. Instead, layer your lighting:</p><ul><li><strong>Ambient lighting</strong> fills the space with warmth and base-level brightness.</li><li><strong>Task lighting</strong> supports specific activities like reading or working.</li><li><strong>Accent lighting</strong> adds depth and drama, highlighting artwork, shelving, or architectural features.</li></ul><p><strong>Designer Tip:</strong> Place a floor lamp in the corner to soften harsh edges and add sconces to balance the wall.</p><p><strong>Ozarké Pick:</strong><a href=\"https://ozarke.com/products/aurelia-nordic-minimalist-floor-lamp\"> <span style=\"text-decoration:underline\">Aurelia Nordic Minimalist Floor Lamp</span></a></p><p>Its sculptural frame and adjustable head make it perfect for creating soft light layers. It becomes part of your design while elevating function.</p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/aurelia-lifestyle-model-shot.png",
+            "small_img_2": "shopify://shop_images/interior-designer-lighting.png",
+            "big_img": "shopify://shop_images/interior-lighting-aurelia.png",
+            "caption": "Ozarké’s Aurelia Floor Lamp brings sculptural elegance and a warm, ambient glow to any corner of your home."
+          }
+        },
+        "richtext_efjXQ4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>2. Kitchen: Bright, Focused, and Functional</strong></h2><p>Lighting in the kitchen needs to be precise. You’re slicing, prepping, and plating, sometimes all at once. That calls for clarity and even coverage.</p><p>Use a mix of:</p><ul><li><strong>Ceiling lights</strong> for ambient brightness</li><li><strong>Under-cabinet lights</strong> for focused task zones</li><li><strong>Pendant lights</strong> over islands and dining counters for both function and flair.</li></ul><p><strong>Designer Tip:</strong> Use lighting to define zones like bright pendants over your island and warmer tones over a breakfast nook.</p><p><strong>Ozarké Pick:</strong> <a href=\"https://ozarke.com/products/sert-pendant-light-1\"><span style=\"text-decoration:underline\">Sert Pendant Light</span></a></p><p>It blends effortlessly into modern kitchens, delivering direct downward light that’s perfect for meal prep, without overpowering the space.</p>"
+          }
+        },
+        "images_pbPqVx": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/indoor-designer-quality-light.png",
+            "small_img_2": "shopify://shop_images/indoor-light-oazarke-sert.png",
+            "big_img": "shopify://shop_images/sert-indoor-light.png",
+            "caption": "The Sert Pendant Light adds bold contrast and architectural charm with its minimalist profile and softly diffused illumination."
+          }
+        },
+        "richtext_eTteQb": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>3. Bedroom: Warm, Low, and Soothing</strong></h2><p>Your bedroom should be your personal sanctuary. The lighting here needs to signal <strong>relaxation</strong>, especially at night.</p><p>Overhead lights tend to feel too clinical. Instead, aim for:</p><ul><li><strong>Bedside lighting</strong> (wall sconces or table lamps)</li><li><strong>Soft vanity lighting</strong> for getting ready or winding down</li><li><strong>Subtle accent lighting</strong> to create a calm ambiance</li></ul><p><strong>Designer Tip:</strong> Choose light temperatures between 2700K and 3000K for a cozy, golden glow.</p><p><strong>Ozarké Pick:</strong> <a href=\"https://ozarke.com/products/floor-led-vanity-mirror\"><span style=\"text-decoration:underline\">Floor LED Vanity Mirror</span></a></p><p>It’s functional and ambient, ideal for gentle morning routines or late-night rituals. The dimmable setting lets you control brightness without overstimulating your senses.</p>"
+          }
+        },
+        "images_zTL4HH": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_2": "shopify://shop_images/vanity-mirror-ozarke-blog-lifestyle.png",
+            "big_img": "shopify://shop_images/ozarke-vanity-mirror.png",
+            "caption": "Ozarké’s Floor LED Vanity Mirror offers full-length clarity with built-in lighting, anti-fog glass, and a sleek, modern frame designed to elevate daily routines."
+          }
+        },
+        "richtext_Q3EJmJ": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>Final Thoughts: Design Every Room with Light in Mind</strong></h2><p>Lighting isn’t just about visibility — it’s about shaping experience. When you match the proper lighting to each room’s purpose, you create a home that feels intentional, elegant, and livable.</p><p>Whether it’s a glowing vanity mirror, a minimalist pendant, or a sculptural floor lamp, <strong>Ozarké designs lighting with purpose and poetry in mind</strong> so your space feels as good as it looks.</p><p>📍<a href=\"https://ozarke.com/collections/lighting\"> <span style=\"text-decoration:underline\"><strong>Explore the Full Lighting Collection</strong></span></a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m",
+        "richtext_efjXQ4",
+        "images_pbPqVx",
+        "richtext_eTteQb",
+        "images_zTL4HH",
+        "richtext_Q3EJmJ"
+      ],
+      "settings": {
+        "cta_text": "Shop Lighting",
+        "cta_link": "shopify://collections/all-items"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_JGpjgW",
+    "article-body",
+    "our-promise"
+  ]
+}

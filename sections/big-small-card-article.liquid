@@ -1,0 +1,96 @@
+<div class="c-40 product-grid">
+    {%- case section.settings.empty -%}
+        {%- when '1' -%}
+            {% if section.settings.big_right %}
+                <div class="product-card dummy"></div>
+                {% if section.settings.small_card != blank %}
+                    {% render 'article-card', cardArticle: section.settings.small_card %}
+                {% endif %}
+                {% render 'article-card', cardArticle: section.settings.big_card, isWide: true %}
+            {% else %}
+                {% render 'article-card', cardArticle: section.settings.big_card, isWide: true %}
+                {% if section.settings.small_card != blank %}
+                    {% render 'article-card', cardArticle: section.settings.small_card %}
+                {% endif %}
+                <div class="product-card dummy"></div>
+            {% endif %}
+        {%- when '2' -%}
+            {% if section.settings.big_right %}
+                {% if section.settings.small_card != blank %}
+                    {% render 'article-card', cardArticle: section.settings.small_card %}
+                {% endif %}
+                <div class="product-card dummy"></div>
+                {% render 'article-card', cardArticle: section.settings.big_card, isWide: true %}
+            {% else %}
+                {% render 'article-card', cardArticle: section.settings.big_card, isWide: true %}
+                <div class="product-card dummy"></div>
+                {% if section.settings.small_card != blank %}
+                    {% render 'article-card', cardArticle: section.settings.small_card %}
+                {% endif %}
+            {% endif %}
+        {%- when '3' -%}
+            {% if section.settings.big_right %}
+                {% if section.settings.small_card != blank %}
+                    {% render 'article-card', cardArticle: section.settings.small_card %}
+                {% endif %}
+                <div class="product-card dummy"></div>
+                {% render 'article-card', cardArticle: section.settings.big_card, isWide: true %}
+            {% else %}
+                {% render 'article-card', cardArticle: section.settings.big_card, isWide: true %}
+                <div class="product-card dummy"></div>
+                {% if section.settings.small_card != blank %}
+                    {% render 'article-card', cardArticle: section.settings.small_card %}
+                {% endif %}
+            {% endif %}
+        {%- when '4' -%}
+            {% if section.settings.big_right %}
+                {% if section.settings.small_card != blank %}
+                    {% render 'article-card', cardArticle: section.settings.small_card %}
+                {% endif %}
+                {% render 'article-card', cardArticle: section.settings.big_card, isWide: true %}
+                <div class="product-card dummy"></div>
+            {% else %}
+                {% render 'article-card', cardArticle: section.settings.big_card, isWide: true %}
+                {% if section.settings.small_card != blank %}
+                    {% render 'article-card', cardArticle: section.settings.small_card %}
+                {% endif %}
+                <div class="product-card dummy"></div>
+            {% endif %}
+    {% endcase %}
+</div>
+
+{% schema %}
+{
+  "name": "Article row: Large-small",
+  "tag": "section",
+  "class": "big-small-cards articles mw",
+  "settings": [
+    {
+      "type": "text",
+      "id": "empty",
+      "label": "Empty Block"
+    },
+    {
+      "id": "big_right",
+      "type": "checkbox",
+      "label": "Big card right"
+    },
+    {
+      "type": "article",
+      "id": "big_card",
+      "label": "Big article card"
+    },
+    {
+      "type": "article",
+      "id": "small_card",
+      "label": "Small article card"
+    }
+  ],
+
+  "presets": [
+    {
+      "name": "Article row: Large-small"
+    }
+  ]
+}
+{% endschema %}

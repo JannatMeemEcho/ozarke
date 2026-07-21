@@ -1,0 +1,80 @@
+<div class="c-40 product-grid">
+    {%- case section.settings.empty -%}
+        {%- when '1' -%}
+            {% if section.settings.big_right %}
+                <div class="product-card dummy"></div>
+                {% render 'product-card', cardProduct: section.settings.small_card %}
+                {% render 'product-card', cardProduct: section.settings.big_card, isWide: true %}
+            {% else %}
+                {% render 'product-card', cardProduct: section.settings.big_card, isWide: true %}
+                {% render 'product-card', cardProduct: section.settings.small_card %}
+                <div class="product-card dummy"></div>
+            {% endif %}
+        {%- when '2' -%}
+            {% if section.settings.big_right %}
+                {% render 'product-card', cardProduct: section.settings.small_card %}
+                <div class="product-card dummy"></div>
+                {% render 'product-card', cardProduct: section.settings.big_card, isWide: true %}
+            {% else %}
+                {% render 'product-card', cardProduct: section.settings.big_card, isWide: true %}
+                <div class="product-card dummy"></div>
+                {% render 'product-card', cardProduct: section.settings.small_card %}
+            {% endif %}
+        {%- when '3' -%}
+            {% if section.settings.big_right %}
+                {% render 'product-card', cardProduct: section.settings.small_card %}
+                <div class="product-card dummy"></div>
+                {% render 'product-card', cardProduct: section.settings.big_card, isWide: true %}
+            {% else %}
+                {% render 'product-card', cardProduct: section.settings.big_card, isWide: true %}
+                <div class="product-card dummy"></div>
+                {% render 'product-card', cardProduct: section.settings.small_card %}
+            {% endif %}
+        {%- when '4' -%}
+            {% if section.settings.big_right %}
+                {% render 'product-card', cardProduct: section.settings.small_card %}
+                {% render 'product-card', cardProduct: section.settings.big_card, isWide: true %}
+                <div class="product-card dummy"></div>
+            {% else %}
+                {% render 'product-card', cardProduct: section.settings.big_card, isWide: true %}
+                {% render 'product-card', cardProduct: section.settings.small_card %}
+                <div class="product-card dummy"></div>
+            {% endif %}
+    {% endcase %}
+</div>
+
+{% schema %}
+{
+  "name": "Product row: Large-small",
+  "tag": "section",
+  "class": "big-small-cards",
+  "settings": [
+    {
+      "type": "text",
+      "id": "empty",
+      "label": "Empty Block"
+    },
+    {
+      "id": "big_right",
+      "type": "checkbox",
+      "label": "Big card right"
+    },
+    {
+      "type": "product",
+      "id": "big_card",
+      "label": "Big product card"
+    },
+    {
+      "type": "product",
+      "id": "small_card",
+      "label": "Small product card"
+    }
+  ],
+
+  "presets": [
+    {
+      "name": "Product row: Large-small"
+    }
+  ]
+}
+{% endschema %}

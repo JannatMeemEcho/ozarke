@@ -1,0 +1,32 @@
+{%- if product.metafields.custom.full_width_video != blank -%}
+<div class="c-40">
+    <div class="video-wrapper" id="click-to-play">
+        <div class="overlay">
+            <button class="play">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 56 73"><path d="M56 36.625.5 72.673V.577L56 36.625Z" fill="#EFEFEF"/></svg>
+                {% if section.settings.image %}
+                    <img class="preload" {% if section.settings.image.alt %} alt="{{ section.settings.image.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.image | image_url }}" data-preload-mobile="https:{{ section.settings.image | image_url }}">
+                {% endif %}
+            </button>
+        </div>
+        {% if product.metafields.custom.full_width_video.value.sources[0].url contains 'mp4' %}
+            {% assign videoUrl = product.metafields.custom.full_width_video.value.sources[0].url %}
+        {% else %}
+            {% assign videoUrl = product.metafields.custom.full_width_video.value.sources[1].url %}
+        {% endif %}
+        <video data-url="{{ section.settings.video.sources[0].url }}" preload loop playsinline class="preload bg" data-preload-desktop="https:{{ videoUrl }}" data-preload-mobile="https:{{ videoUrl }}"></video>
+    </div>
+</div>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Video section",
+  "tag": "section",
+  "class": "video-section mw",
+  "presets": [
+    {
+      "name": "Video section"
+    }
+  ]
+}
+{% endschema %}

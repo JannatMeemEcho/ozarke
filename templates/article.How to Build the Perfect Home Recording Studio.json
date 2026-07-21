@@ -1,0 +1,96 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_xkYiaY": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/recording-studio.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>Creativity thrives when technical issues don't get in the way. That's why musicians, podcasters, and voice actors need a dedicated space for their art. Fortunately, thanks to advancements in technology, the dream of recording professional-quality audio from the comfort of your own home is now more accessible than ever. However, where do you begin when transforming a spare room or a quiet corner into your personal sonic sanctuary? </p><p>That’s the question this piece aims to answer. It will guide you through the exciting process of building the perfect home recording studio, from choosing the right gear to optimizing your space for the best possible sound. Let’s dive in; read on below! </p><h2><strong>Choose the Right Room</strong></h2><p>First things first: the location. It’s tempting to jump straight into buying gear, yes, but the room that you choose can make or break your sound quality before a single mic is plugged in. </p><p>For the best results, find a location that's isolated from distractions such as street traffic, laundry machines, or any shared walls where a TV might be blaring. The shape of the room matters, too: rectangular rooms generally work better than square ones because they help reduce echo and standing waves. Bonus points if the room you choose has high ceilings. The more natural diffusion and space your room has, the less you’ll struggle with unwanted reverb.</p><p>As for the flooring, hardwood floors are preferred over carpet because carpets can absorb high frequencies unevenly. Don’t stress too much, though. What matters most is that the room is quiet and can be treated properly (more on that in a bit). </p><h2><strong>Get the Essentials, But Don’t Overspend</strong></h2><p>Many people building out a recording studio at home mistakenly believe that they require the most expensive equipment to get started. The truth is that you absolutely can get a professional sound <em>without </em>breaking the bank. You just need to focus on the core components, which include an audio interface, a decent microphone, headphones or studio monitors, and a DAW (Digital Audio Workstation).</p><p>A large diaphragm condenser microphone will give you that crisp, full sound you’re after if you plan on recording vocals or instruments. Meanwhile, for podcasts or voice work, a dynamic microphone works wonderfully. It's less sensitive to background noise, making it perfect for capturing clear vocals.</p><p>An audio interface connects your mic and instruments to your computer and converts analog sound into digital magic. Choose one with clean preamps and low latency. As for the DAW, don’t be overwhelmed by the many, <em>many</em> options out there. Most of them do pretty much the same thing at the core, so just pick one that feels intuitive. </p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/recording-studio.jpg",
+            "small_img_2": "shopify://shop_images/recording-studio_1.jpg",
+            "big_img": "shopify://shop_images/recording-studio.jpg",
+            "caption": "Picture your living room with these teak acoustic wall slats...gorgeous right?"
+          }
+        },
+        "richtext_efjXQ4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>Acoustic Panels:<br/>Your Secret Weapon for Better Sound</strong></h2><p>Without proper acoustic treatment, even high-end gear can result in recordings that sound like they were made in an empty box. Acoustic treatment is the solution to this common problem. Not to be confused with soundproofing (which keeps sound in or out), <a href=\"https://ozarke.com/collections/wall-panels\"><strong>acoustic panels</strong></a> improve the sound inside your space. </p><p>Indeed, <strong>acoustic panels</strong> are the <em>real </em>hero of any home recording studio. They help absorb sound waves that bounce around your room and cause that dreaded echo or muddy mix. </p><p>As for where to place them, experts have a few recommendations. Start by placing panels at the first reflection points: these are the spots where sound bounces directly from your speakers to your ears, usually on the walls to the left, right, and behind your listening position. Adding bass traps in the corners and a few ceiling panels (often called a “cloud”) can also dramatically tighten your sound.</p><p>Don’t worry, no need to go overboard. A few well-placed panels can go a long way. </p><h2><strong>Set Up Your Desk and Monitors the Right Way</strong></h2><p>Once your room sounds good, it’s time to think about your layout. You’ll want to position your desk so that you’re facing the short wall of the room, with your speakers set up in an equilateral triangle with your ears. This will create a balanced stereo image, which is just a fancy way of saying that your mixes will actually sound how they’re supposed to.</p><p>While you’re at it, avoid pushing your desk up against the wall, as this can exaggerate bass frequencies and mess with your judgment while mixing. Give your monitors some breathing room, and consider putting them on stands or isolation pads to reduce vibrations.</p><p>Finally, make sure that you keep your gear tidy and within easy reach. Nothing kills creativity faster than having to fumble with cables or knocking over a mic stand. </p><p> </p><p>–</p><p> </p><p>Building the perfect recording studio at home is<br/>a journey, not a one-day project. Your gear, setup, and even the entire room<br/>itself is bound to evolve over time as your needs and preferences change. So,<br/>take it one step at a time. Before you know it, you should have a home studio<br/>that sounds incredible. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m",
+        "richtext_efjXQ4"
+      ],
+      "settings": {
+        "cta_text": "Shop Wall Panels",
+        "cta_link": "shopify://collections/wall-panels"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_xkYiaY",
+    "article-body",
+    "our-promise"
+  ]
+}

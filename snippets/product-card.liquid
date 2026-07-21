@@ -1,0 +1,46 @@
+{% assign colorSwatchArr = collections['all-items'].metafields.custom.color_swatches.value %}
+<a href="{{ cardProduct.url }}" class="product-card prefetch-inview mw{% if isWide %} wide{% endif %}{% if extraClass %} {{ extraClass }}{% endif %}"{% if lth %} style="--lth: {{ lth }};--htl: {{ htl }};--az: {{ az }};--za: {{ za }};--new: {{ new }};"{% endif %}>
+    <div class="product-image">
+        <div class="product-asset">
+        {% comment %}<div class="hover-state">{% endcomment %}
+            {% comment %}<img class="preload"{% if cardProduct.images[1].alt %} alt="{{ cardProduct.images[1].alt }}"{% endif %} data-preload-desktop="https:{{ cardProduct.images[1] | image_url: width: 800 }}" data-preload-mobile="https:{{ cardProduct.images[1] | image_url: width: 550 }}">{% endcomment %}
+        {% comment %}</div>{% endcomment %}
+            <img class="{% if preloadClass %}{{ preloadClass }}{% else %}preload{% endif %}"{% if cardProduct.images[0].alt %} alt="{{ cardProduct.images[0].alt }}"{% endif %} data-preload-desktop="https:{{ cardProduct.images[0] | image_url: width: 900 }}" data-preload-mobile="https:{{ cardProduct.images[0] | image_url: width: 500 }}">
+        </div>
+    </div>
+    <div class="bottom">
+        <div class="product-name">{{ cardProduct.title }}
+            {% comment %}<button><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 18 16"><path d="m8.749 2.247.014.014.354-.364a4.587 4.587 0 1 1 6.485 6.485V8.38l-.007.007-6.845 6.9-.515-.52c-.533-.541-1.262-1.28-2.05-2.076A698.17 698.17 0 0 0 1.9 8.385C1.042 7.536.5 6.377.5 5.087A4.587 4.587 0 0 1 5.087.5c1.293 0 2.46.535 3.294 1.396l.354.365.014-.014Z" stroke="#1A1A1A"/></svg></button>{% endcomment %}
+        </div>
+        <div class="price-wrapper">
+            <span>{{ cardProduct.price | money | strip_html }}</span>
+            {% if cardProduct.compare_at_price != blank and cardProduct.compare_at_price > 0 %}
+                <div class="compare-at-price">{{ cardProduct.compare_at_price | money | strip_html }}</div>
+            {% endif %}
+        </div>
+        {% unless cardProduct.has_only_default_variant == true %}
+            <div class="color-options-wrapper">
+                {% for option in cardProduct.options_with_values %}
+                    {% for value in option.values %}
+                        {% for swatch in colorSwatchArr %}
+                            {% assign splitSwatch = swatch | split: ': ' %}
+                            {% if splitSwatch[0] == value %}
+                                {% if splitSwatch[1] contains "," %}
+                                    {% assign colorsSplit = splitSwatch[1] | split: ', ' %}
+                                    {% assign colorsLength = colorsSplit | size %}
+                                    <button class="color-option multiple-colors{% if colorsLength == 2 %} two{% elsif colorsLength == 3 %} three{% else %} four{% endif %}" data-value="{{ value }}">
+                                        {% for color in colorsSplit %}
+                                            <span style="--bgColor: {{ colorsSplit[forloop.index0] }}"></span>
+                                        {% endfor %}
+                                    </button>
+                                {% else %}
+                                    <button class="color-option" data-value="{{ value }}"><span style="--bgColor: {{ splitSwatch[1] }}"></span></button>
+                                {% endif %}
+                            {% endif %}
+                        {% endfor %}
+                    {% endfor %}
+                {% endfor %}
+            </div>
+        {% endunless %}
+    </div>
+</a>

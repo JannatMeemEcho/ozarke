@@ -1,0 +1,151 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "editorial-hero": {
+      "type": "editorial-hero",
+      "settings": {
+        "header": "Shop the\u2028Look",
+        "text": "<p><strong>Lorem ipsum dolor sit amet consectetur. <\/strong>Sed quis suscipit urna tellus pretium tellus enim. Sed sodales aliquam eu sapien nullam. Adipiscing nam turpis nullam est nulla in elementum.<\/p>",
+        "left_image": "shopify:\/\/shop_images\/Babajide_48.4inch_Cloud_Shape_Brown_four_leg_Coffee_Table.jpg_1.jpg",
+        "right_image": "shopify:\/\/shop_images\/WOOD_BOWLS_WALNUT_SERVING_898FINALCreditJasonVarney_1200x_1.jpg"
+      }
+    },
+    "three_small_ypcJTM": {
+      "type": "three-small",
+      "blocks": {
+        "products_xdA8KP": {
+          "type": "products",
+          "settings": {
+            "product": "acoustic-panel-tiles"
+          }
+        },
+        "products_NrMUYn": {
+          "type": "products",
+          "settings": {
+            "product": "ozarke-wood-slat-wall-panel"
+          }
+        },
+        "products_KL8Bqz": {
+          "type": "products",
+          "settings": {
+            "product": "absolute-black-granite-coffee-table"
+          }
+        }
+      },
+      "block_order": [
+        "products_xdA8KP",
+        "products_NrMUYn",
+        "products_KL8Bqz"
+      ],
+      "settings": {
+        "empty": "2"
+      }
+    },
+    "big_small_card_xiTQcQ": {
+      "type": "big-small-card",
+      "settings": {
+        "big_right": true,
+        "big_card": "acoustic-panel-tiles",
+        "small_card": "acoustic-color-wooden-wall-slat-panel"
+      }
+    },
+    "three_small": {
+      "type": "three-small",
+      "blocks": {
+        "products_xdA8KP": {
+          "type": "products",
+          "settings": {
+            "product": "acoustic-panel-tiles"
+          }
+        },
+        "products_NrMUYn": {
+          "type": "products",
+          "settings": {
+            "product": "ozarke-wood-slat-wall-panel"
+          }
+        },
+        "products_KL8Bqz": {
+          "type": "products",
+          "settings": {
+            "product": "absolute-black-granite-coffee-table"
+          }
+        }
+      },
+      "block_order": [
+        "products_xdA8KP",
+        "products_NrMUYn",
+        "products_KL8Bqz"
+      ],
+      "settings": {
+        "empty": "3"
+      }
+    },
+    "big_small_card": {
+      "type": "big-small-card",
+      "settings": {
+        "big_right": true,
+        "big_card": "acoustic-panel-tiles",
+        "small_card": "acoustic-color-wooden-wall-slat-panel"
+      }
+    },
+    "big_small_card_6DerrK": {
+      "type": "big-small-card",
+      "settings": {
+        "big_right": false,
+        "big_card": "acoustic-slimwide-tiles",
+        "small_card": "acoustic-wide-slat-panel"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom-text_n4Q7iX": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom-text_N7Wb4m": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom-text_G8w4gU": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom-text_n4Q7iX",
+        "bottom-text_N7Wb4m",
+        "bottom-text_G8w4gU"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "editorial-hero",
+    "three_small_ypcJTM",
+    "big_small_card_xiTQcQ",
+    "three_small",
+    "big_small_card",
+    "big_small_card_6DerrK",
+    "our-promise"
+  ]
+}

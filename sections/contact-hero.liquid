@@ -1,0 +1,72 @@
+<div class="c-40">
+    <div class="top">
+        <h1 id="entrance-header">{{ section.settings.header }}</h1>
+        <div class="text">{{ section.settings.text }}</div>
+    </div>
+    <div class="bottom">
+        <div class="btn-wrapper">
+            {% for block in section.blocks %}
+                <a href="{{ block.settings.url }}" target="_blank">
+                    <p>{{ block.settings.copy }}</p>
+                </a>
+            {% endfor %}
+        </div>
+        <div class="image-wrapper">
+            <img class="preload-critical" {% if section.settings.hero_image.alt %} alt="{{ section.settings.hero_image.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.hero_image | image_url: width: 1800 }}" data-preload-mobile="https:{{ section.settings.hero_image_mobile | image_url: width: 500 }}">
+        </div>
+    </div>
+</div>
+
+{% schema %}
+    {
+        "name": "Contact hero",
+        "tag": "section",
+        "class": "contact-hero mw",
+        "settings": [
+            {
+                "id": "header",
+                "type": "text",
+                "label": "Header"
+            },
+            {
+                "id": "text",
+                "type": "richtext",
+                "label": "Text"
+            },
+            {
+                "id": "hero_image",
+                "type": "image_picker",
+                "label": "Hero Image"
+            },
+            {
+                "id": "hero_image_mobile",
+                "type": "image_picker",
+                "label": "Hero Image Mobile"
+            }
+        ],
+        "blocks": [
+            {
+                "name": "Buttons",
+                "type": "buttons",
+                "limit": 3,
+                "settings": [
+                    {
+                        "id": "copy",
+                        "type": "richtext",
+                        "label": "Copy"
+                    },
+                    {
+                        "id": "url",
+                        "type": "text",
+                        "label": "URL"
+                    }
+                ]
+            }
+        ],
+        "presets": [
+            {
+                "name": "Text + Image Hero"
+            }
+        ]
+    }
+{% endschema %}

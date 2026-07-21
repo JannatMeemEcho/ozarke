@@ -1,0 +1,72 @@
+
+<div class="c-40">
+    <div class="top">
+        <img class="preload-critical" {% if section.settings.image.alt %} alt="{{ section.settings.image.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.image | image_url: width: 1800 }}" data-preload-mobile="https:{{ section.settings.image | image_url: width: 500 }}">
+        <div class="inner">
+          <h1>{{ section.settings.header }}</h1>
+          <div class="page-search-form">
+              <form action="">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 21 23"><circle cx="9" cy="9" r="8" stroke="#EFEFEF" stroke-width="2"/><path d="m14.61 15.868 5.656 5.657" stroke="#EFEFEF" stroke-width="2"/></svg>
+                  <input type="text" placeholder="Search" name="" value="">
+              </form>
+          </div>
+        </div>
+    </div>
+    <div class="bottom">
+        {% for block in section.blocks %}
+            <a class="block" href="{{ block.settings.url }}"{% if block.settings.url contains "https" %} target="_blank"{% endif %}>
+                <div class="title">{{ block.settings.title }}</div>
+                <div class="text">{{ block.settings.copy }}</div>
+            </a>
+        {% endfor %}
+    </div>
+</div>
+
+  {% schema %}
+  {
+    "name": "Support Hero",
+    "tag": "section",
+    "class": "faq-hero mw",
+    "settings": [
+      {
+        "id": "header",
+        "type": "text",
+        "label": "Header"
+      },
+      {
+        "id": "image",
+        "type": "image_picker",
+        "label": "Image"
+      }
+    ],
+    "blocks": [
+        {
+            "name": "Topics",
+            "type": "topics",
+            "limit": 6,
+            "settings": [
+                {
+                    "type": "url",
+                    "id": "url",
+                    "label": "URL"
+                },
+                {
+                  "type": "text",
+                  "id": "title",
+                  "label": "Title"
+                },
+                {
+                  "type": "text",
+                  "id": "copy",
+                  "label": "Copy"
+                }
+            ]
+        }
+      ],
+    "presets": [
+      {
+        "name": "Support Hero"
+      }
+    ]
+  }
+  {% endschema %}

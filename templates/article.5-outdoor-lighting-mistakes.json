@@ -1,0 +1,95 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_4XA4YB": {
+      "type": "article-hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/Immense_OutdoorLamp_5.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><a href=\"https://ozarke.com/collections/outdoor-lighting\" target=\"_blank\"><strong>Outdoor lighting</strong></a> can be so transformative. It lends charm, functionality and security to your home’s exterior; it’s the final touch that makes your patio feel cozy, your garden magical, and your poolside area and driveway safe.</p><p>Getting it just right can be tricky, though, even for the most experienced among us. There are plenty of common mistakes that you could still fall prey to, even if you think that you’re a pro at lighting. Fortunately, most of these errors are simple enough to fix.</p><p>To that end, here are some of the top outdoor lighting mistakes that you might be making, as well as how to avoid them.</p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/MicrosoftTeams-image_43.jpg",
+            "small_img_2": "shopify://shop_images/SvelteOutdoor_4000K_b834cf5b-6de4-4bbe-8dc6-823e89a7452d.jpg",
+            "big_img": "shopify://shop_images/Ozarke_Cam02_01.jpg",
+            "caption": ""
+          }
+        },
+        "richtext_efjXQ4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Overlighting Your Space</strong></p><p>Here’s something that every homeowner has felt tempted to do at least once: flooding their yard with light so that absolutely <em>everything </em>is visible. Did you know, though, that this can backfire in more ways than one?</p><p>Overdoing it with your outdoor lighting can make your exterior spaces feel harsh and uninviting. It can feel like you’re in a sports stadium, instead of creating a warm and welcoming glow. There’s also the glare, which isn’t just unpleasant – it can actually make it <em>more</em> difficult to see.</p><p>Instead, aim for subtlety in your outdoor lighting. Consider implementing light in layers, using a mix of ambient, task, and accent lights to highlight (pun intended) and accentuate key areas without overpowering the entire tableau. Path lights should be used to guide, not blind, for example; your patio should feel cozy, not like it’s under interrogation.</p><p><strong>Ignoring Shadows and Angles</strong></p><p>Modern outdoor lighting isn’t just about the lights themselves. Another common mistake is not considering how shadows and angles play into the overall effect. When you place a light without thinking about where it will cast shadows, you might accidentally highlight the wrong features or create odd, unflattering effects.</p><p>Here’s one example: placing lights directly in front of a wall or tree might make your yard look flat, uninteresting, and uninspired. To avoid this, try experimenting with uplighting and downlighting to create depth and drama instead. A soft light aimed upward at a tree can emphasize its height and beauty, while downlighting from a pergola can mimic the soft glow of moonlight.</p><p><strong>Choosing the Wrong Bulbs</strong></p><p>You might think that one bulb is the same as all the others, but you’d be wrong. Though they might all perform the same function, not all bulbs are created equal – and using the wrong ones can ruin the look and feel of your outdoor space.</p><p>One of the biggest mistakes is picking bulbs that are too cool or too warm in tone. Bright white lights tend to feel clinical; on the other hand, bulbs that are too yellow can make your space feel dated.</p><p>For a natural and inviting glow, stick to bulbs with a color temperature between 2700K and 3000K. Brightness should also be considered thoughtfully – lumens matter! For pathways and accent lighting, you don’t need anything too intense. Let your lights enhance, not overpower, the surroundings.</p><p><strong>Neglecting the Practical Side</strong></p><p>How your exteriors look when they’re lit is important, but don’t forget about functionality. It’s easy to get caught up in how beautiful your lights look and completely forget about whether they actually work for your needs. A couple of examples of this include pathway lights that aren’t spaced properly (they won’t guide you effectively) or motion sensor lights that don’t cover the right areas (they won’t provide the security that you’re hoping for).</p><p>That’s why it’s important to think about how you’ll use your outdoor space. Are there areas where you’ll need more light for cooking or entertaining, perhaps? What about safety? Are all the steps and walkways adequately illuminated? Taking a step back and looking at your lighting plan with practicality in mind can make a world of difference.</p><p><strong>Forgetting About Energy Efficiency</strong></p><p>It’s easy to get caught up in the details when you’re on the quest for the perfect outdoor lighting. However, there’s one factor that you shouldn’t overlook: saving energy and money.</p><p>If you’re still using old-school incandescent bulbs, it’s time for an upgrade. Not only are incandescent bulbs terribly inefficient (and bad for the planet, by extension), they also tend to need to be frequently replaced.</p><p>We can’t extol the virtues of LEDs enough here on Ozarke. They last much longer, and they also use significantly less energy. They’re also available in various styles and colors – just take a look at our wide variety of options – which means that you don’t have to sacrifice aesthetics for efficiency.</p><p>Outdoor lighting is both an art and a science. It might be easy to fall into some of these common mistakes, but a little thought and planning can go a long way.</p><p>Looking for the best in modern outdoor lighting? You’re already in the right place! We specialize in a variety of <a href=\"https://ozarke.com/collections/lighting-fixtures\" target=\"_blank\"><strong>modern lighting solutions</strong></a> for both indoor and outdoor spaces. Browse through our online catalog or get in touch with us directly for more information.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m",
+        "richtext_efjXQ4"
+      ],
+      "settings": {
+        "cta_text": "Shop Outdoor Lighting",
+        "cta_link": "shopify://collections/outdoor-lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_4XA4YB",
+    "article-body",
+    "our-promise"
+  ]
+}

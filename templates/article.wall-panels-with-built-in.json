@@ -1,0 +1,89 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_xkYiaY": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/outdoor-light.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>Wall panels with built-in lighting are becoming an essential feature in modern homes, offering a perfect blend of functionality and style. These innovative designs not only provide ambient lighting but also serve as a stylish addition to your home’s decor. In this blog, we’ll dive into the benefits of wall panels with built-in lighting, how they work, and why they should be on your radar for your next home renovation or design project.</p><h3><strong>Why Wall Panels with Built-in Lighting Are a Game Changer</strong></h3><p>Wall panels with integrated lighting provide more than just a light source—they’re an all-in-one solution that enhances both the decor and functionality of any room. Whether you're creating a cozy reading nook, a modern living room, or an elegant hallway, these panels offer soft, even lighting that transforms the ambiance of your space. Plus, they eliminate the need for bulky lamps or additional fixtures, making them perfect for smaller rooms or minimalist designs.</p><p><strong>Key Benefits of Wall Panels with Built-in Lighting:</strong></p><ul><li><strong>Space-Saving</strong>: Wall panels replace the need for separate lighting fixtures, saving space.<br/><br/></li><li><strong>Ambient Lighting</strong>: Perfect for creating a relaxed, soft-lit atmosphere that complements modern interiors.<br/><br/></li><li><strong>Sleek & Minimal</strong>: These panels seamlessly integrate into your walls, offering a minimalist design that doesn’t compromise on style.<br/><br/></li></ul><h3><strong>LED Wall Panels: The Future of Lighting</strong></h3><p>LED technology has made its way into wall panel designs, offering energy-efficient lighting with long-lasting durability. LED wall panels are not only environmentally friendly but also provide the perfect amount of illumination for any room. Whether you choose warm or cool light, LED panels offer adjustable brightness and can even be customized to match the mood of your space.</p><p><strong>Why Choose LED Wall Panels?</strong></p><ul><li><strong>Energy Efficiency</strong>: LED lights consume significantly less energy than traditional bulbs.<br/><br/></li><li><strong>Customizable Brightness</strong>: Control the brightness to suit your specific needs, from a cozy ambiance to full illumination.<br/><br/></li><li><strong>Long Lifespan</strong>: LED panels last longer, saving you money and reducing maintenance costs.<br/><br/></li></ul><p><a href=\"https://ozarke.com/collections/wall-lighting\"><span style=\"text-decoration:underline\">Wall Lighting Collection</span></a>,<a href=\"https://ozarke.com/collections/wall-panels\"> <span style=\"text-decoration:underline\">LED Wall Panels</span></a>.</p><h3><strong>How to Style Your Home with Wall Panels and Lighting</strong></h3><p>Wall panels with built-in lighting are versatile enough to suit any room in your home, from the living room to the bedroom, hallway, or even the bathroom. With a variety of designs, finishes, and sizes available, you can customize your panels to create the perfect lighting effect for your space.</p><p><strong>Styling Tips:</strong></p><ul><li><strong>Living Rooms</strong>: Use large, feature wall panels to create a bold statement while maintaining ambient lighting.<br/><br/></li><li><strong>Bedrooms</strong>: Install smaller panels above the bed or along the walls to create a relaxing, sleep-friendly environment.<br/><br/></li><li><strong>Hallways</strong>: Add panels along the hallway to brighten the space and create an inviting atmosphere.<br/><br/></li></ul><h3><strong>Wall Panels with Lighting: The Best of Both Worlds</strong></h3><p>What makes wall panels with built-in lighting truly stand out is how they blend functionality with style. They’re not just about providing light—they’re an integral part of your home’s design. These panels can be used as focal points in your rooms, enhancing your home’s overall aesthetic while serving as the perfect light source.</p><p><strong>Perfect for Modern and Minimalist Homes:</strong></p><ul><li>Wall panels with lighting are a perfect fit for homes with a modern, minimalist design. Their sleek appearance complements clean lines and neutral colors, making them ideal for contemporary spaces.<br/><br/></li></ul><h3><strong>Conclusion: Transform Your Home with Wall Panels and Built-in Lighting</strong></h3><p>Wall panels with built-in lighting are revolutionizing the way we think about home design. Offering functionality, style, and energy efficiency, these panels are the perfect solution for anyone looking to elevate their home’s lighting. With so many styles and options to choose from, you can create the perfect atmosphere in any room.</p><p><em>Internal Links</em>:<a href=\"https://ozarke.com/collections/wall-lighting\"> <span style=\"text-decoration:underline\">Wall Lighting Collection</span></a>,<a href=\"https://ozarke.com/collections/wall-panels\"> <span style=\"text-decoration:underline\">Wall Panels Collection</span></a></p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/outdoor-light-3.jpg",
+            "small_img_2": "shopify://shop_images/outdoor-light-2.jpg",
+            "big_img": "shopify://shop_images/outdoor-light.jpg",
+            "caption": "Picture your living room with these teak acoustic wall slats...gorgeous right?"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m"
+      ],
+      "settings": {
+        "cta_text": "Shop Outdoor Lighting",
+        "cta_link": "shopify://collections/outdoor-lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_xkYiaY",
+    "article-body",
+    "our-promise"
+  ]
+}

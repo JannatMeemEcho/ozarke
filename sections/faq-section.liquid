@@ -1,0 +1,65 @@
+{%- if product.metafields.custom.faqs != blank or section.settings.header != blank -%}
+<div class="c-40">
+    <div class="header">{% if template.name == 'product' %}FAQs{% else %}{{ section.settings.header }}{% endif %}</div>
+    <div class="right">
+        {% if template.name == 'product' %}
+            {% assign faqs = product.metafields.custom.faqs.value %}
+            {% for faq in faqs %}
+                <div class="drawer">
+                    <div class="title">{{ faq.question.value }}<span>+</span></div>
+                    <div class="drawer-items">
+                        <div class="rich-text">{{ faq.answer | metafield_tag }}</div>
+                    </div>
+                </div>
+            {% endfor %}
+        {% else %}
+            {% for block in section.blocks %}
+                <div class="drawer">
+                    <div class="title">{{ block.settings.question }}<span>+</span></div>
+                    <div class="drawer-items">
+                        <div class="rich-text">{{ block.settings.answer }}</div>
+                    </div>
+                </div>
+            {% endfor %}
+        {% endif %}
+    </div>
+</div>
+{%- endif -%}
+
+{% schema %}
+  {
+    "name": "FAQ's",
+    "tag": "section",
+    "class": "faq-section mw",
+    "settings": [
+      {
+        "id": "header",
+        "type": "text",
+        "label": "Header"
+      }
+    ],
+    "blocks": [
+      {
+          "name": "FAQ",
+          "type": "faq",
+          "settings": [
+              {
+                "type": "text",
+                "id": "question",
+                "label": "Question"
+              },
+              {
+                "type": "richtext",
+                "id": "answer",
+                "label": "Answer"
+              }
+          ]
+        }
+    ],
+    "presets": [
+    {
+      "name": "FAQ's"
+    }
+  ]
+  }
+{% endschema %}

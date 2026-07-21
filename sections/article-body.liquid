@@ -1,0 +1,170 @@
+<div class="c-40">
+    {% for block in section.blocks %}
+        {% case block.type %}
+            {% when 'richtext' %}
+                <div class="richtext">{{ block.settings.richtext }}</div>
+        {% endcase %}
+        {% case block.type %}
+            {% when 'list' %}
+                <div class="list">
+                    <div class="list-item"><span>1.</span><div>{{ block.settings.list_1 }}</div></div>
+                    <div class="list-item"><span>2.</span><div>{{ block.settings.list_2 }}</div></div>
+                    <div class="list-item"><span>3.</span><div>{{ block.settings.list_3 }}</div></div>
+                    {% if block.settings.list_4 != blank %}
+                        <div class="list-item"><span>4.</span><div>{{ block.settings.list_4 }}</div></div>
+                    {% endif %}
+                    {% if block.settings.list_5 != blank %}
+                        <div class="list-item"><span>5.</span><div>{{ block.settings.list_5 }}</div></div>
+                    {% endif %}
+                    {% if block.settings.list_6 != blank  %}
+                        <div class="list-item"><span>6.</span><div>{{ block.settings.list_6 }}</div></div>
+                    {% endif %}
+                </div>
+        {% endcase %}
+        {% case block.type %}
+            {% when 'images' %}
+                <div class="img-wrapper{% if block.settings.big_left %} left{% endif %}">
+                    <div class="imgs-caption">
+                        {% if block.settings.small_img_1 != blank or block.settings.small_img_2 != blank %}
+                            <div class="top">
+                                {% if block.settings.small_img_1 != blank %}
+                                    <img class="preload" {% if block.settings.small_img_1.alt %} alt="{{ block.settings.small_img_1.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.small_img_1 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.small_img_1 | image_url: width: 500 }}">
+                                {% endif %}
+                                {% if block.settings.small_img_2 != blank %}
+                                    <img class="preload" {% if block.settings.small_img_2.alt %} alt="{{ block.settings.small_img_2.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.small_img_2 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.small_img_2 | image_url: width: 500 }}">
+                                {% endif %}
+                            </div>
+                        {% endif %}
+                        <div class="caption">{{ block.settings.caption }}</div>
+                    </div>
+                    <div class="big-img">
+                        <img class="preload" {% if block.settings.big_img.alt %} alt="{{ block.settings.big_img.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.big_img | image_url }}" data-preload-mobile="https:{{ block.settings.big_img | image_url }}">
+                    </div>
+                </div>
+                <div class="slider no-drag-free no-loop-mobile" data-at="767">
+                    <div class="slides">
+                        <div class="inner">
+                            {% if block.settings.small_img_1 != blank %}
+                                <img class="preload slide" {% if block.settings.small_img_1.alt %} alt="{{ block.settings.small_img_1.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.small_img_1 | image_url }}" data-preload-mobile="https:{{ block.settings.small_img_1 | image_url }}">
+                            {% endif %}
+                            {% if block.settings.small_img_2 != blank %}
+                                <img class="preload slide" {% if block.settings.small_img_2.alt %} alt="{{ block.settings.small_img_2.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.small_img_2 | image_url }}" data-preload-mobile="https:{{ block.settings.small_img_2 | image_url }}">
+                            {% endif %}
+                            {% if block.settings.big_img != blank %}
+                                <img class="preload slide" {% if block.settings.big_img.alt %} alt="{{ block.settings.big_img.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.big_img | image_url }}" data-preload-mobile="https:{{ block.settings.big_img | image_url }}">
+                            {% endif %}
+                        </div>
+                    </div>
+                    <div class="caption">{{ block.settings.caption }}</div>
+                </div>
+        {% endcase %}
+    {% endfor %}
+    {% if section.settings.cta_text != blank %}
+        <a class="btn" href="{{ section.settings.cta_link }}">{{ section.settings.cta_text }}</a>
+    {% endif %}
+  </div>
+
+{% schema %}
+    {
+       "name": "Article Body",
+        "tag": "section",
+        "class": "article-body mw",
+        "settings": [
+            {
+                "id": "cta_text",
+                "type": "text",
+                "label": "CTA Text"
+            },
+            {
+                "id": "cta_link",
+                "type": "url",
+                "label": "CTA Link"
+            }
+        ],
+        "blocks": [
+            {
+                "name": "Richtext",
+                "type": "richtext",
+                "settings": [
+                    {
+                        "id": "richtext",
+                        "type": "richtext",
+                        "label": "Richtext"
+                    }
+                ]
+            },
+            {
+                "name": "List",
+                "type": "list",
+                "settings": [
+                    {
+                        "id": "list_1",
+                        "type": "richtext",
+                        "label": "List item"
+                    },
+                    {
+                        "id": "list_2",
+                        "type": "richtext",
+                        "label": "List item"
+                    },
+                    {
+                        "id": "list_3",
+                        "type": "richtext",
+                        "label": "List item"
+                    },
+                    {
+                        "id": "list_4",
+                        "type": "richtext",
+                        "label": "List item"
+                    },
+                    {
+                        "id": "list_5",
+                        "type": "richtext",
+                        "label": "List item"
+                    },
+                    {
+                        "id": "list_6",
+                        "type": "richtext",
+                        "label": "List item"
+                    }
+                ]
+            },
+            {
+                "name": "Images",
+                "type": "images",
+                "settings": [
+                    {
+                        "id": "big_right",
+                        "type": "checkbox",
+                        "label": "Big image right"
+                    },
+                    {
+                        "id": "small_img_1",
+                        "type": "image_picker",
+                        "label": "Small Image"
+                    },
+                    {
+                        "id": "small_img_2",
+                        "type": "image_picker",
+                        "label": "Small Image"
+                    },
+                    {
+                        "id": "big_img",
+                        "type": "image_picker",
+                        "label": "Big Image"
+                    },
+                    {
+                        "id": "caption",
+                        "type": "text",
+                        "label": "Caption"
+                    }
+                ]
+            }
+        ],
+        "presets": [
+            {
+                "name": "Article Body"
+            }
+        ]
+    }
+{% endschema %}

@@ -1,0 +1,92 @@
+<div class="c-40">
+    {% for block in section.blocks %}
+        {%- case block.type -%}
+            {%- when '@app' -%}
+                <div class="title-form">
+                    <h2>Join Us</h2>
+                    <div class="left">
+                        {% render block %}
+                    </div>
+                </div>
+        {% endcase %}
+        {% case block.type %}
+            {% when 'title_list' %}
+                <div class="title-list">
+                    <h2>{{ block.settings.title }}</h2>
+                    <div class="list left">
+                        <div class="list-item">{{ block.settings.list_1 }}</div>
+                        <div class="list-item">{{ block.settings.list_2 }}</div>
+                        <div class="list-item">{{ block.settings.list_3 }}</div>
+                        {% if block.settings.list_4 != blank %}
+                            <div class="list-item">{{ block.settings.list_4 }}</div>
+                        {% endif %}
+                        {% if block.settings.list_5 != blank %}
+                            <div class="list-item">{{ block.settings.list_5 }}</div>
+                        {% endif %}
+                        {% if block.settings.list_6 != blank  %}
+                            <div class="list-item">{{ block.settings.list_6 }}</div>
+                        {% endif %}
+                    </div>
+                </div>
+        {% endcase %}
+    {% endfor %}
+</div>
+
+{% schema %}
+{
+  "name": "Trade main",
+  "tag": "section",
+  "class": "trade-main mw",
+  "blocks": [
+    {
+      "name": "Title + list",
+      "type": "title_list",
+      "settings": [
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Title"
+        },
+        {
+          "id": "list_1",
+          "type": "text",
+          "label": "List item"
+        },
+        {
+          "id": "list_2",
+          "type": "text",
+          "label": "List item"
+        },
+        {
+          "id": "list_3",
+          "type": "text",
+          "label": "List item"
+        },
+        {
+          "id": "list_4",
+          "type": "text",
+          "label": "List item"
+        },
+        {
+          "id": "list_5",
+          "type": "text",
+          "label": "List item"
+        },
+        {
+          "id": "list_6",
+          "type": "text",
+          "label": "List item"
+        }
+      ]
+    },
+    {
+      "type": "@app"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Trade main"
+    }
+  ]
+}
+{% endschema %}

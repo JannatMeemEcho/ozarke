@@ -1,0 +1,394 @@
+{% assign tags = collection.all_tags %}
+{% assign tagsSize = tags | size %}
+{% assign productDataString = "" %}
+
+{% assign lth_ids_string = '' %}
+{% assign htl_ids_string = '' %}
+{% assign az_ids_string = '' %}
+{% assign za_ids_string = '' %}
+{% assign new_ids_string = '' %}
+
+
+{% paginate collection.products by 3000 %}
+  {% assign sortedLTH = collection.products | sort: 'price' %}
+  {% assign sortedHTL = sortedLTH | reverse %}
+  {% assign sortedAZ = collection.products | sort: 'title' %}
+  {% assign sortedZA = sortedAZ | reverse %}
+  {% assign sortedNew = collection.products | sort: 'created_at' %}
+  {% for product in sortedLTH %}
+    {% assign lth_ids_string = lth_ids_string | append: product.id | append: ',' %}
+  {% endfor %}
+  {% for product in sortedHTL %}
+    {% assign htl_ids_string = htl_ids_string | append: product.id | append: ',' %}
+  {% endfor %}
+  {% for product in sortedAZ %}
+    {% assign az_ids_string = az_ids_string | append: product.id | append: ',' %}
+  {% endfor %}
+  {% for product in sortedZA %}
+    {% assign za_ids_string = za_ids_string | append: product.id | append: ',' %}
+  {% endfor %}
+  {% for product in sortedNew %}
+    {% assign new_ids_string = new_ids_string | append: product.id | append: ',' %}
+  {% endfor %}
+{% endpaginate %}
+
+{% assign lth_ids = lth_ids_string | split: ',' %}
+{% assign htl_ids = htl_ids_string | split: ',' %}
+{% assign az_ids = az_ids_string | split: ',' %}
+{% assign za_ids = za_ids_string | split: ',' %}
+{% assign new_ids = new_ids_string | split: ',' %}
+
+
+
+<div class="collection-hero c-40">
+    <h1 id="entrance-header">
+        {% if collection.metafields.custom.collection_nice_name != blank %}
+            {{ collection.metafields.custom.collection_nice_name }}
+        {% else %}
+            {{ collection.title }}
+        {% endif %}
+    </h1>
+    <div class="bottom">
+        <p class="product-count-wrapper"><span class="product-count">{{ collection.all_products_count }}</span> Products</p>
+        {% comment %} <div class="description">{{ collection.description }}</div> {% endcomment %}
+        <div class="description">
+            {{ collection.description }}
+        </div>
+    </div>
+</div>
+
+{% comment %}
+
+* Body Color
+* Emitting Color
+* Sand Color
+* Wood Color
+* Slat Color
+
+{% endcomment %}
+
+<div class="collection-grid c-40" id="collection-grid" data-product-data="{% paginate collection.products by 3000 %}{% for thisProduct in collection.products  %}{% if forloop.index0 != 0 %}|||{% endif %}{{ thisProduct.available }}||{{ thisProduct.price | money_without_currency | strip_html }}{% if thisProduct.options_by_name['emitting color'] %}||{% for value in thisProduct.options_by_name['emitting color'].values  %}{{ value }}{% endfor %}{% endif %}{% endfor %}{% endpaginate %}">
+    <div class="filters">
+
+
+        <div class="collection-filters applied-filters"{% if collection.handle != 'all' %} data-name="{% if collection.metafields.custom.collection_nice_name != blank %}{{ collection.metafields.custom.collection_nice_name }}{% else %}{{ collection.title }}{% endif %}"{% endif %}>
+
+            {% assign subLinks = '' %}
+            {% assign backCollectionUrl = '/collections/all-items' %}
+
+          
+          
+            {% for link in linklists.nav-menu-one.links %}
+                 
+                {% comment %}{{ link.url }}||{{ request.path }}{% endcomment %}
+                {% if link.url == request.path and link.links != blank %}
+                    {% for sublink in link.links %}
+                        {% assign subLinks = subLinks | append: sublink.title | append: '||' | append: sublink.url %}
+                        {% unless forloop.last %}
+                            {% assign subLinks = subLinks | append: '|||' %}
+                        {% endunless %}
+                    {% endfor %}
+                    {% break %}
+                {% endif %}
+            {% endfor %}
+            {% if subLinks == '' %}
+                {% for link in linklists.nav-menu-one.links %}
+                    {% comment %}{{ link.url }}||{{ request.path }}{% endcomment %}
+                    {% if link.links != blank %}
+                        {% for sublink in link.links %}
+                            {% if sublink.url == request.path and sublink.links != blank %}
+                                {% for subSubink in sublink.links %}
+                                    {% assign subLinks = subLinks | append: subSubink.title | append: '||' | append: subSubink.url %}
+                                    {% unless forloop.last %}
+                                        {% assign subLinks = subLinks | append: '|||' %}
+                                    {% endunless %}
+                                {% endfor %}
+                                {% break %}
+                            {% endif %}
+                        {% endfor %}
+                    {% endif %}
+                {% endfor %}
+            {% endif %}
+
+            {% for link in linklists.nav-menu-one.links %}
+                {% if link.links != blank %}
+                    {% for sublink in link.links %}
+                        {% if sublink.url == request.path %}
+                            {% assign backCollectionUrl = link.url %}
+                        {% endif %}
+                    {% endfor %}
+                    {% if backCollectionUrl == '/collections/all-items' %}
+                     
+                        {% for sublink in link.links %}
+                            {% if sublink.links != blank %}
+                                {% for subSublink in sublink.links %}
+                                    {% if subSublink.url == request.path %}
+                                        {% assign backCollectionUrl = sublink.url %}
+                                    {% endif %}
+                                {% endfor %}
+                            {% endif %}
+                        {% endfor %}
+                    {% endif %}
+                {% endif %}
+            {% endfor %}
+
+            {% if collection.handle != 'all-items' %}
+                
+                <a class="btn black prefetch-critical" href="{{ backCollectionUrl }}" title="View all products">
+                    {% if collection.metafields.custom.collection_nice_name != blank %}
+                        {{ collection.metafields.custom.collection_nice_name }}
+                    {% else %}
+                        {{ collection.title }}
+                        
+                    {% endif %}
+                    <span class="icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 14"><path fill-rule="evenodd" clip-rule="evenodd" d="M13.678 2.364 12.264.95 7.314 5.9 2.364.95.95 2.364l4.95 4.95-4.95 4.95 1.415 1.414 4.95-4.95 4.95 4.95 1.413-1.415-4.95-4.95 4.95-4.949Z" fill="#1A1A1A"/></svg>
+                    </span>
+                </a>
+            {% else %}
+                
+                 <a class="btn black untouchable prefetch-critical">
+                    {% if collection.metafields.custom.collection_nice_name != blank %}
+                        {{ collection.metafields.custom.collection_nice_name }}
+                    {% else %}
+                        {{ collection.title }}
+                    {% endif %}
+                </a> 
+
+               
+                  {% for link in linklists.nav-menu-one.links %}
+                    <a class="btn prefetch-critical" href="{{ link.url }}">{{ link.title }}</a>
+                {% endfor %} 
+               
+
+               
+               
+            {% endif %}
+
+            {% assign subLinks = subLinks | split: '|||' %}
+            {% for sublink in subLinks %}
+                {% assign splitSublink = sublink | split: '||' %}
+                <a class="btn prefetch-critical" href="{{ splitSublink[1] }}">
+                    {{ splitSublink[0] }}
+                </a>
+            {% endfor %}
+
+           
+        </div>
+
+
+        
+        <div class="cta-wrapper">
+            <button class="btn trigger" id="filtersTrigger">Filters</button>
+            <div class="collection-sort-buttons popout-menu not-hover">
+                <span class="popout-menu-label-border btn no-transition" aria-hidden="true">&nbsp;</span>
+                <label class="popout-menu-label btn no-transition">Sort</label>
+                <div class="menu-bg" aria-hidden="true">
+                    <svg viewBox="0 0 282 322" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path class="stroke" d="M221 1H176C167.163 1 160 8.16344 160 17V48C160 56.8366 152.837 64 144 64H17C8.16344 64 1 71.1634 1 80V305C1 313.837 8.16344 321 17 321H141" stroke="#1A1A1A"/>
+                        <path class="stroke" d="M221 1H265C273.837 1 281 8.16344 281 17V305C281 313.837 273.837 321 265 321H141" stroke="#1A1A1A"/>
+                    </svg>
+                    <svg class="fill-svg" viewBox="0 0 282 322" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path class="fill" d="M221 1H176C167.163 1 160 8.16344 160 17V48C160 56.8366 152.837 64 144 64H17C8.16344 64 1 71.1634 1 80V305C1 313.837 8.16344 321 17 321H141" fill="#efefef" stroke="#efefef"/>
+                        <path class="fill" d="M221 1H265C273.837 1 281 8.16344 281 17V305C281 313.837 273.837 321 265 321H141" fill="#efefef" stroke="#efefef"/>
+                    </svg>
+                </div>
+                <div class="popout-menu-content sort-buttons">
+                    <button class="sort-trigger active" data-class="default">Most Popular</button>
+                    <button class="sort-trigger" data-class="new">New</button>
+                    <button class="sort-trigger" data-class="lth">Price (Low - High)</button>
+                    <button class="sort-trigger" data-class="htl">Price (High - Low)</button>
+                    <button class="sort-trigger" data-class="az">Title (A - Z)</button>
+                    <button class="sort-trigger" data-class="za">Title (Z - A)</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="collection-inner">
+        <div class="side-filters" id="filterWrapper">
+            <p class="filters-title">Filter</p>
+            <div class="close-btn-wrapper">( close )</div>
+            <span class="background"></span>
+            <span class="top-bar"></span>
+            <div class="inner">
+                <div class="menu applied-filters-wrapper">
+                    <p>Applied Filters</p>
+                    <div class="applied-filters">
+                        <p class="no-filters-applied">None</p>
+                    </div>
+                </div>
+                {% assign alreadyPlacedLinks = false %}
+                {% for filter in collection.filters %}
+                    {% if filter.label == 'Emitting Color' %}
+                        {% assign alreadyPlacedLinks = true %}
+                        <div class="menu quick-links">
+                            <p>Category</p>
+                            {% for link in linklists.collections.links %}
+                                <a href="{{ link.url }}" data-path="{{ request.path }}" class="filter-label prefetch-inview">
+                                    <input type="checkbox"{% if request.path == link.url %} checked{% endif %} id="{{ filter_value_id | escape }}" name="{{ filter_value.label }}" data-type="{{ filter.label }}" value="{{ filter_value.label }}"/>
+                                    <span class="pseudo-checkbox"></span>
+                                    {{ link.title }}
+                                </a>
+                            {% endfor %}
+                        </div>
+                    {% endif %}
+                    <div class="menu{% if filter.label == 'Emitting Color' %} emitting-color{% endif %}">
+                        {%- if filter.type == 'list' -%}
+                            <p>{{ filter.label }}</p>
+                            {%- for filter_value in filter.values -%}
+                                {%- capture filter_value_id -%}@@@@-{{ filter_value.param_name | append: filter_value.value | handle }}{%- endcapture -%}
+                                {% comment %}{% if availability contains filter_value.label or category contains filter_value.label or emitting_color contains filter_value.label or shipping contains filter_value.label %}{% endcomment %}
+                                {% comment %}{% endcomment %}
+                                {% comment %}{% endif %}{% endcomment %}
+                                <label for="{{ filter_value_id | escape }}" class="filter-label">
+                                    <input type="checkbox" id="{{ filter_value_id | escape }}" name="{{ filter_value.label }}" data-type="{{ filter.label }}" value="{{ filter_value.label }}"/>
+                                    <span class="pseudo-checkbox"></span>
+                                    {% if filter.label == "Shipping" %}
+                                        {{- filter_value.label | capitalize }} ({{ filter_value.count -}})
+                                    {% elsif filter.label == "Emitting Color" %}
+                                        {{- filter_value.label }} ({{ filter_value.count -}})
+                                    {% else %}
+                                        {{- filter_value.label }}
+                                    {% endif %}
+                                </label>
+                            {%- endfor -%}
+                        {%- elsif filter.type == 'price_range' -%}
+                            <div class="price-range">
+                                {%- assign min_value = filter.min_value.value | default: 0.0 | divided_by: 100.0 -%}
+                                {%- assign max_value = filter.max_value.value | default: filter.range_max | divided_by: 100.0 -%}
+                                {%- assign range_max = filter.range_max | divided_by: 100.0 | ceil -%}
+
+                                {% assign lower_bound_progress = min_value | divided_by: range_max | times: 100.0 %}
+                                {% assign higher_bound_progress = max_value | divided_by: range_max | times: 100.0 %}
+
+                                <div class="range-group" style="--range-min: {{ lower_bound_progress }}%; --range-max: {{ higher_bound_progress }}%">
+                                    <input type="range" class="range" min="0" max="{{ range_max | ceil }}" value="{{ min_value | ceil }}">
+                                    <input type="range" class="range" min="0" max="{{ range_max | ceil }}" value="{{ max_value | ceil }}">
+                                </div>
+
+                                <div class="text-range-wrapper">
+                                    <div class="input-wrapper">
+                                        <span class="currency-symbol">{{ cart.currency.symbol }}</span>
+                                        <input type="number" class="text-range" inputmode="numeric" {% if filter.min_value.value %}value="{{ min_value | ceil }}"{% endif %} name="{{ filter.min_value.param_name }}" id="{{ filter.min_value.param_name | handle }}" min="0" max="{{ max_value | ceil }}" placeholder="0">
+                                    </div>
+                                    <span>to</span>
+                                    <div class="input-wrapper">
+                                        <span class="currency-symbol">{{ cart.currency.symbol }}</span>
+                                        <input type="number" class="text-range" inputmode="numeric" {% if filter.max_value.value %}value="{{ max_value | ceil }}"{% endif %} name="{{ filter.max_value.param_name }}" id="{{ filter.max_value.param_name | handle }}" min="{{ min_value | ceil }}" max="{{ range_max | ceil }}" placeholder="{{ range_max | ceil }}">
+                                    </div>
+                                </div>
+                            </div>
+                        {%- endif -%}
+                    </div>
+                {% endfor %}
+                {% unless alreadyPlacedLinks %}
+                    <div class="menu quick-links">
+                        <p>Category</p>
+                        {% for link in linklists.collections.links %}
+                            <a class="filter-label prefetch-inview" href="{{ link.url }}" data-path="{{ request.path }}">
+                                <input type="checkbox"{% if request.path == link.url %} checked{% endif %} id="{{ filter_value_id | escape }}" name="{{ filter_value.label }}" data-type="{{ filter.label }}" value="{{ filter_value.label }}"/>
+                                <span class="pseudo-checkbox"></span>
+                                {{ link.title }}
+                            </a>
+                        {% endfor %}
+                    </div>
+                {% endunless %}
+            </div>
+        </div>
+        <p class="no-results">No products match your selected filters</p>
+        {% assign options = '' %}
+        {% paginate collection.products by 3000 %}
+            {% for product in collection.products %}
+                {% for option in product.options_with_values %}
+                    {% unless options contains option.name %}
+                        {% if option.name contains 'Color' %}
+                            {% assign options = options | append: ' || ' | append: option.name %}
+                            {% for value in option.values %}
+                                {% comment %}{{ value.name }}{% endcomment %}
+                            {% endfor %}
+                        {% endif %}
+                    {% endunless %}
+                {% endfor %}
+            {% endfor %}
+        {% endpaginate %}
+        {% comment %}{{ options }}{% endcomment %}
+        <div class="grid product-grid">
+            {% for thisProduct in collection.products limit: 2 %}
+                {% assign thisProductIdStr = thisProduct.id | append: '' %}
+
+              
+                {% for id in lth_ids %}
+                    {% if id == thisProductIdStr %}
+                        {% assign thislth = forloop.index0 %}
+                    {% endif %}
+                {% endfor %}
+                {% for id in htl_ids %}
+                    {% if id == thisProductIdStr %}
+                        {% assign thishtl = forloop.index0 %}
+                    {% endif %}
+                {% endfor %}
+                {% for id in az_ids %}
+                    {% if id == thisProductIdStr %}
+                      {% assign thisaz = forloop.index0 %}
+                    {% endif %}
+                {% endfor %}
+                {% for id in za_ids %}
+                    {% if id == thisProductIdStr %}
+                      {% assign thisza = forloop.index0 %}
+                    {% endif %}
+                {% endfor %}
+                {% for id in new_ids %}
+                    {% if id == thisProductIdStr %}
+                      {% assign thisnew = forloop.index0 %}
+                    {% endif %}
+                {% endfor %}
+                {% if forloop.index <= 2 %}
+                    {% render 'product-card', cardProduct: thisProduct, isWide: true, extraClass: 'filter-card', preloadClass: 'preload-critical', htl: thishtl, lth: thislth, az: thisaz, za: thisza, new: thisnew %}
+                {% endif %}
+            {% endfor %}
+            {% paginate collection.products by 3000 %}
+                {% for thisProduct in collection.products offset: 2  %}
+                    {% assign thisProductIdStr = thisProduct.id | append: '' %}
+                    {% for id in lth_ids %}
+                        {% if id == thisProductIdStr %}
+                            {% assign thislth = forloop.index0 %}
+                        {% endif %}
+                    {% endfor %}
+                    {% for id in htl_ids %}
+                        {% if id == thisProductIdStr %}
+                            {% assign thishtl = forloop.index0 %}
+                        {% endif %}
+                    {% endfor %}
+                    {% for id in az_ids %}
+                        {% if id == thisProductIdStr %}
+                          {% assign thisaz = forloop.index0 %}
+                        {% endif %}
+                      {% endfor %}
+                      {% for id in za_ids %}
+                        {% if id == thisProductIdStr %}
+                          {% assign thisza = forloop.index0 %}
+                        {% endif %}
+                      {% endfor %}
+                      {% for id in new_ids %}
+                        {% if id == thisProductIdStr %}
+                          {% assign thisnew = forloop.index0 %}
+                        {% endif %}
+                      {% endfor %}
+                    {% render 'product-card', cardProduct: thisProduct, extraClass: 'filter-card', htl: thishtl, lth: thislth, az: thisaz, za: thisza, new: thisnew %}
+                {% endfor %}
+            {% endpaginate %}
+            <div class="product-card dummy"></div>
+            <div class="product-card dummy"></div>
+            <div class="product-card dummy"></div>
+        </div>
+    </div>
+</div>
+
+
+{% schema %}
+{
+  "name": "Collection page content",
+  "tag": "section",
+  "class": "collection-wrapper"
+}
+{% endschema %}

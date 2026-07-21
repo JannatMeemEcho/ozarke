@@ -1,0 +1,80 @@
+{%- unless template.name == 'product' and product.metafields.custom.product_description == blank -%}
+    <div class="c-40">
+        {% if template.name == 'product' %}
+            <h2>Description</h2>
+            <div class="copy">
+                
+                {{ product.metafields.custom.product_description | metafield_tag }}
+                
+                {% if section.settings.button %}
+                  <div class="button-link">
+                    <a class="btn product-button" href="/pages/consultation">
+                        Book a Free Consultation
+                    </a>
+                  </div>
+                {% endif %} 
+                    
+              
+            </div>
+        {% else %}
+            <h2>{{ section.settings.title }}</h2>
+            <div class="copy">
+
+                {{ section.settings.copy }}
+
+                {% if section.settings.button_link != blank %}
+                <div class="button-link">
+                    <a class="btn product-button" href="{{ section.settings.button_link }}">
+                        {{ section.settings.button_text }}
+                    </a>
+                </div>
+                {% endif %}
+            </div>
+
+           
+        {% endif %}
+
+       
+    </div>
+{%- endunless -%}
+
+{% schema %}
+    {
+        "name": "Title + copy",
+        "class": "title-copy",
+        "tag": "section",
+        "settings": [
+            {
+                "id": "title",
+                "type": "text",
+                "label": "Title"
+            },
+            {
+                "id": "copy",
+                "type": "richtext",
+                "label": "Copy"
+            },
+            {
+                "id": "button_text",
+                "type": "text",
+                "label": "Button text",
+            },
+            {
+                "id": "button_link",
+                "type": "url",
+                "label": "Button link",
+            },
+            {
+                "id": "button",
+                "type": "checkbox",
+                "label": "Consultation Button (only for product page)",
+                "default": true
+              }
+        ],
+        "presets": [
+            {
+                "name": "Title + copy"
+            }
+        ]
+    }
+{% endschema %}

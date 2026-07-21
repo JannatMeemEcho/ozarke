@@ -1,0 +1,89 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_xkYiaY": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/outdoor-light.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h1><strong>How to Light an Outdoor Space Without Making It Feel Harsh or Overlit</strong></h1><p>Good outdoor lighting should feel almost invisible.</p><p>You notice the atmosphere, the calm, the way the space feels welcoming — not the fixtures themselves. When outdoor lighting feels harsh or overwhelming, it’s usually because the space is <strong>overlit</strong>, not poorly designed.</p><p>Modern outdoor lighting isn’t about brightness. It’s about <strong>control</strong>.</p><p></p><p></p><h2><strong>Why Overlighting Is the Most Common Outdoor Lighting Mistake</strong></h2><p>Most outdoor spaces are lit with a single goal in mind: visibility. While safety matters, flooding an area with light often does more harm than good.</p><p>Overlighting causes several issues:</p><ul><li>It flattens architectural details</li><li>It removes contrast and depth</li><li>It makes outdoor spaces feel exposed instead of inviting</li><li>It draws attention to the light source rather than the environment</li></ul><p>Instead of enhancing materials like wood, stone, or concrete, excessive light washes them out. The result feels sterile rather than intentional.</p><p>Modern outdoor lighting prioritizes <strong>atmosphere first</strong>, visibility second.</p><p></p><p></p><h2><strong>Start With Zones, Not Fixtures</strong></h2><p>A common mistake is choosing fixtures before understanding how the space is used.</p><p>A better approach is to break the outdoor area into zones:</p><ul><li>Entry and arrival</li><li>Transition paths</li><li>Gathering or seating areas</li><li>Architectural focal points</li></ul><p>Each zone needs a different lighting role — and most zones need far less light than expected.</p><p>This is why fewer, well-placed fixtures outperform large quantities of bright ones.</p><p></p><p></p><h2><strong>Use Vertical Light to Reduce Glare</strong></h2><p>Vertical lighting is one of the most effective tools for avoiding harsh outdoor illumination.</p><p>Wall-mounted fixtures and architectural lights project illumination across surfaces rather than directly into open space. This creates soft gradients of light and shadow instead of blinding glare.</p><p>Vertical lighting also:</p><ul><li>Emphasizes height and structure</li><li>Enhances texture in exterior materials</li><li>Feels calmer and more intentional</li></ul><p>Many fixtures within the<a href=\"https://ozarke.ca/collections/outdoor-lighting\"> <span style=\"text-decoration:underline\"><strong>Outdoor Lighting collection</strong></span></a> are designed specifically for vertical placement, making them ideal for modern outdoor environments.</p><p></p><p></p><h2><strong>Choose Fewer Fixtures, Placed With Purpose</strong></h2><p>Modern outdoor lighting works best when each fixture has a clear job.</p><p>Instead of spacing lights evenly, allow architecture to guide placement:</p><ul><li>Frame entryways rather than lighting entire walls</li><li>Highlight transitions instead of open ground</li><li>Let shadows exist between light sources</li></ul><p>This approach naturally prevents overlighting while creating depth and visual interest.</p><p>A small number of carefully chosen fixtures from the<a href=\"https://ozarke.ca/collections/outdoor-lighting\"> <span style=\"text-decoration:underline\"><strong>Outdoor Lighting collection</strong></span></a> can transform an exterior space more effectively than a dense layout of mismatched lights.</p><p></p><p></p><h2><strong>Rethink Brightness and Color Temperature</strong></h2><p>Brightness is often mistaken for quality.</p><p>Outdoor lighting rarely needs to be intense. Softer light levels feel more natural at night and allow the eye to adjust comfortably. Excessively bright fixtures can feel jarring — especially when viewed from indoors.</p><p>Color temperature plays an equally important role:</p><ul><li>Warm light enhances natural materials</li><li>Cooler light feels harsh and industrial outdoors</li><li>Subtle warmth creates a sense of calm and continuity</li></ul><p>When in doubt, softer and warmer almost always looks better.</p><p></p><p></p><h2><strong>Let Darkness Be Part of the Design</strong></h2><p>One of the most overlooked aspects of good outdoor lighting is <strong>what remains unlit</strong>.</p><p>Darkness creates contrast. Contrast creates atmosphere.</p><p>By allowing areas of shadow between fixtures, the lit portions feel more intentional and architectural. This balance between light and dark is what gives modern outdoor spaces their refined feel.</p><p>Lighting everything removes that balance.</p><p></p><p></p><h2><strong>How Modern Outdoor Lighting Creates a Better Experience</strong></h2><p>Modern outdoor lighting isn’t about making every surface visible. It’s about shaping how a space is experienced.</p><p>When lighting is restrained:</p><ul><li>Outdoor areas feel calmer</li><li>Architecture feels more defined</li><li>The home looks intentional from the street</li><li>The space invites people to linger</li></ul><p>This design-forward approach is reflected throughout the<a href=\"https://ozarke.ca/collections/outdoor-lighting\"> <span style=\"text-decoration:underline\"><strong>Outdoor Lighting collection</strong></span></a>, where fixtures are selected for their ability to enhance atmosphere rather than dominate it.</p><p></p><p></p><h2><strong>The Takeaway: Control Creates Comfort</strong></h2><p>If outdoor lighting feels harsh, the solution isn’t a different fixture — it’s a different mindset.</p><p>Think less about brightness and more about placement.<br/>Less about coverage and more about experience.<br/>Less about quantity and more about intention.</p><p>When lighting is controlled, outdoor spaces feel welcoming instead of overwhelming.</p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/outdoor-light-3.jpg",
+            "small_img_2": "shopify://shop_images/outdoor-light-2.jpg",
+            "big_img": "shopify://shop_images/outdoor-light.jpg",
+            "caption": "Picture your living room with these teak acoustic wall slats...gorgeous right?"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m"
+      ],
+      "settings": {
+        "cta_text": "Shop Outdoor Lighting",
+        "cta_link": "shopify://collections/outdoor-lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_xkYiaY",
+    "article-body",
+    "our-promise"
+  ]
+}

@@ -1,0 +1,48 @@
+<div class="c-40">
+    <div class="bg-wrapper">
+        <img class="preload bg" {% if section.settings.bg_img.alt %} alt="{{ section.settings.bg_img.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.bg_img | image_url }}" data-preload-mobile="https:{{ section.settings.bg_img| image_url }}">
+        <div class="inner">
+            <h3>{{ section.settings.header }}</h3>
+            <p>{{ section.settings.copy }}</p>
+            <div class="overflow">
+                <img
+                     class="preload" {% if section.settings.fg_img.alt %} alt="{{ section.settings.fg_img.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.fg_img | image_url }}" data-preload-mobile="https:{{ section.settings.fg_img | image_url }}">
+            </div>
+        </div>
+    </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Sustainability section",
+    "tag": "section",
+    "class": "sustainability-section mw",
+    "settings": [
+      {
+        "type": "text",
+        "id": "header",
+        "label": "Header"
+      },
+      {
+        "type": "text",
+        "id": "copy",
+        "label": "Copy"
+      },
+      {
+        "type": "image_picker",
+        "id": "bg_img",
+        "label": "Background image"
+      },
+      {
+        "type": "image_picker",
+        "id": "fg_img",
+        "label": "Foreground image"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Sustainability section"
+      }
+    ]
+  }
+{% endschema %}

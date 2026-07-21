@@ -1,0 +1,19 @@
+<div class="spacer {% if section.settings.large %}is-large{% elsif section.settings.small %}is-small{% else %}is-medium{% endif %}"></div>
+
+{% schema %}
+{
+  "name": "Variable spacer",
+  "settings": [
+    {
+      "id": "large",
+      "type": "checkbox",
+      "label": "Large"
+    },
+    {
+      "id": "small",
+      "type": "checkbox",
+      "label": "Small"
+    }
+  ]
+}
+{% endschema %}

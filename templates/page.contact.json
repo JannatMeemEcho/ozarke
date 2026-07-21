@@ -1,0 +1,150 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "contact-hero": {
+      "type": "contact-hero",
+      "blocks": {
+        "buttons_hLfTNN": {
+          "type": "buttons",
+          "settings": {
+            "copy": "<p>Ozarké HQ</p><p>3800 Distribution Blvd </p><p>Houston, TX 77018</p>",
+            "url": "https://www.google.com/maps/place/3800+Distribution+Blvd,+Houston,+TX+77018,+EE.+UU./@29.8217656,-95.4070709,17z/data=!3m1!4b1!4m6!3m5!1s0x8640c79ccac55aa7:0x8f71d1087c936dc7!8m2!3d29.821761!4d-95.404496!16s%2Fg%2F11c1zpqy6x?entry=ttu&g_ep=EgoyMDI0MTExOC4wIKXMDSoASAFQAw%3D%3D"
+          }
+        },
+        "buttons_hWFYQa": {
+          "type": "buttons",
+          "settings": {
+            "copy": "<p>Phone </p><p>+1 (800) 604–7271</p>",
+            "url": "te:+1 (800) 604–7271"
+          }
+        },
+        "buttons_yGNiMG": {
+          "type": "buttons",
+          "settings": {
+            "copy": "<p>Email </p><p>info@ozarke.com</p>",
+            "url": "email:info@ozarke.com"
+          }
+        }
+      },
+      "block_order": [
+        "buttons_hLfTNN",
+        "buttons_hWFYQa",
+        "buttons_yGNiMG"
+      ],
+      "settings": {
+        "header": "Contact",
+        "text": "<p><em>We’re here for you rain or shine. To get in touch with us please use the contact form below</em> or if you prefer to email or call us directly please feel free to do so via the below methods.</p>",
+        "hero_image": "shopify://shop_images/SequenceMaster.0001_2_9e76c1bf-94f5-4279-8b70-a052786c1b79.jpg",
+        "hero_image_mobile": "shopify://shop_images/Store_Image.jpg"
+      }
+    },
+    "contact-main": {
+      "type": "contact-main",
+      "blocks": {
+        "forms_inline_ULmiWG": {
+          "type": "shopify://apps/forms/blocks/inline/8744a304-fcb1-4347-b211-bb6b4759a76a",
+          "settings": {
+            "form_id": "378160",
+            "text_color": "#202020",
+            "button_background_color": "#202020",
+            "button_label_color": "#ffffff",
+            "links_color": "#1878b9",
+            "errors_color": "#e02229",
+            "text_alignment": "center",
+            "form_alignment": "center",
+            "padding_top": 0,
+            "padding_bottom": 0,
+            "padding_right": 0,
+            "padding_left": 0
+          }
+        }
+      },
+      "block_order": [
+        "forms_inline_ULmiWG"
+      ],
+      "settings": {
+        "header": "Contact Form",
+        "top_empty": "2",
+        "bottom_empty": "3"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    },
+    "images_grid_hYe9Ap": {
+      "type": "images-grid",
+      "blocks": {
+        "images_AiUUUx": {
+          "type": "images",
+          "settings": {
+            "empty": "2",
+            "image_1": "shopify://shop_images/img1.jpg",
+            "image_2": "shopify://shop_images/img2.jpg",
+            "image_3": "shopify://shop_images/img3.jpg",
+            "image_4": "shopify://shop_images/img4.jpg"
+          }
+        },
+        "images_XT4g7c": {
+          "type": "images",
+          "settings": {
+            "empty": "4",
+            "image_1": "shopify://shop_images/img5.jpg",
+            "image_2": "shopify://shop_images/img6.jpg",
+            "image_3": "shopify://shop_images/img7.jpg",
+            "image_4": "shopify://shop_images/img8.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "images_AiUUUx",
+        "images_XT4g7c"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "contact-hero",
+    "contact-main",
+    "our-promise",
+    "images_grid_hYe9Ap"
+  ]
+}

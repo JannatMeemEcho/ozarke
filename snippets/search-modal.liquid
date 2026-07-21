@@ -1,0 +1,18 @@
+<div class="search-modal" id="search-modal">
+    <div class="search-form">
+        <form action="/search" method="get">
+            <input type="text" placeholder="Search Ozarké" name="q" value="{{ search.terms | escape }}" id="search-input">
+        </form>
+        <button class="close"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 26 25"><path fill-rule="evenodd" clip-rule="evenodd" d="M25.414 1.414 24 0 13 11 2.373.373.958 1.787l10.628 10.627L1.372 22.627l1.415 1.415L13 13.828l10.586 10.586L25 23 14.414 12.414l11-11Z" fill="#EFEFEF"/></svg></button>
+    </div>
+    <div class="results" id="predictive-search"></div>
+</div>
+
+<script>
+document.getElementById('search-input').addEventListener('keydown', function(e) {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    this.closest('form').submit();
+  }
+});
+</script>

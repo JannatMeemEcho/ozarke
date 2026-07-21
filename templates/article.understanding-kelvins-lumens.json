@@ -1,0 +1,129 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_4XA4YB": {
+      "type": "article-hero",
+      "settings": {
+        "promo_image": "shopify:\/\/shop_images\/article-promo.jpg",
+        "intro_text": "When it comes to lighting, there are two essential terms that often leave people puzzled – Kelvins and Lumens. Understanding these terms is crucial for creating the right ambiance and functionality in any space. Let's delve into the differences between Kelvins and Lumens and how they contribute to the world of illumination."
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Kelvins (K) – The Color Temperature<\/strong><\/p><p>Kelvins, denoted by the symbol K, refer to the color temperature of light. In simpler terms, it defines the hue of the light emitted by a bulb or fixture. The Kelvin scale ranges from warm to cool tones, mimicking the colors of natural daylight.<\/p>"
+          }
+        },
+        "list_pCch6x": {
+          "type": "list",
+          "settings": {
+            "list_1": "<p>Warm Light (2700K-3000K): <\/p><p>Radiating a cozy and inviting glow, warm light is often associated with traditional incandescent bulbs. It is ideal for creating a relaxed atmosphere in living rooms, bedrooms, or dining areas.<\/p>",
+            "list_2": "<p>Neutral White (3500K-4000K): <\/p><p>This range provides a balance between warm and cool tones. It is suitable for spaces where a crisp and clear illumination is required, such as kitchens and workspaces.<\/p>",
+            "list_3": "<p>Cool Light (5000K and above): <\/p><p>Emitting a bright and energizing light, cool tones are perfect for task-oriented areas like offices, garages, or outdoor spaces.<\/p>",
+            "list_4": "",
+            "list_5": "",
+            "list_6": ""
+          }
+        },
+        "richtext_efjXQ4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>Understanding the Kelvin scale allows you to choose lighting that complements the mood and functionality of a specific room.<\/p>"
+          }
+        },
+        "richtext_rxFAJm": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Lumens (lm) – The Brightness<\/strong><\/p><p>While Kelvins determine the color of light, Lumens measure its brightness. Lumens, denoted by the symbol lm, quantify the total amount of visible light emitted by a source. In other words, Lumens indicate how bright a light source will be.<\/p>"
+          }
+        },
+        "list_yUpMbb": {
+          "type": "list",
+          "settings": {
+            "list_1": "<p>Low Lumens (0-450 lm): <\/p><p>Suitable for accent lighting and decorative purposes, low lumen bulbs create a subtle and ambient glow. Think of <a href=\"https:\/\/ozarke.com\/collections\/table-lamps\" title=\"bedside lamps\"><strong>bedside lamps<\/strong><\/a> or <a href=\"https:\/\/ozarke.com\/collections\/wall-lighting\" title=\"lighting fixtures\"><strong>decorative fixtures<\/strong><\/a>.<\/p>",
+            "list_2": "<p>Medium Lumens (450-800 lm): <\/p><p>Ideal for general lighting in smaller spaces like bathrooms or hallways. These bulbs provide a balanced illumination without being too overpowering.<\/p>",
+            "list_3": "<p>High Lumens (800 lm and above): <\/p><p>Reserved for areas that require intense and focused lighting, such as kitchens, task areas, or <a href=\"https:\/\/ozarke.com\/collections\/outdoor-lighting\" title=\"outdoor spaces\"><strong>outdoor spaces<\/strong><\/a>.<\/p>",
+            "list_4": "",
+            "list_5": "",
+            "list_6": ""
+          }
+        },
+        "richtext_A8kB6k": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>When selecting light bulbs, consider both Kelvins and Lumens to achieve the desired lighting effect. A balance between color temperature and brightness ensures that your space is not only well-lit but also visually appealing.<\/p>"
+          }
+        },
+        "richtext_qehFnK": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Finding the Perfect Balance<\/strong><\/p><p>In summary, Kelvins and Lumens work hand-in-hand to create the perfect lighting environment. Consider the purpose of the space, the mood you want to evoke, and the tasks you'll be performing when choosing <a href=\"https:\/\/ozarke.com\/collections\/lighting-fixtures\" title=\"lighting fixtures\"><strong>lighting fixtures<\/strong><\/a>. Whether it's a warm, inviting ambiance for a cozy evening or a bright, focused light for a productive workspace, understanding Kelvins and Lumens empowers you to make informed decisions when it comes to lighting your surroundings.<\/p><p>Next time you're shopping for light bulbs or fixtures, keep the Kelvins and Lumens in mind – your space will thank you for it! Illuminate wisely, and let the right light enhance every corner of your life.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "list_pCch6x",
+        "richtext_efjXQ4",
+        "richtext_rxFAJm",
+        "list_yUpMbb",
+        "richtext_A8kB6k",
+        "richtext_qehFnK"
+      ],
+      "settings": {
+        "cta_text": "Shop Lightning",
+        "cta_link": "shopify:\/\/collections\/lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_4XA4YB",
+    "article-body",
+    "our-promise"
+  ]
+}

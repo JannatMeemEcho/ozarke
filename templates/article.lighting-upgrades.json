@@ -1,0 +1,132 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_c6gHjz": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/TAURUS_CH13922-VBCR-UNV_LIFESTYLE.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p></p><h1></h1><h1></h1><p>Lighting doesn’t just change how a room looks — it changes how it feels.</p><p>It can turn cold into cozy. Harsh into harmonious. Flat into intentional.</p><p>At Ozarké, we’ve seen it time and again: when the right lighting meets the right space, the transformation is immediate. </p><p>So, in this blog, we’re pulling back the curtain to show you <strong>three real before-and-after moments</strong>, all powered by simple lighting swaps that elevated the entire room.</p><p>Whether you’re refreshing a small corner or reimagining a full space, let these stories (and Ozarké’s design-forward pieces) inspire your next glow-up.</p><h2><strong>1. The Reading Nook That Finally Worked</strong></h2><p>Picture this: A cozy chair tucked into the corner of a living room. It had the potential to be the perfect reading spot, but it never got used. The single ceiling light in the room left it dim and disconnected from the rest of the space.</p><p>The chair became more decorative than functional. No ambiance, no purpose.</p><p>Here’s the problem: Poor light placement and zero task lighting meant this beautiful nook lacked clarity and warmth.</p><p><strong>Ozarké Pick:</strong><a href=\"https://ozarke.com/products/aurelia-nordic-minimalist-floor-lamp\"> <span style=\"text-decoration:underline\">Aurelia Nordic Minimalist Floor Lamp</span></a></p><p>We introduced the <strong>Aurelia Floor Lamp</strong>, which is sleek, sculptural, and designed with functionality in mind. Its soft, diffused light and adjustable head created an ambient halo right where it was needed.</p><p>Suddenly, the corner felt intentional — a place to read, journal, or just sit with a cup of tea. The lamp didn’t just add light, it added life.</p><p><strong>Here’s why it works:</strong></p><ul><li>Placed light exactly where it was needed</li><li>Warm, soft temperature matched the room’s palette</li><li>Its elegant silhouette made the lamp a statement in its own right</li></ul><p></p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/aurelia-lifestyle-model-shot.png",
+            "small_img_2": "shopify://shop_images/interior-lighting-aurelia.png",
+            "big_img": "shopify://shop_images/indoor-lighting-aurelia-floor-lamp-lifestyle.jpg",
+            "caption": "Effortlessly elegant, the Aurelia Nordic Minimalist Floor Lamp casts a soft, golden glow that flatters every space."
+          }
+        },
+        "richtext_efjXQ4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>2. The Vanity Area That Went from Harsh to Soft</strong></h2><p>A bedroom vanity setup with potential — white walls, a clean desk, and a large mirror. </p><p>But the lighting? An overhead fixture that cast strong shadows and made mornings feel rushed and uninviting.</p><p>The client avoided using the space altogether. The light was unflattering. The mirror was dark.</p><p>Overhead-only lighting created harsh shadows and no ambient tone. The space lacked both function and feeling.</p><p><strong>Ozarké Pick:</strong> <a href=\"https://ozarke.com/products/gold-frame-led-vanity-mirror\"><span style=\"text-decoration:underline\">Gold Frame Vanity Mirror</span></a></p><p>This mirror transformed the vanity space by replacing harsh overhead lighting with soft, evenly diffused LED light, ensuring flawless makeup application and a flattering reflection. </p><p>Its dimmable touch controls allow you to adjust brightness to match any time of day, while the premium gold frame adds a luxurious, polished finish. </p><p>With anti-fog tempered glass and a wide viewing surface, it’s a functional upgrade that delivers beauty and performance.</p><p>The difference was immediate. The vanity became part of the user’s daily routine again. Skincare, journaling, makeup — everything felt elevated.</p><p><strong>Here’s why this would work magic:</strong></p><ul><li>Even lighting around the face = no harsh shadows</li><li>Round design makes the space feel bigger</li><li>Built-in LED adds elegance and removes the need for bulky lamps</li></ul>"
+          }
+        },
+        "images_rRc8JH": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/GoldFrame_VanityMirror.gif",
+            "small_img_2": "shopify://shop_images/GoldFrame_VanityMirror1.jpg",
+            "big_img": "shopify://shop_images/GoldFrame_VanityMirror5.jpg",
+            "caption": "The Gold Frame LED Vanity Mirror adds timeless sophistication with its sleek gold finish and luminous LED glow. It is designed to elevate your vanity space and combines modern tech with classic elegance."
+          }
+        },
+        "richtext_kgGnKA": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>3. The Dining Room That Went from Dull to Designed</strong></h2><p>A neutral-toned dining room with great furniture and layout, but the lighting was an afterthought. A flush-mount ceiling fixture offered cold, flat light with no dimming option and a lack of design voice.</p><p>The room felt utilitarian, not curated. Great food, uninspired atmosphere.</p><p>The problem? Flat, overhead light made the room lifeless, especially during dinner parties or intimate evenings.</p><p><strong>Ozarké Pick:</strong><a href=\"https://ozarke.com/products/modern-glass-pendant-light\"> </a><a href=\"https://ozarke.com/products/atlas-42-in-linear-pendant\"><span style=\"text-decoration:underline\">Atlas 42-in Linear Pendant</span></a></p><p>We replaced the bland fixture with the Atlas 42-In Linear Pendant, positioning it as a sleek, modern statement piece above the dining table. Its linear design delivers both function and style, providing even, warm illumination while visually elongating the space.</p><p>It wasn’t just about replacing the light but introducing structure, rhythm, and sophistication.</p><p><strong>Here’s why it worked:</strong></p><ul><li>Warm, diffused LED light created a soft, inviting glow</li><li>The elongated shape anchored the table and added architectural interest</li><li>Adjustable suspension allowed for a custom height tailored to the room’s proportions</li></ul>"
+          }
+        },
+        "images_8ABfkQ": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/ATLAS_LP57642-BKBGD_CROPLS.jpg",
+            "small_img_2": "shopify://shop_images/ATLAS_LP57642-BKPEC_04_DETAIL.webp",
+            "big_img": "shopify://shop_images/ATLAS_LP57642-BKPEC_LIFESTYLE.jpg",
+            "caption": "The Atlas 42-In Linear Pendant pairs minimalism with high performance. Crafted from premium materials, it has dimmable functionality and a striking silhouette that elevates any dining space."
+          }
+        },
+        "richtext_iVdEJQ": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>Design Takeaways from All 3 Transformations</strong></h2><p>Each glow-up started with the same goal: to make the space <strong>feel</strong> as good as it looked. And all three share the same design truths:</p><ol><li><strong>Lighting placement matters more than wattage:</strong> A lamp in the wrong place will not solve your design problems. Consider <em>where</em> the light is going, not just how bright it is.</li><li><strong>Layered light is always better:</strong> Ceiling lights alone aren’t enough. Combine floor lamps, mirrors, sconces, and pendants to add rhythm and depth to your space.</li><li><strong>Warmth is key: </strong>Whether you’re lighting a bedroom or dining room, opt for lighting in the 2700K to 3000K range. This soft glow flatters your space and everyone in it.</li><li><strong>Lighting = design statement: </strong>Each Ozarké piece is built to be seen. Choose lighting that enhances your aesthetic, not just your visibility.</li></ol><h2><strong>Final Thoughts: Light First, Then Everything Else</strong></h2><p>These transformations didn’t require new furniture. Or a paint job. Or major renovations.</p><p>Just one well-placed, beautifully designed lighting piece.</p><p>At Ozarké, we believe the simplest changes often have the biggest impact. Whether you're elevating one corner or your entire home, thoughtful lighting is where it all begins.</p><p>📍<a href=\"https://ozarke.com/collections/lighting\"> <span style=\"text-decoration:underline\"><strong>Shop Lighting That Transforms</strong></span></a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m",
+        "richtext_efjXQ4",
+        "images_rRc8JH",
+        "richtext_kgGnKA",
+        "images_8ABfkQ",
+        "richtext_iVdEJQ"
+      ],
+      "settings": {
+        "cta_text": "Shop The Collection",
+        "cta_link": "shopify://collections/kuzco-lighting-collection"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_c6gHjz",
+    "article-body",
+    "our-promise"
+  ]
+}

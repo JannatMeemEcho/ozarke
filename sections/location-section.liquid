@@ -1,0 +1,74 @@
+<div class="c-40">
+    <div class="top">
+        <h3>{{ section.settings.header }}</h3>
+    </div>
+    <div class="bottom">
+        <div class="inner">
+            <div class="left">
+                <a href="{{ section.settings.address_link }}">{{ section.settings.address }}</a>
+                <a href="tel:{{ section.settings.phone }}"><span>Phone</span>{{ section.settings.phone }}</a>
+                <div class="hours">
+                    <span>{{ section.settings.line_1 }}</span>
+                    <span>{{ section.settings.line_2 }}</span>
+                </div>
+            </div>
+            <img class="preload" {% if section.settings.image.alt %} alt="{{ section.settings.image.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.image | image_url: width: 600 }}" data-preload-mobile="https:{{ section.settings.image | image_url: width: 500 }}">
+        </div>
+        <a class="email" href="mailto:{{ section.settings.email }}"><span>Email</span>{{ section.settings.email }}</a>
+    </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Location section",
+    "tag": "section",
+    "class": "location-section mw",
+    "settings": [
+        {
+            "type": "text",
+            "id": "header",
+            "label": "Header"
+        },
+        {
+            "type": "text",
+            "id": "address",
+            "label": "Address"
+        },
+        {
+            "type": "text",
+            "id": "address_link",
+            "label": "Address link"
+        },
+        {
+            "type": "text",
+            "id": "phone",
+            "label": "Phone"
+        },
+        {
+            "type": "text",
+            "id": "line_1",
+            "label": "Hours line 1"
+        },
+        {
+            "type": "text",
+            "id": "line_2",
+            "label": "Hours line 2"
+        },
+        {
+            "type": "text",
+            "id": "email",
+            "label": "Email"
+        },
+        {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+        }
+    ],
+    "presets": [
+      {
+        "name": "Location section"
+      }
+    ]
+  }
+{% endschema %}

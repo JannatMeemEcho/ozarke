@@ -1,0 +1,62 @@
+<div class="c-40" id="collection-hover-images">
+    <h3>{{ section.settings.header}}</h3>
+    <div class="inner">
+        {% for block in section.blocks %}
+            {% assign thisCollection = block.settings.collection %}
+            <a href="{{ thisCollection.url }}" class="row img-hover prefetch-inview">
+                <div class="index">CT. 00{{ forloop.index }}</div>
+                <div class="name">
+                    <p>
+
+                        {% if thisCollection.metafields.custom.collection_nice_name != blank %}
+                            {{ thisCollection.metafields.custom.collection_nice_name }}
+                        {% else %}
+                            {{ thisCollection.title }}
+                        {% endif %}
+                    </p>
+                </div>
+                <div class="count">{{ thisCollection.products_count }} <span>products</span></div>
+                <img class="preload-effect" {% if thisCollection.image.alt %} alt="{{ thisCollection.image.alt }}"{% endif %} data-preload-desktop="https:{{ thisCollection.image | image_url: width: 650 }}" data-preload-mobile="https:{{ thisCollection.image | image_url: width: 450 }}">
+            </a>
+        {% endfor %}
+    </div>
+</div>
+
+{% schema %}
+{
+  "name": "Shop by category",
+  "tag": "section",
+  "class": "shop-by-category mw",
+  "settings": [
+    {
+      "type": "text",
+      "id": "header",
+      "label": "Header"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Collections",
+      "type": "collections",
+      "settings": [
+        {
+          "id": "collection",
+          "type": "collection",
+          "label": "Collection"
+        },
+        {
+          "id": "image",
+          "type": "image_picker",
+          "label": "Hover Image"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Shop by category"
+    }
+  ]
+}
+{% endschema %}
+

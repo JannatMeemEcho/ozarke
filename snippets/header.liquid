@@ -1,0 +1,77 @@
+<header id="header">
+    <nav class="navbar" id="navbar">
+        <div class="navbar-backdrop" id="navbar-backdrop"><div class="inner"></div></div>
+        <div class="c-40">
+            <button class="hammy mobile-only" type="button" id="hammy">
+                <svg viewBox="0 0 24 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="24" height="2" fill="#1a1a1a"/>
+                    <rect y="6" width="24" height="2" fill="#1a1a1a"/>
+                    <rect y="12" width="12" height="2" fill="#1a1a1a"/>
+                </svg>
+            </button>
+            <a href="/" class="logo prefetch-critical" id="main-logo" aria-label="Home">
+                {% render "global-logo" %}
+            </a>
+            <div class="right">
+                <div class="items">
+                    <div class="col menu-col">
+                        <div class="title">Shop <span class="cross"><svg viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0.485352 3.54002H3.49535V0.460022H4.61535V3.54002H7.62535V4.66002H4.61535V7.74002H3.49535V4.66002H0.485352V3.54002Z" fill="#1A1A1A"/></svg></span></div>
+                        <div class="menu-items">
+                            {% for link in linklists.nav-menu-one.links %}
+                                <a href="{{ link.url }}" class="item prefetch-critical">{{ link.title }}</a>
+                            {% endfor %}
+                        </div>
+                    </div>
+                    <div class="col menu-col">
+                        <div class="title">About <span class="cross"><svg viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0.485352 3.54002H3.49535V0.460022H4.61535V3.54002H7.62535V4.66002H4.61535V7.74002H3.49535V4.66002H0.485352V3.54002Z" fill="#1A1A1A"/></svg></span></div>
+                        <div class="menu-items">
+                            {% for link in linklists.nav-menu-two.links %}
+                                <a href="{{ link.url }}" class="item prefetch-critical">{{ link.title }}</a>
+                            {% endfor %}
+                        </div>
+                    </div>
+                    <a class="account expand-hitbox" href="{% if customer %}{{ routes.account_url }}{% else %}{{ routes.account_login_url }}{% endif %}" title="Account" data-router-disabled>Account</a>
+                </div>
+                <div class="secondary-links">
+                    <button class="search expand-hitbox" href="{{ routes.search_url }}" aria-label="Open search" id="search-trigger">
+                        <svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 23">
+                            <circle vector-effect="non-scaling-stroke" class="change-color" cx="9" cy="9" r="8" stroke="#1A1A1A" stroke-width="2"/>
+                            <path vector-effect="non-scaling-stroke" class="change-color" d="M14.6074 15.8682L20.2643 21.525" stroke="#1A1A1A" stroke-width="2"/>
+                        </svg>
+                    </button>
+                    {% comment %}<button class="favorite expand-hitbox">{% endcomment %}
+                        {% comment %}<svg viewBox="0 0 22 20" fill="none" xmlns="http://www.w3.org/2000/svg">{% endcomment %}
+                            {% comment %}<path vector-effect="non-scaling-stroke" d="M2.6385 10.214C1.63109 9.21822 1 7.86249 1 6.35915C1 3.39916 3.39937 1.00004 6.35909 1.00024H6.35915C7.86898 1.00024 9.23114 1.62448 10.2072 2.63147L10.9142 3.36101L10.9362 3.33903L10.9584 3.36125L11.6655 2.63164C12.6415 1.62444 14.0039 1 15.5139 1C18.4734 1 20.8728 3.39915 20.8728 6.35915C20.8728 7.86894 20.2483 9.23131 19.2414 10.2071L19.2343 10.214L19.2273 10.221L10.9382 18.5779L10.5612 18.1956C9.89476 17.5202 8.98244 16.5961 7.99904 15.6018C6.03406 13.615 3.77963 11.342 2.6385 10.214ZM2.6385 10.214L1.9355 10.9252L2.6385 10.214Z" fill="#EFEFEF" stroke="#1A1A1A" stroke-width="2"/>{% endcomment %}
+                        {% comment %}</svg>{% endcomment %}
+                    {% comment %}</button>{% endcomment %}
+                    <button aria-label="Cart trigger" type="button" class="mini-cart-trigger expand-hitbox" id="mini-cart-trigger">
+                        <svg viewBox="0 0 18 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect vector-effect="non-scaling-stroke" class="change-color" x="1" y="6" width="16" height="16" stroke="#1A1A1A" stroke-width="2"/>
+                            <path vector-effect="non-scaling-stroke" class="change-color" d="M13 9V1H5V9" stroke="#1A1A1A" stroke-width="2"/>
+                        </svg>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<div class="mobile-menu mw" id="mobile-menu">
+    <div class="menu-bg"></div>
+    <div class="inner">
+        <div class="top">
+            {% for link in linklists.nav-menu-one.links %}
+                <a href="{{ link.url }}" class="item">{{ link.title }}</a>
+            {% endfor %}
+        </div>
+        <div class="bottom">
+            {% for link in linklists.nav-menu-two.links %}
+                <a href="{{ link.url }}" class="item">{{ link.title }}</a>
+            {% endfor %}
+            <a class="item contact-item-begin" href="mailto:{{ settings.pencil_bar_link_2 }}">{{ settings.pencil_bar_link_2 }}</a>
+            <a class="item" href="tel:{{ settings.pencil_bar_link_1 }}">{{ settings.pencil_bar_link_1 }}</a>
+        </div>
+        <a class="login item" href="{% if customer %}{{ routes.account_url }}{% else %}{{ routes.account_login_url }}{% endif %}" data-router-disabled>Login</a>
+    </div>
+</div>
+<div class="header-bg"></div>

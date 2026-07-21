@@ -1,0 +1,159 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "faqs-hero": {
+      "type": "faqs-hero",
+      "blocks": {
+        "topics_NeFt9T": {
+          "type": "topics",
+          "settings": {
+            "url": "https://help.ozarke.com/en_us/categories/returns-exchanges-us-only-rkNgQnVM2",
+            "title": "Returns & Exchanges",
+            "copy": "Returns and exchanges policy and timelines"
+          }
+        },
+        "topics_HzbiM4": {
+          "type": "topics",
+          "settings": {
+            "url": "https://help.ozarke.com/en_us/categories/international-orders-H1wa9h4f3",
+            "title": "International Orders",
+            "copy": "Shipping options, returns & exchanges for international orders"
+          }
+        },
+        "topics_4XCYhJ": {
+          "type": "topics",
+          "settings": {
+            "url": "https://help.ozarke.com/en_us/categories/general-rynE32VGh",
+            "title": "General",
+            "copy": "Catch-all answers about policies, procedures and sourcing"
+          }
+        },
+        "topics_yXAPjn": {
+          "type": "topics",
+          "settings": {
+            "url": "/account",
+            "title": "Order Tracking",
+            "copy": "View order status and delivery estimates"
+          }
+        },
+        "topics_jCjKbN": {
+          "type": "topics",
+          "settings": {
+            "url": "https://help.ozarke.com/en_us/categories/rewards-program-Byj5gHM3",
+            "title": "Rewards Program",
+            "copy": "Promo & discount code policies and information"
+          }
+        },
+        "topics_ajTFgq": {
+          "type": "topics",
+          "settings": {
+            "url": "https://ozarke.com/pages/shipping-policy",
+            "title": "Shipping",
+            "copy": "Shipping & Delivery policies and information"
+          }
+        }
+      },
+      "block_order": [
+        "topics_NeFt9T",
+        "topics_HzbiM4",
+        "topics_4XCYhJ",
+        "topics_yXAPjn",
+        "topics_jCjKbN",
+        "topics_ajTFgq"
+      ],
+      "settings": {
+        "header": "Support",
+        "image": "shopify://shop_images/support-hero.jpg"
+      }
+    },
+    "faq_section_GwAbEq": {
+      "type": "faq-section",
+      "blocks": {
+        "faq_efFXxg": {
+          "type": "faq",
+          "settings": {
+            "question": "What is your return policy?",
+            "answer": "<p>We accept returns and exchanges for new, unused items in their original packaging within 30 days of delivery. Once approved, refunds are issued to the original payment method. This policy applies to U.S. orders only.</p>"
+          }
+        },
+        "faq_DqfRr3": {
+          "type": "faq",
+          "settings": {
+            "question": "Is the Interior Design Consultation Free of Charge?",
+            "answer": "<p>Yes, consultations are free. This service includes product suggestions, layout ideas, and design inspiration, giving customers expert guidance before purchasing at no extra cost.</p>"
+          }
+        },
+        "faq_hN9czT": {
+          "type": "faq",
+          "settings": {
+            "question": "Where does Ozarke ship from?",
+            "answer": "<p>Orders placed on the OZARKE Global website ship from Texas, USA, while orders placed on the OZARKE Canada website ship from California, USA.</p>"
+          }
+        },
+        "faq_PwbiH6": {
+          "type": "faq",
+          "settings": {
+            "question": "Does Ozarke ship internationally?",
+            "answer": "<p>Yes, we ship internationally. Orders are processed and delivered on business days, Monday through Friday (excluding weekends and holidays). Please note that we are not responsible for duties or taxes. Since customs policies vary by country, we recommend contacting your local customs office for more information.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_efFXxg",
+        "faq_DqfRr3",
+        "faq_hN9czT",
+        "faq_PwbiH6"
+      ],
+      "settings": {
+        "header": "General FAQs"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom-text_n4Q7iX": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom-text_N7Wb4m": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom-text_G8w4gU": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom-text_n4Q7iX",
+        "bottom-text_N7Wb4m",
+        "bottom-text_G8w4gU"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "faqs-hero",
+    "faq_section_GwAbEq",
+    "our-promise"
+  ]
+}

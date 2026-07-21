@@ -1,0 +1,283 @@
+{% assign isLarge = false %}
+
+{% for tag in product.tags %}
+    {% if tag contains 'large' %}
+        {% assign isLarge = true %}
+    {% endif %}
+{% endfor %}
+
+
+
+
+<div class="top{% if product.metafields.custom.overlap_navigation_with_images %} no-padding{% endif %}">
+    <div class="slider no-loop-mobile drag-cursor pdp-hero-slider">
+        <div class="slides">
+            <div class="inner mw" id="product-images">
+                {% for image in product.images %}
+                    <div class="slide">
+                        <img class="preload{% if forloop.index0 < 3 %}-critical{% endif %}"{% if image.alt %} alt="{{ image.alt }}"{% endif %} data-preload-desktop="https:{{ image | image_url: width: 900 }}" data-preload-mobile="https:{{ image | image_url: width: 500 }}">
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+<div class="c-40" id="fixed-atc-top">
+    <p class="sku">SKU: <span id="sku-text">{% if product.first_available_variant != blank %}{{ product.first_available_variant.sku }}{% else %}{{ product.variants[0].sku }}{% endif %}</span></p>
+    <div class="product-name"><h1>{{ product.title }}</h1>
+        {% comment %}<button><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 18 16"><path d="m8.749 2.247.014.014.354-.364a4.587 4.587 0 1 1 6.485 6.485V8.38l-.007.007-6.845 6.9-.515-.52c-.533-.541-1.262-1.28-2.05-2.076A698.17 698.17 0 0 0 1.9 8.385C1.042 7.536.5 6.377.5 5.087A4.587 4.587 0 0 1 5.087.5c1.293 0 2.46.535 3.294 1.396l.354.365.014-.014Z" stroke="#1A1A1A"/></svg></button>{% endcomment %}
+    </div>
+    <div class="top">
+        <div class="price-wrapper">
+            <span class="price" data-currency-symbol="{{ cart.currency.symbol }}">{% if product.first_available_variant != blank %}{{ product.first_available_variant.price | money | strip_html }}{% else %}{{ product.variants[0].price | money | strip_html }}{% endif %}</span>
+            <div class="compare-at-price">
+                {% if product.first_available_variant != blank %}
+                    {% if product.first_available_variant.compare_at_price != blank and product.first_available_variant.compare_at_price != 0 %}{{ product.first_available_variant.compare_at_price | money | strip_html }}{% endif %}
+                {% else %}
+                    {% if product.variants[0].compare_at_price != blank and product.variants[0].compare_at_price != 0 %}{{ product.variants[0].compare_at_price | money | strip_html }}{% endif %}
+                {% endif %}
+            </div>
+        </div>
+
+        {% for block in section.blocks %}
+            {%- case block.type -%}
+                {%- when '@app' -%}
+                    {% render block %}
+            {% endcase %}
+        {% endfor %}
+
+    </div>
+    <div class="bottom">
+        <form class="left atc-form sticky-pdp-drawer" data-at="767" id="fixed-atc">
+            <div class="all-options sticky-drawer-items">
+                {% assign hasEmittingColor = false %}
+                {% if product.has_only_default_variant == false %}
+                    {% for option in product.options_with_values %}
+                        <div class="option-group">
+                            <p class="option-name">{{ option.name }}:
+                                {% if option.name == "Emitting Color" or option.name == "Light Temperature" %}
+                                    {% assign hasEmittingColor = true %}
+                                    <button class="emitting-color-trigger modal-trigger" type="button" data-modal="emitting-color"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 16 16"><path d="M6.866 11.11h1.68V13h-1.68v-1.89Zm-1.96-5.74c.07-1.4 1.26-2.38 3.01-2.38 1.96 0 3.01 1.19 3.01 2.59 0 2.464-2.59 2.24-2.59 4.34h-1.26c0-2.66 2.45-2.52 2.45-4.34 0-.616-.42-1.4-1.61-1.4-1.12 0-1.54.63-1.61 1.19h-1.4Z" fill="#000"/><circle cx="8" cy="8" r="7.5" stroke="#000"/></svg></button>
+                                {% endif %}
+                            </p>
+                            <div class="drawer replace-label no-item-fade">
+                                <button type="button" class="label">
+                                    <span class="current-label">{{ option.values[0] }}</span>
+                                    <svg viewBox="0 0 9 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path vector-effect="non-scaling-stroke" fill-rule="evenodd" clip-rule="evenodd" d="M1.12117 0.949754L0.414062 1.65686L3.9496 5.19239L4.6567 5.8995L5.36381 5.19239L8.89934 1.65686L8.19224 0.949754L4.6567 4.48529L1.12117 0.949754Z" fill="#1A1A1A"/>
+                                    </svg>
+                                </button>
+                                <div class="drawer-items">
+                                    {% for value in option.values %}
+                                        <button type="button" class="option{% if forloop.first %} active{% endif %}" data-value="{{ value }}">{{ value  }}</button>
+                                    {%- endfor %}
+                                </div>
+                            </div>
+                        </div>
+                    {% endfor %}
+                {% endif %}
+                <div class="option-group quantity-group {% if product.metafields.custom.wall_panel_size %} custom_panel {% endif %}">
+                    <p class="option-name">Quantity</p>
+                    {% if product.metafields.custom.wall_panel_size != blank %}
+                        <div class="quantity-wrapper">
+                            <div class="btn not-hover quantity increment-wrapper">
+                                <button type="button" class="decrease">–</button>
+                                <div class="count">1</div>
+                                <button type="button" class="increase">+</button>
+                            </div>
+                            <button type="button" class="btn quantity modal-trigger" data-modal="panel-calculator">Calculate</button>
+                        </div>
+                    {% else %}
+                        <div class="btn not-hover quantity increment-wrapper">
+                            <button type="button" class="decrease">–</button>
+                            <div class="count">1</div>
+                            <button type="button" class="increase">+</button>
+                        </div>
+                    {% endif %}
+                </div>
+                {% if product.metafields.custom.line_item_note != blank %}
+                    <div class="line-item-note">
+                        <input type="text" data-label="{{ product.metafields.custom.line_item_note }}" placeholder="{{ product.metafields.custom.line_item_note }}">
+                        {% if product.metafields.custom.line_item_note_description != blank %}
+                            <p class="line-item-note-description option-name">{{ product.metafields.custom.line_item_note_description }}</p>
+                        {% endif %}
+                    </div>
+                {% endif %}
+            </div>
+            <button class="btn black add-to-cart {% unless product.available %} disabled{% endunless %}"
+                    data-id="{{ product.first_available_variant.id }}"
+                    data-variants="{% for variant in product.variants %}{{ variant.id }}||{{ variant.title }}||{{ variant.price | money | strip_html }}||{% if variant.compare_at_price != blank and variant.compare_at_price > 0 %}{{ variant.compare_at_price | money | strip_html }}{% else %}false{% endif %}||{{ variant.available }}||{{ variant.image | image_url }}||{{ variant.sku }}||{{ variant.inventory_quantity }}||{{ variant.metafields.custom.pre_order_label | default: "false" }}||{{ variant.metafields.custom.pre_order_date | default: "2025-07-30" }}{% unless forloop.last == true %}|||{% endunless %}{% endfor %}"
+                    type="submit">
+                <span class="in-stock">Add To Cart</span>
+                <span class="mobile-fixed">Select Options</span>
+                <span class="out-of-stock">Sold Out</span>
+                <span class="pre-order">Pre Order</span>
+            </button>
+
+
+            <a href="https://ozarke.myshopify.com/cart/{{ product.selected_or_first_available_variant.id }}:1" class="btn buy-now{% unless product.available %} disabled{% endunless %}">
+                <span class="in-stock">Buy Now</span>
+                <span class="out-of-stock">Sold Out</span>
+            </a>
+        </form>
+        <div class="disclaimer-box">
+            
+        
+         
+            {% if isLarge == false %}
+               
+                {% if product.available %}
+                    <div class="left-disclaimer">{% form 'product', product %}{{ form | payment_terms }}{% endform %}</div>
+                {% endif %}
+                <div class="delivery is-3-day">
+                    <div class="delivery-top">
+                        <div class="days">3</div>
+                        <div class="delivery-text"><strong>Day Delivery</strong>Ships within 24 hours delivers in 3 days. </div>
+                    </div>
+                    <div class="delivery-bottom">
+                        <div class="disclaimer-text">Free Shipping + Returns</div>
+                        <div class="disclaimer-text">30 Day Risk Free</div>
+                    </div>
+                </div>
+                <div class="delivery is-10-day">
+                    <div class="delivery-top">
+                        <div class="days">10</div>
+                        <div class="delivery-text"><strong>Day Delivery</strong>Ships within 2-3 days delivers in 10 days. </div>
+                    </div>
+                    <div class="delivery-bottom">
+                        <div class="disclaimer-text">Free Shipping + Returns</div>
+                        <div class="disclaimer-text">30 Day Risk Free</div>
+                    </div>
+                </div>
+
+                <div class="delivery is-24-day">
+                    <div class="delivery-top">
+                        <div class="month">Oct</div>
+                        <div class="days">30</div>
+                        <div class="delivery-text"><strong>Shipping Starts</strong>Delivers within 5 days of shipping. </div>
+                    </div>
+                    <div class="delivery-bottom">
+                        <div class="disclaimer-text">Free Shipping + Returns</div>
+                        <div class="disclaimer-text">30 Day Risk Free</div>
+                    </div>
+                </div>
+
+            {% else %}
+             
+               {% if product.available %}
+                    <div class="left-disclaimer">{% form 'product', product %}{{ form | payment_terms }}{% endform %}</div>
+                {% endif %}
+                <div class="delivery">
+                    <div class="delivery-top">
+                        <div class="days">30</div>
+                        <div class="delivery-text"><strong>Day Risk Free</strong>Try it risk free for 30 days.</div>
+                    </div>
+                    <div class="delivery-bottom">
+                        <div class="disclaimer-text">Free Shipping + Returns</div>
+                        <div class="disclaimer-text">World Class Service</div>
+                    </div>
+                </div> 
+            {% endif %}
+
+             
+        </div>
+    </div>
+</div>
+
+{% if product.metafields.custom.wall_panel_size != blank %}
+    <div class="modal-wrapper mw" data-modal="panel-calculator">
+        <div class="modal">
+            <button class="close-modal">
+                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle data-figma-bg-blur-radius="16" cx="32" cy="32" r="32" fill="#3815EB" fill-opacity="1"/>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M38.364 27.0502L36.9497 25.636L32 30.5858L27.0503 25.636L25.636 27.0502L30.5858 32L25.636 36.9497L27.0503 38.3639L32 33.4142L36.9497 38.3639L38.364 36.9497L33.4142 32L38.364 27.0502Z" fill="#EFEFEF"/>
+                </svg>
+            </button>
+            <form class="calculator-wrapper" id="calculator-wrapper" data-panel-size="{{ product.metafields.custom.wall_panel_size }}"{% if product.metafields.custom.wall_panel_size_small != blank %} data-panel-size-small="{{ product.metafields.custom.wall_panel_size_small }}"{% endif %}>
+                {% if product.metafields.custom.wall_panel_size_small != blank %}
+                    <div class="group unit-group panel-size-group">
+                        <p class="group-label">Panel size:</p>
+                        <div>
+                            {% assign first = true %}
+                            {% for option in product.options_with_values %}
+                                {% if option.name contains 'size' or option.name contains 'Size' %}
+                                    {% for value in option.values %}
+                                        {% assign slug = value | slugify %}
+                                        <label class="unit" for="{{ slug }}">
+                                            <input type="checkbox" {% if first == true %} checked{% endif %} name="panelSize" id="{{ slug }}" value="{{ value }}" />
+                                            <span class="pseudo-checkbox"></span>
+                                            {{ value }}
+                                        </label>
+                                        {% assign first = false %}
+                                    {% endfor %}
+                                {% endif %}
+                            {% endfor %}
+                        </div>
+                    </div>
+                {% endif %}
+                <div class="group unit-group">
+                    <p class="group-label">Unit of Measure:</p>
+                    <div>
+                        <label class="unit" id="feet-checkbox" for="measure-feet">
+                            <input type="checkbox" checked name="unitOfMeasure" id="measure-feet" class="active" value="feet" />
+                            <span class="pseudo-checkbox"></span>
+                            Feet
+                        </label>
+                        <label class="unit" id="meters-checkbox" for="measure-meters">
+                            <input type="checkbox" name="unitOfMeasure" id="measure-meters" value="meters" />
+                            <span class="pseudo-checkbox"></span>
+                            Meters
+                        </label>
+                    </div>
+                </div>
+                <div class="group distance-group">
+                    <p>Wall height in <span class="unit replace-unit-text">feet:</span></p>
+                    <input type="text" id="wall-height" placeholder="10"/>
+                </div>
+                <div class="group distance-group">
+                    <p>Wall width in <span class="unit replace-unit-text">feet:</span></p>
+                    <input type="text" id="wall-width"  placeholder="15"/>
+                </div>
+                <p class="boxes-needed">Boxes needed: </p>
+                <div class="trigger-wrapper">
+                    <button class="btn submit-calculation" type="button">Submit</button>
+                    <button class="update-quantity btn" type="button">Update Quantity</button>
+                </div>
+            </form>
+        </div>
+    </div>
+{% endif %}
+
+{% if hasEmittingColor %}
+    <div class="modal-wrapper mw" data-modal="emitting-color">
+        <div class="modal">
+            <button class="close-modal">
+                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle data-figma-bg-blur-radius="16" cx="32" cy="32" r="32" fill="#3815EB" fill-opacity="1"/>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M38.364 27.0502L36.9497 25.636L32 30.5858L27.0503 25.636L25.636 27.0502L30.5858 32L25.636 36.9497L27.0503 38.3639L32 33.4142L36.9497 38.3639L38.364 36.9497L33.4142 32L38.364 27.0502Z" fill="#EFEFEF"/>
+                </svg>
+            </button>
+            <img class="preload" {% if section.settings.modal_image.alt %} alt="{{ section.settings.modal_image.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.modal_image | image_url }}" data-preload-mobile="https:{{ section.settings.modal_image| image_url }}">
+        </div>
+    </div>
+{% endif %}
+
+{% schema %}
+{
+  "name": "PDP Hero",
+  "tag": "section",
+  "class": "pdp-hero no-overflow-h mw",
+  "settings": [
+    {
+        "id": "modal_image",
+        "type": "image_picker",
+        "label": "Modal Image"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "@app"
+    }
+  ]
+}
+{% endschema %}

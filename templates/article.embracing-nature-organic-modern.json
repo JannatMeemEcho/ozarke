@@ -1,0 +1,122 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_4XA4YB": {
+      "type": "article-hero",
+      "settings": {
+        "promo_image": "shopify:\/\/shop_images\/article-promo.jpg",
+        "intro_text": "In the ever-evolving world of interior design, the Organic Modern trend has emerged as a celebration of nature's beauty, seamlessly blending contemporary aesthetics with organic elements. This design approach embraces a harmonious balance between modern sophistication and the raw, natural allure of the outdoors. Let's delve into the essence of Organic Modernism and discover how to achieve this captivating look in your own space."
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Defining Organic Modern:<\/strong><\/p><p>Organic Modern design revolves around the idea of bringing nature indoors while maintaining a sleek and contemporary feel. It emphasizes the use of natural materials, earthy tones, and a connection with the environment. This trend seeks to create spaces that feel inviting, calming, and in tune with the organic world.<\/p>"
+          }
+        },
+        "richtext_XMyAEa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Key Elements of Organic Modern Design:<\/strong><\/p>"
+          }
+        },
+        "list_fBm7UN": {
+          "type": "list",
+          "settings": {
+            "list_1": "<p>Natural Materials:<\/p><p>Choose materials like wood, stone, and metal to bring the essence of the outdoors inside. Opt for furniture and <a href=\"https:\/\/ozarke.com\/collections\/wall-panels\" title=\"wall slats\"><strong>decor items<\/strong><\/a> with raw, untreated textures that highlight the material's natural beauty.<\/p>",
+            "list_2": "<p>Earthy Color Palette:<br\/><br\/>Embrace a warm and earthy color scheme that reflects nature's hues. Think muted greens, browns, grays, and terracotta. This palette creates a calming and grounded atmosphere.<\/p>",
+            "list_3": "<p>Biophilic Design:<br\/><br\/>Incorporate elements that strengthen the connection with nature, such as indoor plants, large windows to invite natural light, and organic shapes in furniture and decor.<\/p>",
+            "list_4": "<p>Sleek Lines and Minimalism:<\/p><p>Maintain a modern edge by incorporating clean lines and <a href=\"https:\/\/ozarke.com\/collections\/lighting-fixtures\" title=\"minimalistic design\"><strong>minimalistic design<\/strong><\/a> principles. Avoid clutter and focus on simplicity to allow natural elements to take center stage.<\/p>",
+            "list_5": "<p>Mixing Textures:<br\/><br\/>Introduce a variety of textures to add depth and interest. Combine smooth surfaces with rough textures to create a visually dynamic and inviting environment.<\/p>",
+            "list_6": ""
+          }
+        },
+        "richtext_zmRNpQ": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Achieving the Organic Modern Look:<\/strong><\/p>"
+          }
+        },
+        "list_AWXHR7": {
+          "type": "list",
+          "settings": {
+            "list_1": "<p>Furniture Selection:<\/p><p>Invest in furniture pieces that showcase natural materials. Consider wooden coffee tables, <a href=\"https:\/\/ozarke.com\/collections\/tables\" title=\"stone tables\"><strong>stone tables<\/strong><\/a>, or leather seating with a distressed finish.<\/p>",
+            "list_2": "<p>Statement Lighting:<\/p><p>Opt for statement <a href=\"https:\/\/ozarke.com\/collections\/wall-lighting\" title=\"lighting fixtures\"><strong>lighting fixtures<\/strong><\/a> that combine modern design with organic materials. Pendant lights made from woven materials or fixtures inspired by natural forms can be impactful additions.<\/p>",
+            "list_3": "<p>Natural Textiles:<br\/><br\/>Use organic textiles such as linen, wool, or cotton for upholstery and soft furnishings. Earth-toned cushions and throws can enhance the cozy and inviting feel of the space.<\/p>",
+            "list_4": "<p>Art and Decor:<br\/><br\/>Select artwork and decor items inspired by nature. Large-scale botanical prints, abstract landscapes, or sculptures crafted from natural materials can be striking focal points.<\/p>",
+            "list_5": "<p>Open Spaces:<br\/><br\/>Embrace an open floor plan to allow a seamless flow between different areas. This enhances the sense of spaciousness and connection with the surroundings.<\/p>",
+            "list_6": ""
+          }
+        },
+        "richtext_VyxbGA": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Conclusion:<\/strong><\/p><p>Organic Modern design invites you to create a space that not only looks beautiful but also fosters a deep connection with the natural world. By combining the elegance of modern design with the authenticity of organic elements, you can achieve a timeless and tranquil environment that resonates with both style and substance. Embrace the Organic Modern trend, and let your space become a sanctuary that reflects the beauty of the great outdoors.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "richtext_XMyAEa",
+        "list_fBm7UN",
+        "richtext_zmRNpQ",
+        "list_AWXHR7",
+        "richtext_VyxbGA"
+      ],
+      "settings": {
+        "cta_text": "",
+        "cta_link": ""
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_4XA4YB",
+    "article-body",
+    "our-promise"
+  ]
+}

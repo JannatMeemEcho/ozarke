@@ -1,0 +1,46 @@
+
+<div class="c-40">
+  <div class="header-wrapper">
+    {% if section.settings.collection.metafields.custom.collection_nice_name != blank %}
+      <h3>{{ section.settings.collection.metafields.custom.collection_nice_name }}</h3>
+    {% else %}
+      <h3>{{ section.settings.collection.title }}</h3>
+    {% endif %}
+  </div>
+  <div class="inner product-grid">
+      {% for thisProduct in section.settings.collection.products %}
+          {% if forloop.index <= 2 %}
+              {% render 'product-card', cardProduct: thisProduct, isWide: true %}
+          {% endif %}
+      {% endfor %}
+      {% for thisProduct in section.settings.collection.products offset: 2 limit: 4 %}
+          {% render 'product-card', cardProduct: thisProduct %}
+        {% endfor %}
+  </div>
+  <a class="btn prefetch-inview" href="/collections/{{ section.settings.collection.handle }}">Shop
+    {% if section.settings.collection.metafields.custom.collection_nice_name != blank %}
+      {{ section.settings.collection.metafields.custom.collection_nice_name }}
+    {% else %}
+      {{ section.settings.collection.title }}
+    {% endif %}</a>
+</div>
+
+{% schema %}
+{
+  "name": "Featured products",
+  "tag": "section",
+  "class": "featured-products",
+  "settings": [
+    {
+        "type": "collection",
+        "id": "collection",
+        "label": "Collection"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Featured products"
+    }
+  ]
+}
+{% endschema %}

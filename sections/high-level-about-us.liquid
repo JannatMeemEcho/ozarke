@@ -1,0 +1,73 @@
+<div class="c-40">
+    <h2>{{ section.settings.header }}</h2>
+    <div class="bottom">
+        <div class="left">
+            {% for block in section.blocks %}
+                {% case block.type %}
+                {% when "subheaders" %}
+                    <p>{{ block.settings.text }}</p>
+                {% endcase %}
+            {% endfor %}
+            <span data-from="{&quot;rotation&quot;: &quot;0&quot;}"
+                  data-to="{&quot;rotation&quot;: &quot;360&quot;}"
+                  data-dur="1">*</span>
+        </div>
+        <div class="right">
+            {% for block in section.blocks %}
+                {% case block.type %}
+                {% when "copy" %}
+                    <p>{{ block.settings.text }}</p>
+                {% endcase %}
+            {% endfor %}
+            <span data-from="{&quot;rotation&quot;: &quot;0&quot;}"
+                  data-to="{&quot;rotation&quot;: &quot;360&quot;}"
+                  data-dur="1">*</span>
+        </div>
+    </div>
+</div>
+
+{% schema %}
+    {
+        "name": "High level about us",
+        "tag": "section",
+        "class": "high-level-about-us mw",
+        "settings": [
+            {
+                "id": "header",
+                "type": "text",
+                "label": "Header"
+            }
+        ],
+        "blocks": [
+            {
+                "name": "Subheaders",
+                "type": "subheaders",
+                "limit": 3,
+                "settings": [
+                    {
+                        "id": "text",
+                        "type": "text",
+                        "label": "Subheader"
+                    }
+                ]
+            },
+            {
+                "name": "Copy",
+                "type": "copy",
+                "limit": 2,
+                "settings": [
+                    {
+                        "id": "text",
+                        "type": "text",
+                        "label": "Copy"
+                    }
+                ]
+            }
+        ],
+        "presets": [
+            {
+                "name": "High level about us"
+            }
+        ]
+    }
+{% endschema %}

@@ -1,0 +1,74 @@
+{% assign tags = collection.all_tags %}
+{% assign tagsSize = tags | size %}
+{% assign productDataString = "" %}
+
+{% assign productsByPriceLTH = collection.products | sort: 'price' %}
+{% assign productsByPriceHTL = collection.products | sort: 'price' | reverse %}
+{% assign productsAZ = collection.products | sort: 'title' %}
+{% assign productsZA = collection.products | sort: 'title' | reverse %}
+{% assign productsByCreatedAt = collection.products | sort: 'created_at' %}
+
+<div class="collection-hero c-40">
+    <div class="bottom">
+        {% assign productResultCount = 0 %}
+        {% paginate search.results by 1000 %}
+            {% for item in search.results %}
+                {%- if item.object_type == 'product' -%}
+                    {% assign productResultCount = productResultCount | plus: 1 %}
+                {% endif %}
+            {% endfor %}
+        {% endpaginate %}
+        <p class="product-count-wrapper"><span class="product-count">{{ search.results_count }}</span> Results for "{{ search.terms }}"</p>
+        <div class="page-search-form">
+            <form action="">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 21 23"><circle cx="9" cy="9" r="8" stroke="#EFEFEF" stroke-width="2"/><path d="m14.61 15.868 5.656 5.657" stroke="#EFEFEF" stroke-width="2"/></svg>
+                <input
+                        type="search"
+                        name="q"
+                        id="Search"
+                        class="search-input"
+                        value="{{ search.terms | escape }}"
+                        placeholder="{{ 'search.placeholder' | t }}"
+                        autocomplete="off"
+                >
+            </form>
+        </div>
+    </div>
+</div>
+<div class="collection-grid c-40" id="collection-grid">
+    <div id="loading-cover"></div>
+    <div class="collection-inner" data-id="{{ section.id }}">
+        <div class="grid product-grid">
+            {% paginate search.results by 1000 %}
+                {% assign resultsCount = search.results | size %}
+                {% if productResultCount > 0 %}
+                    {% for item in search.results %}
+                        {%- if item.object_type == 'product' -%}
+                            {% assign thisProduct = item %}
+                            {% unless thisProduct.available %}{% continue %}{% endunless %}
+                            {% render 'product-card', cardProduct: thisProduct %}
+                        {%- endif -%}
+                    {% endfor %}
+                {% else %}
+                    <div class="collection-empty">
+                        <div class="no-results">No items matched your search</div>
+                    </div>
+                {% endif %}
+            {% endpaginate %}
+
+
+            <div class="product-card dummy"></div>
+            <div class="product-card dummy"></div>
+            <div class="product-card dummy"></div>
+        </div>
+    </div>
+</div>
+
+
+{% schema %}
+{
+  "name": "Collection page content",
+  "tag": "section",
+  "class": "collection-wrapper"
+}
+{% endschema %}

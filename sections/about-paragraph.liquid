@@ -1,0 +1,22 @@
+<div class="c-40">
+    <div class="rich-text">{{ section.settings.copy }}</div>
+</div>
+{% schema %}
+    {
+    "name": "About paragraph",
+    "tag": "section",
+    "class": "about-paragraph mw",
+    "settings": [    
+        {
+            "type": "richtext",
+            "id": "copy",
+            "label": "Copy"
+        }     
+    ],
+    "presets": [
+    {
+      "name": "About paragraph"
+    }
+  ]
+}
+{% endschema %}

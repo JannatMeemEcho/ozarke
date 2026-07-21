@@ -1,0 +1,103 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_4kyamT": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/transform-your-outside.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>Your backyard is an extension of your home, a place where design meets function, and where atmosphere has the power to turn a basic yard into an immersive retreat. </p><p>Implementing the right backyard aesthetic, paired with thoughtfully selected <a href=\"https://ozarke.com/collections/outdoor-lighting\">modern outdoor lamps</a> and other lighting, can redefine your entire home experience. </p><p>In this article, we'll explore a range of<br/>popular backyard aesthetics and discuss how our modern outdoor lamps and other lighting solutions can support, elevate, and bring each one to life.</p><p></p><p></p>"
+          }
+        },
+        "richtext_a87EQm": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>Modern Minimalist Retreat</strong></h2><p>Aesthetic Overview:<br/><br/>Clean lines, neutral palettes, and a sense of calm define the modern minimalist outdoor look. This aesthetic is perfect for homeowners who prefer uncluttered, open environments with a serene, architectural feel.</p><p>Lighting Tips:</p><p>● Linear LED Path Lights: These<br/>accentuate geometry and clean design, creating subtle visual cues that highlight walkways and landscaping edges.</p><p>● Recessed Deck Lighting:<br/> Install flush with flooring for a seamless, glare-free glow that doesn’t interrupt the minimalist vibe.</p><p>● Modern Outdoor Lamps: <br/>Sleek, modern-looking outdoor lamps (such as our <a href=\"https://ozarke.com/products/peri-9-in-exterior-wall\">Peri 9in Exterior Lamps</a>) are perfect for creating a minimalist vibe. </p><p>● Smart WiFi-Controlled Lights:<br/>Allow you to adjust brightness and tone, keeping things sleek and responsive.</p><h2><strong>Boho Garden Oasis</strong></h2><p>Aesthetic Overview:<br/><br/>The bohemian backyard blends layers of texture, greenery, and eclectic charm. Picture patterned pillows, woven hammocks, vintage furniture, and a mix of flowering plants. This is a space for creative relaxation and joyful<br/>gatherings.</p><p>Lighting Tips:</p><p>●  String Lights (Edison Bulbs or Fairy Lights): Drape them overhead or around pergolas to mimic the dreamy glow of café courtyards.</p><p>● Color-Changing LEDs: Set different<br/>moods depending on the vibe—warm ambers for cozy evenings, soft blues for mystical garden nights. Try our <a href=\"https://ozarke.com/products/svelte-smart-outdoor-wall-lamp\">outdoor LED wall lamps</a> for this effect. </p><p>● Modern Outdoor Lanterns: To create a modern boho vibe, aesthetic lanterns like our <a href=\"https://ozarke.com/products/sky-outdoor-solar-lamp\">Sky Outdoor Solar Lamps</a> are ideal. They are versatile and can be used in a variety of locations to create mood lighting. </p><p>● Solar-Powered Stake Lights with<br/>Patterned Shadows: Choose Moroccan or floral cutouts to cast playful patterns onto surrounding surfaces.</p><h2><strong>Rustic Farmhouse Backyard</strong></h2><p>Aesthetic Overview:<br/><br/>Inspired by countryside charm, the rustic farmhouse aesthetic combines natural wood, wrought iron, and cozy textures. It often includes garden beds, vintage watering cans, wooden picnic tables, and handmade decor.</p><p>Lighting Tips:</p><p>● Barn-style Wall Sconces: Classic<br/>and functional, perfect for the farmhouse look around patios and garage doors.</p><p>● Antique-Finish Post Lights: <br/>Ideal for lining a gravel path or driveway, contributing to the down-home feel.</p><p>● Mason Jar Lanterns (Solar or Plug-In):  Hang from tree branches or place on tables for a warm, nostalgic glow.</p><p>● Low Voltage Spotlights on Trees or<br/>Planters: Highlight larger features like old oak trees or blooming hydrangeas with a golden wash of light.</p><h2>Zen Garden Escape</h2><p>Aesthetic Overview:<br/><br/>Designed for peace, stillness, and natural harmony, the Zen aesthetic favors rocks, bamboo, water features, and minimal ornamentation. It’s a perfect option for meditation areas or simple visual tranquility.</p><p>Lighting Tips:</p><p>● Low Profile Ground Lights: Subtle<br/>and serene options (like our <a href=\"https://ozarke.com/products/solar-lumina-pillar-lamp\">Solar Lumina Pillar Lamps</a>) illuminate pathways without overpowering the space.</p><p>● Underwater LED Lights for Ponds or<br/>Water Bowls: These create gentle, mesmerizing reflections that amplify calm.<br/></p><p>● Bamboo-Inspired Light Fixtures:<br/>Reinforce the organic theme while offering a soft amber tone.</p><p>● Motion-activated Lights Near<br/>Entryways: For functionality without disrupting the tranquil vibe with constant<br/>glare.</p><h2><strong>Tropical Resort Vibes</strong></h2><p>Aesthetic Overview:<br/><br/>This lush style evokes vacation energy year-round. Think palm fronds, tiki<br/>torches, vibrant colors, flowing drapery, and rattan furniture. Pool areas especially benefit from this aesthetic.</p><p>Lighting Tips:</p><p>● Tiki Torches (Oil or LED): A<br/>classic symbol of tropical paradise that also helps deter insects.</p><p>● Color-Wash Flood Lights: Use RGB<br/>LEDs to cast vibrant hues across the garden—teal, coral, or sunset orange.</p><p>● String Lights in Palm Trees:<br/>Create an overhead canopy that echoes beach resort patios.</p><p>● Hanging Basket Pendant Lights:<br/>Woven materials blend well with rattan furniture and tropical plants.</p><h2><strong>English Cottage Garden</strong></h2><p>Aesthetic Overview:</p><p>Overflowing with florals, winding stone paths,<br/>and vintage iron benches, the English cottage aesthetic is romantic and organic. It's all about charm, whimsy, and carefully cultivated \"disorder.\"</p><p>Lighting Tips:</p><p>● Lantern-Style Path Lights: Echo<br/>the classic style while gently lighting garden paths.</p><p>● Floral or Vine-Shaped LED<br/>Fixtures: These subtly mimic the forms of surrounding plants, blending into the environment.</p><p>● Soft White Uplights for Roses or<br/>Climbing Vines: Create stunning nighttime focal points.</p><p>● Fairy Lights in Shrubs and Trees:<br/>Perfect for romantic evenings, adding sparkle among the greenery.</p><h2><strong>Industrial Chic Backyard</strong></h2><p>Aesthetic Overview:<br/><br/>This aesthetic borrows from old factories and loft spaces—featuring concrete, metal, and wood in raw, expressive combinations. It’s a great choice for urban homeowners seeking edge and structure.</p><p>Lighting Tips:</p><p>● Sleek Modern Pendants: Hang over outdoor dining areas or under pergolas for an edgy, stylish look. For this look, try our <a href=\"https://ozarke.com/products/kona-13-in-exterior-pendant\">Kona 13in Exterior Pendants</a>, these have the perfect industrial-meets-minimalist vibe. </p><p>● Industrial-Grade Spotlights: Great for architectural plants, steel sculptures, or concrete garden walls.</p><p>● Galvanized Wall Fixtures: Add a touch of grit to side walls or fences.</p><p>● Smart Floodlights with Dimmer<br/>Functionality: Illuminate gathering zones while keeping the option to dial things down.</p><h2><strong>Mediterranean Courtyard Style</strong></h2><p>Aesthetic Overview:<br/><br/>Drawing from Greek, Italian, and Spanish influences, this style features stucco walls, terracotta tiles, olive trees, and wrought-iron details. A water fountain or fire pit is often the centerpiece.</p><p>Lighting Tips:</p><p>● Wrought Iron Wall Lanterns:<br/>Embrace classic European design and provide welcoming, warm lighting.</p><p>● LED Uplights on Olive Trees or<br/>Sculptures: Elevate focal points and create layers of shadow.</p><p>● Hanging Pendant Lights over<br/>Outdoor Dining Areas: Mediterranean design is all about feasting—make it magical.</p><p>● Terracotta or Clay Lamps: Nestled<br/>among planters, they add subtle lighting that complements natural materials.</p><h2><strong>Why Outdoor Lighting Is the<br/>Secret Ingredient</strong></h2><p>Regardless of your preferred aesthetic, lighting plays a central role in defining outdoor spaces. Here's why:</p><p>● Safety and Accessibility: Path lights, step lights, outdoor lamps, and motion sensors ensure your backyard is easy and safe to navigate after dark.</p><p>● Ambiance and Mood: Warm-toned<br/>lights create intimacy, while cooler tones add modernity and energy. The right tone sets the emotional landscape.</p><p>● Extended Usability: Well-lit outdoor spaces can be enjoyed year-round, well past sunset.</p><p>● Highlighting Features: Lighting<br/>directs attention to the elements you love most—your favorite tree, sculpture, or flowerbed.</p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/transform-your-outside-3.jpg",
+            "small_img_2": "shopify://shop_images/transform-your-outside-2.jpg",
+            "big_img": "shopify://shop_images/transform-your-outside.jpg",
+            "caption": "Picture your living room with these teak acoustic wall slats...gorgeous right?"
+          }
+        },
+        "richtext_efjXQ4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>Transform Your Outdoor Spaces Your Way</strong></h2><p>Creating the backyard of your dreams doesn’t necessarily require a full landscape overhaul. Often, it begins with a strong vision and the right lighting to bring that vision to life. </p><p>Whether your space channels rustic charm, coastal bliss, or modern minimalism, outdoor lamps and lights are your most versatile tools in shaping mood, movement, and meaning. Here at Ozarke, we specialize in a variety of <a href=\"https://ozarke.com/collections/lighting\">modern lighting solutions</a>, so browse around to find pieces that can make your ideal backyard aesthetic come to life. </p><p>Think of your backyard as a living canvas. With our modern lighting solutions and a thoughtfully chosen aesthetic, you can turn it into a haven for morning coffee, summer nights, twilight gatherings, and peaceful solitude, which is exactly the kind of beauty your home deserves.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "richtext_a87EQm",
+        "images_6Xgc8m",
+        "richtext_efjXQ4"
+      ],
+      "settings": {
+        "cta_text": "Shop Wall Panels",
+        "cta_link": "shopify://collections/wall-panels"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_4kyamT",
+    "article-body",
+    "our-promise"
+  ]
+}

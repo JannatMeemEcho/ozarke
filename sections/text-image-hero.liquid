@@ -1,0 +1,57 @@
+<div class="c-40">
+    <div class="top">
+        <h1 id="entrance-header">{{ section.settings.header }}</h1>
+
+        <div class="text-block">
+          <div class="text">{{ section.settings.text }}</div>
+          <button class="button-1">{{ section.settings.btn_text }}</button>
+        </div>
+       
+    </div>
+    <div class="bottom">
+        <button class="button-2">{{ section.settings.btn_text }}</button>
+        <div class="image-wrapper">
+            <img class="preload-critical" {% if section.settings.hero_image.alt %} alt="{{ section.settings.hero_image.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.hero_image | image_url }}" data-preload-mobile="https:{{ section.settings.hero_image_mobile | image_url }}">
+        </div>
+    </div>
+</div>
+
+{% schema %}
+{
+  "name": "Text + Image Hero",
+  "tag": "section",
+  "class": "text-image-hero mw",
+  "settings": [
+    {
+      "id": "header",
+      "type": "text",
+      "label": "Header"
+    },
+    {
+      "id": "text",
+      "type": "richtext",
+      "label": "Text"
+    },
+    {
+      "id": "btn_text",
+      "type": "text",
+      "label": "Button Text"
+    },
+    {
+      "id": "hero_image",
+      "type": "image_picker",
+      "label": "Hero Image"
+    },
+    {
+      "id": "hero_image_mobile",
+      "type": "image_picker",
+      "label": "Hero Image Mobile"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Text + Image Hero"
+    }
+  ]
+}
+{% endschema %}

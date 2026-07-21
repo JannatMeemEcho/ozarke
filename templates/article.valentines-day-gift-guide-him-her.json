@@ -1,0 +1,119 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_4XA4YB": {
+      "type": "article-hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/article-promo.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>Valentine’s Day is coming up real soon, and with it comes the pressure of finding the perfect gift for your special someone. After all, the holiday is about showing the person that you love how much they mean to you. Fortunately, with a bit of thoughtfulness and planning, you should be able to find a gift that will leave your recipient smiling and feeling loved.</p><p>Below is a guide on how to choose unique Valentine’s gifts, as well as a few recommendations from our catalog to make your Valentine’s Day shopping a breeze this year:</p>"
+          }
+        },
+        "richtext_GCtfQE": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Understand Their Preferences and Interests</strong></p><p>This one is a no-brainer. It’s important to think about the things that your partner loves before you do any shopping. Think back to the little things that they’ve mentioned in their conversations with you, and you should have a solid starting point: things like their hobbies, their favorite colors, or their dream destinations.</p><p>Remember, the best gifts are the ones that reflect your partner’s personality and make them feel understood.</p><p><strong>Think Beyond Traditional Gifts</strong></p><p>Flowers, chocolates, and teddy bears are all classic Valentine’s Day staples, yes, but you should know that they aren’t your only options. Don’t be afraid to think outside the box!</p><p>If your partner loves experiences, plan a romantic date night or surprise them with an activity they’ve always wanted to try. If they love decorating their home, give them something they’ll want to display, like a piece of wall art or a conversation-starting modern lamp. These unique touches show that you’ve put thought into creating something just for them.</p><p><strong>Look for “The Wants”</strong></p><p>Every person has something – or a list of somethings – that they’ve always wanted, but won’t necessarily get for themselves. Stepping in and getting whatever this thing is for them is going to make you a hero in your loved one’s book.</p><p>Think about small yet meaningful luxuries: for example, if your partner loves to work out, you can get them that massage gun that they’ve been eyeing for a while. If they’re obsessive about keeping their home clean, you might want to give them a robot vacuum cleaner that can shoulder part of the work that they do on the daily.</p><p><strong>Plan Ahead for a Stress-Free Experience</strong></p><p>Shopping for Valentine’s Day gifts can be chaotic if you leave it to the last minute. You can avoid the stress by planning early. Doing so gives you more time to browse options, compare prices, and, if needed, place orders online without worrying about shipping delays.</p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/282A5682_1800x1800_2cb7b547-d423-46fb-bb2c-15257d458dcb.webp",
+            "small_img_2": "shopify://shop_images/14-31-10.jpg",
+            "big_img": "shopify://shop_images/282A8285.jpg",
+            "caption": "Great Valentine’s Day Gifts From Ozarke"
+          }
+        },
+        "richtext_rG8PLX": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>Here at Ozarke, we don’t just specialize in <a href=\"https://ozarke.com/collections/lighting-fixtures\" target=\"_blank\"><strong>modern lighting</strong></a> solutions. Our selections also include smaller items that make for excellent Valentine’s Day gifts.</p><p></p><p><strong>Gifts For Her:</strong></p><p></p><p><a href=\"https://ozarke.com/products/everlasting-candle-warmer?shpxid=eb01e48c-0fa3-40a6-8b9f-6f59ff906ec1\" target=\"_blank\"><strong>Everlasting Candle Warmer</strong></a></p><p>Our innovative Everlasting Candle Warmer is a great gift for the woman who loves her candles. It makes use of gentle heat from the light source to melt candle wax, creating a safer smoke-free and flameless experience. Using a candle warmer also melts the wax more evenly, preventing that dreaded candle crater that usually results when the wick is lit instead.</p><p></p><p><a href=\"https://ozarke.com/collections/blankets-throws\" target=\"_blank\"><strong>Ozarke Blankets</strong></a></p><p>For the woman who’s always cold, a great blanket is a lifesaver. Our selection of blankets here on Ozarke come in various sizes, colors, and textures – they’re incredibly soft and are perfect for wrapping oneself in. They also act as excellent design accents for the modern home, adding a luxurious finishing touch to a couch, reading chair, or bed.</p><p></p><p><a href=\"https://ozarke.com/products/sands-of-time-lamp\" target=\"_blank\"><strong>Sands of Time Lamp</strong></a></p><p>An elegant minimalist lamp that features a relaxing moving sand art piece is the perfect gift for the woman who loves to decorate her home. Our Sands of Time Lamp is an instant conversation starter. The mesmerizing art piece changes daily, and just looking at the shifting sands can be a mood-booster.</p>"
+          }
+        },
+        "images_Hg4J8j": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_2": "shopify://shop_images/282A8714.jpg",
+            "big_img": "shopify://shop_images/YT-M18043-_2_d4bde7a9-0d79-4c8f-8bb0-aa4ee3ad221b.jpg",
+            "caption": ""
+          }
+        },
+        "richtext_efjXQ4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Gifts For Him:</strong></p><p></p><p><a href=\"https://ozarke.com/products/minimalist-floating-shoe-display-led-lamp\" target=\"_blank\"><strong>Floating Shoe Display LED Lamp</strong></a></p><p>Our Floating Shoe Display LED Lamp is the perfect gift for the consummate sneakerhead! Sleek and minimalist, it’s a great way to showcase his favorite shoes. It features LED lighting that outlasts incandescent bulbs and reduces energy consumption by up to 90%, too.</p><p></p><p><a href=\"https://ozarke.com/products/ozarkes-whiskey-decanter-set\" target=\"_blank\"><strong>Whiskey Decanter Set</strong></a></p><p>Give your whiskey lover a more luxurious way to enjoy his favorite spirit with our Whiskey Decanter Set. It includes a beautifully-sculpted, high-end decanter that can hold whiskey, scotch, bourbon, rum, and more, two glasses in the same eye-catching design, premium whiskey stones to keep drinks cold without diluting them, and a full bartender set, all contained in a gorgeous, statement-making wooden box.</p><p></p><p><a href=\"https://ozarke.com/products/himalayan-salt-lamp-with-wireless-phone-charger\" target=\"_blank\"><strong>Himalayan Sunrise Salt Lamp with Wireless Phone Charger</strong></a></p><p>For the man who appreciates the finer things in life but also enjoys functional items, there’s our Himalayan Sunrise Salt Lamp with Wireless Phone Charger. It combines the soothing ambiance of a natural Himalayan salt lamp with the modern convenience of a built-in wireless phone charger! Perfect for the home office or bedroom, this lamp emits a warm and cozy glow while offering a place to charge his phone.</p><p>Valentine’s Day is all about celebrating your relationship and creating lasting memories. With a thoughtful approach and a sprinkle of creativity, you shouldn’t have any trouble finding a gift that not only delights your partner but also strengthens your bond.</p><p>For more unique Valentine’s gifts, check out the rest of our catalog.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "richtext_GCtfQE",
+        "images_6Xgc8m",
+        "richtext_rG8PLX",
+        "images_Hg4J8j",
+        "richtext_efjXQ4"
+      ],
+      "settings": {
+        "cta_text": "Shop Products",
+        "cta_link": "shopify://collections/all-items"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_4XA4YB",
+    "article-body",
+    "our-promise"
+  ]
+}

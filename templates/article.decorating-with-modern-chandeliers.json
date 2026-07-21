@@ -1,0 +1,112 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_4XA4YB": {
+      "type": "article-hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/ModernLuxury_Chandelier3.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>Modern chandeliers are a striking way to bring elegance and style into your home. They’re not just for living rooms and dining rooms anymore, either – they can add style and flair to bedrooms, kitchens, and even bathrooms.</p><p>Getting the look right isn’t as simple as hanging a beautiful fixture, though. As with any design element, there are right and wrong ways to incorporate chandelier lights into your home. To help you avoid any decor disasters, here are some expert tips from interior designers on the dos and don’ts of decorating with <a href=\"https://ozarke.com/collections/chandeliers\" target=\"_blank\"><strong>modern chandeliers.</strong></a></p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/50.jpg",
+            "small_img_2": "shopify://shop_images/5_d5463b8a-5290-49c4-ae01-27f1e65ae5ff.jpg",
+            "big_img": "shopify://shop_images/111.png",
+            "caption": "The Importance of Choosing the Right Chandelier"
+          }
+        },
+        "richtext_efjXQ4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>A modern chandelier does more than just light up a room. It can define the entire mood of a given space. The right chandelier can act as the centerpiece of a room, drawing attention and setting the tone.</p><p>It’s not just about picking the prettiest fixture on the showroom floor, though. Selecting the perfect chandelier means choosing one that aligns with the dimensions of the room, its existing decor, and its purpose. With the right balance, a chandelier can elevate a space, but without careful consideration, it can just as easily throw off the harmony of a room.</p><p><strong>Do: Prioritize Size and Scale</strong></p><p>Getting the size right is one of the most critical aspects of choosing a chandelier, modern or otherwise. A chandelier that’s too small will feel insignificant, while one that’s too large will only overwhelm the room.</p><p>To nail the proportions, designers recommend measuring your space first. Add the room’s length and width (in feet) and convert that sum to inches for the chandelier's ideal diameter.</p><p>For example, in a 10-by-12-foot room, a 22-inch chandelier would generally be the perfect fit. Remember, the height of your ceiling matters too. A tall ceiling can accommodate a longer fixture, while lower ceilings might require a more compact design.</p><p><strong>Don’t: Overlook Ceiling Height</strong></p><p>Ceiling height plays a crucial role in choosing and placing your chandelier. A fixture that hangs too low can be a visual distraction – or worse, a literal obstacle. Conversely, placing it too high in a room with soaring ceilings might leave the space feeling empty and underutilized.</p><p>Interior designers suggest maintaining a minimum clearance of seven feet from the floor to the bottom of the chandelier in open spaces. If the chandelier is to be used in the dining room above the main table, it should sit about 30 to 36 inches above the tabletop for the best visual balance and functionality.</p><p><strong>Do: Consider the Room’s Style</strong></p><p>A modern chandelier should complement the existing decor of the room. If the space features clean lines and a minimalist aesthetic, for example, you might want to opt for a chandelier with a sleek design and a metallic finish. If the vibe is more eclectic or industrial, on the other hand, use a fixture made out of mixed materials like glass and iron, which can add character.</p><p>Designers often recommend using the chandelier as a way to tie the room’s design elements together. For example, if your furniture features warm wood tones, a chandelier with similar accents can create a cohesive look. Think of it as the final piece that pulls the entire room together.</p><p><strong>Don’t: Skimp on Lighting Needs</strong></p><p>While chandeliers are undeniably decorative, they also serve a functional purpose. It’s essential to think about the type of light a chandelier provides, as well as whether it meets the room’s needs. You won’t use the same chandelier in a dining room as you would in a kitchen, for example: the dining room may benefit from soft, warm lighting to create a cozy ambiance, while a kitchen might need brighter, more focused illumination.</p><p>To give you some flexibility in setting the mood, consider installing dimmable bulbs. LED bulbs are a popular choice among designers because they’re energy-efficient and available in a range of color temperatures to suit your preferences.</p><p><strong>Do: Layer Your Lighting</strong></p><p>Relying solely on a chandelier to light a room is a common misstep. While a chandelier can be the centerpiece, it’s most effective when paired with other light sources. Interior designers recommend layering lighting by incorporating elements like recessed lighting, wall sconces, or floor lamps to create a balanced and inviting atmosphere.</p><p>Layered lighting isn’t just practical – it also adds depth and dimension to your space. Use the chandelier to make a bold statement, but let the other fixtures fill in the gaps and enhance functionality.</p>"
+          }
+        },
+        "images_CJJ7zL": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_2": "shopify://shop_images/JesseLED_Chandelier1.jpg",
+            "big_img": "shopify://shop_images/1_3e7e28bd-c027-4a75-b505-298ad24fae1d.jpg",
+            "caption": "Shop for Modern Chandeliers Right Here on Ozarke"
+          }
+        },
+        "richtext_azryLc": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>Modern chandeliers are a beautiful addition to any home, offering both function and flair. By following these dos and don’ts, you can ensure that your chandelier not only lights up your space but also enhances its overall design.</p><p>Here at Ozarke, we’re experts at modern lighting and have an extensive catalog of modern chandeliers to choose from. From stylistic and abstract pieces like our <a href=\"https://ozarke.com/products/led-oval-rings-pendant\" target=\"_blank\"><strong>Modern Luxury LED Oval Chandelier</strong></a> to ones with a timeless design given a modern edge like our <a href=\"https://ozarke.com/products/golden-halo-chandelier\" target=\"_blank\"><strong>Golden Halo Chandelier</strong></a>, you’re sure to find something to love.</p><p>For even more <a href=\"https://ozarke.com/collections/lighting-fixtures\" target=\"_blank\"><strong>elegant modern lighting</strong></a> options, explore our selection now!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m",
+        "richtext_efjXQ4",
+        "images_CJJ7zL",
+        "richtext_azryLc"
+      ],
+      "settings": {
+        "cta_text": "Shop Chandeliers",
+        "cta_link": "shopify://collections/chandeliers"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_4XA4YB",
+    "article-body",
+    "our-promise"
+  ]
+}

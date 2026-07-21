@@ -1,0 +1,89 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_xkYiaY": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/outdoor-light.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>Top Wall Lighting Designs That Transform Your Space in 2026</strong></h2><p>As we move into 2026, wall lighting designs are becoming more than just functional fixtures. They are essential elements that elevate your home’s ambiance, providing both style and practicality. Whether you’re updating your living room, bedroom, or hallway, the right wall light can make a huge impact. In this blog, we’ll highlight the top wall lighting designs of 2026 that will transform your space.</p><h2>Modern LED Wall Sconces: Clean, Sleek, and Energy-Efficient</h2><p>LED wall sconces are the go-to design choice for those seeking modern, energy-efficient lighting solutions. These lights are not only functional but also add a clean, minimalist aesthetic to any room. Their versatility makes them ideal for bedrooms, hallways, or as accent lighting in your living room.</p><h3>Why Choose LED Wall Sconces?</h3><ul><li><strong>Energy Efficiency</strong>: LED lights consume less energy, helping you reduce your energy bills.<br/><br/></li><li><strong>Long-Lasting</strong>: LED sconces have a longer lifespan compared to traditional bulbs, saving you money in the long run.<br/><br/></li><li><strong>Modern Design</strong>: Their sleek, minimalistic look fits seamlessly with contemporary interiors.<br/><br/></li></ul><h2>Decorative Wall Lights: A Statement Piece for Every Room</h2><p>In 2026, wall lighting is all about creating a visual impact. Decorative wall lights, from intricate sconces to eye-catching light fixtures, can serve as statement pieces in your home. These lights not only provide illumination but also act as art installations that add personality and flair to your space.</p><h4>Where to Use Decorative Wall Lights:</h4><ul><li><strong>Living Rooms</strong>: Add sophistication with ornate or vintage-style sconces.<br/><br/></li><li><strong>Dining Areas</strong>: Create ambiance with elegant, decorative light fixtures.<br/><br/></li><li><strong>Bedrooms</strong>: A statement wall light can become the focal point of your room.<br/><br/></li></ul><h2>Wall Panels with Built-in Lighting: Perfect for Mood and Function</h2><p>Wall panels with built-in lighting are becoming increasingly popular for their functional design. These LED panels provide seamless, ambient lighting that’s perfect for modern homes. Whether you choose subtle, diffused lighting or something more striking, wall panels with integrated lights are ideal for creating a relaxed atmosphere in your space.</p><h3>Benefits of Wall Panels with Lighting:</h3><ul><li><strong>Ambient Lighting</strong>: Provides soft, even light that’s easy on the eyes.<br/><br/></li><li><strong>Modern Aesthetic</strong>: Sleek and functional, wall panels are perfect for minimalist designs.<br/><br/></li><li><strong>Customizable</strong>: Choose from different sizes, colors, and finishes to match your style.<br/><br/></li></ul><p><a href=\"https://ozarke.com/collections/wall-lighting\"><span style=\"text-decoration:underline\">Wall Lighting Collection</span></a>,<a href=\"https://ozarke.com/collections/wall-panels\"> <span style=\"text-decoration:underline\">Wall Panels with Built-in Lighting</span></a>.</p><h2>Smart Wall Lights: Lighting Control at Your Fingertips</h2><p>2026 has ushered in the era of smart home integration, and wall lighting is no exception. With smart wall lights, you can adjust the brightness, color, and timing through your smartphone or voice assistant like Alexa or Google Home. These lights offer convenience, energy savings, and the ability to set the perfect mood in any room.</p><h3>Features of Smart Wall Lights:</h3><ul><li><strong>Remote Control</strong>: Adjust your lighting from anywhere using your smartphone.<br/><br/></li><li><strong>Customizable</strong>: Choose from a wide range of colors and brightness levels.<br/><br/></li><li><strong>Energy-Saving</strong>: Smart wall lights can be programmed to turn off automatically, reducing unnecessary energy consumption.<br/><br/></li></ul><h2>Industrial Wall Lights: Add Character and Style</h2><p>Industrial wall lights are a bold, trendy choice for 2026. These lights feature raw materials like metal and exposed bulbs, making them a great choice for urban, loft-style spaces. Whether you prefer a vintage or contemporary industrial design, these wall lights can add an edgy look to your home.</p><p><strong>Best Places to Use Industrial Wall Lights:</strong></p><ul><li><strong>Lofts and Apartments</strong>: Perfect for open-plan living spaces with high ceilings.<br/><br/></li><li><strong>Kitchens and Dining Rooms</strong>: Add an industrial touch to your kitchen with large, statement wall lights.<br/><br/></li><li><strong>Home Offices</strong>: Industrial wall lights can provide functional and stylish lighting for workspaces.<br/><br/></li></ul><p><a href=\"https://ozarke.com/collections/wall-lighting\"><span style=\"text-decoration:underline\">Wall Lighting Collection</span></a>,<a href=\"https://ozarke.com/collections/lighting\"> <span style=\"text-decoration:underline\">Industrial Lighting Collection</span></a>.</p><h3>Conclusion: Elevate Your Space with the Best Wall Lighting Designs</h3><p>From sleek modern sconces to bold industrial fixtures, the top wall lighting designs of 2026 are transforming how we think about home illumination. Whether you're going for minimalistic elegance, functional LED panels, or smart lighting options, the right wall light can completely change the mood and aesthetics of your home.</p><p><a href=\"https://ozarke.com/collections/wall-lighting\"><span style=\"text-decoration:underline\">Wall Lighting Collection</span></a></p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/outdoor-light-3.jpg",
+            "small_img_2": "shopify://shop_images/outdoor-light-2.jpg",
+            "big_img": "shopify://shop_images/outdoor-light.jpg",
+            "caption": "Picture your living room with these teak acoustic wall slats...gorgeous right?"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m"
+      ],
+      "settings": {
+        "cta_text": "Shop Outdoor Lighting",
+        "cta_link": "shopify://collections/outdoor-lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_xkYiaY",
+    "article-body",
+    "our-promise"
+  ]
+}

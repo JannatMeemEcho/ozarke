@@ -1,0 +1,89 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_xkYiaY": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/outdoor-light.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h1>Wall Sconces vs. Wall Panels — Which Should You Choose?</h1><p>When designing your home’s lighting, you’ll likely come across two popular options: wall sconces and wall panels. Both have their advantages and unique features, but how do you know which one is right for your space? In this blog, we’ll compare wall sconces and wall panels, outlining the benefits of each to help you make an informed decision.</p><h2>What Are Wall Sconces?</h2><p>Wall sconces are lighting fixtures that are mounted on the wall, typically used to provide ambient or task lighting. These fixtures come in various designs, from traditional to modern, and they can be used to light up a room, provide accent lighting, or highlight artwork or architectural features.</p><h4><strong>Pros of Wall Sconces:</strong></h4><ul><li><strong>Versatile</strong>: Wall sconces are incredibly versatile and can be used in nearly every room, including the living room, bedroom, hallway, and bathroom.<br/><br/></li><li><strong>Accent Lighting</strong>: Wall sconces are ideal for adding an extra layer of lighting, perfect for creating ambiance or highlighting specific features.<br/><br/></li><li><strong>Adjustable</strong>: Many wall sconces feature adjustable arms, making them great for task lighting, such as reading or working.<br/><br/></li></ul><h4><strong>Recommended Products:</strong></h4><ul><li>[<a href=\"https://ozarke.com/products/nordic-moon-wall-light\"><span style=\"text-decoration:underline\"><strong>Nordic Moon Wall Light</strong></span></a>]<br/><br/></li><li>[<a href=\"https://ozarke.com/products/minimalist-rechargeable-motion-sensor-led-light\"><span style=\"text-decoration:underline\"><strong>Minimalist Rechargeable Motion Sensor LED Light</strong></span></a>]<br/><br/></li><li>[<a href=\"https://ozarke.com/products/minimalist-linear-wall-lamp-led-atmosphere-lighting-works-with-alexa-1\"><span style=\"text-decoration:underline\"><strong>Minimalist Linear Wall Lamp LED</strong></span></a>]<br/><br/></li></ul><h2>What Are Wall Panels with Lighting?</h2><p>Wall panels with built-in lighting are a modern, stylish solution for both illuminating and decorating your space. These panels are usually made from materials like wood, stone, or fabric and feature integrated lighting systems. They provide soft, ambient light while also enhancing the room’s design.</p><h4><strong>Pros of Wall Panels with Lighting:</strong></h4><ul><li><strong>Modern Look</strong>: Wall panels offer a contemporary and sleek aesthetic, making them perfect for modern homes and minimalist spaces.<br/><br/></li><li><strong>Ambient Lighting</strong>: These panels provide a gentle, diffused light that creates a calming and cozy atmosphere.<br/><br/></li><li><strong>Functional and Decorative</strong>: Wall panels serve as both lighting fixtures and decorative elements, making them a versatile option for any room.<br/><br/></li></ul><h4><strong>Recommended Products:</strong></h4><ul><li>[<a href=\"https://ozarke.com/collections/wall-panels\"><span style=\"text-decoration:underline\"><strong>Wall Panels with Built-In Lighting</strong></span></a>]<br/><br/></li><li>[<a href=\"https://ozarke.com/products/immense-rgb-outdoor-minimalist-linear-wall-lamp-led-atmosphere-lighting-ip65\"><span style=\"text-decoration:underline\"><strong>Immense RGB Outdoor Minimalist Linear Wall Lamp</strong></span></a>]<br/><br/></li><li>[<a href=\"https://ozarke.com/products/ozarke-wood-slat-wall-panel\"><span style=\"text-decoration:underline\"><strong>Ozarke Wood Slat Wall Panel</strong></span></a>]<br/><br/></li></ul><h2>Wall Sconces vs. Wall Panels: Which Should You Choose?</h2><p>Now that you know the benefits of both wall sconces and wall panels, it’s time to weigh your options.</p><h3>When to Choose Wall Sconces:</h3><ul><li><strong>For Adjustable Lighting</strong>: If you need flexibility in your lighting, wall sconces with adjustable arms are a great choice. They’re perfect for task lighting and can be moved to illuminate different areas.<br/><br/></li><li><strong>For Smaller Spaces</strong>: Wall sconces are great for smaller rooms, as they don’t take up floor space, making them ideal for apartments or rooms with limited square footage.<br/><br/></li><li><strong>For Accent Lighting</strong>: If you want to highlight specific features in your room—like a painting, a mirror, or a piece of furniture—wall sconces can be directed to create stunning accents.<br/><br/></li></ul><h3>When to Choose Wall Panels with Lighting:</h3><ul><li><strong>For a Modern Look</strong>: Wall panels with lighting are a stylish, contemporary option that adds both design and function to your space. They’re perfect for minimalist or industrial interiors.<br/><br/></li><li><strong>For Soft, Ambient Light</strong>: If you’re looking to create a cozy, ambient atmosphere, wall panels provide a soft, diffused glow that is perfect for relaxing or winding down.<br/><br/></li><li><strong>For Larger Rooms</strong>: Wall panels can cover larger areas and provide consistent, even lighting throughout a room. They work well in open-plan spaces where traditional lighting may not be as effective.<br/><br/></li></ul><h3>Conclusion: Sconces or Panels — What’s Best for Your Home?</h3><p>Both wall sconces and wall panels with lighting are excellent choices, but the decision comes down to your specific needs and the design of your home. If you want versatility and adjustable lighting, wall sconces are the way to go. On the other hand, if you're after a modern, stylish solution with ambient lighting, wall panels might be your perfect fit.</p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/outdoor-light-3.jpg",
+            "small_img_2": "shopify://shop_images/outdoor-light-2.jpg",
+            "big_img": "shopify://shop_images/outdoor-light.jpg",
+            "caption": "Picture your living room with these teak acoustic wall slats...gorgeous right?"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m"
+      ],
+      "settings": {
+        "cta_text": "Shop Outdoor Lighting",
+        "cta_link": "shopify://collections/outdoor-lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_xkYiaY",
+    "article-body",
+    "our-promise"
+  ]
+}

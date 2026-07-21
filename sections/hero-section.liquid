@@ -1,0 +1,48 @@
+<div class="c-60 ">
+  <h1>Hero header</h1>
+</div>
+
+{% schema %}
+{
+  "name": "Hero section",
+  "tag": "section",
+  "class": "hero-section mw",
+  "settings": [
+    {
+      "id": "header",
+      "type": "text",
+      "label": "Header"
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "label": "Text"
+    },
+    {
+      "id": "btn_text",
+      "type": "text",
+      "label": "Button Text"
+    },
+    {
+      "id": "btn_link",
+      "type": "url",
+      "label": "Button Link"
+    },
+    {
+      "id": "hero_image",
+      "type": "image_picker",
+      "label": "Hero Image"
+    },
+    {
+      "id": "hero_image_mobile",
+      "type": "image_picker",
+      "label": "Hero Image Mobile"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero section"
+    }
+  ]
+}
+{% endschema %}

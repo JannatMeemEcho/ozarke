@@ -1,0 +1,31 @@
+{% for block in section.blocks %}
+    {%- case block.type -%}
+        {%- when '@app' -%}
+            {% render block %}
+    {% endcase %}
+{% endfor %}
+
+{% schema %}
+{
+  "name": "Reviews section",
+  "tag": "section",
+  "class": "product-reviews c-170",
+  "settings": [
+    {
+      "id": "header",
+      "type": "text",
+      "label": "Header"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "@app"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Reviews section"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,173 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Ozarke custom theme",
+    "theme_version": "1.0",
+    "theme_author": "Josh Kirk",
+    "theme_documentation_url": "https:\/\/shopify.dev\/themes\/tools\/cli",
+    "theme_support_url": "https:\/\/support.shopify.com\/"
+  },
+  {
+    "name": "t:settings_schema.favicon.name",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "favicon",
+        "label": "t:settings_schema.favicon.settings.favicon.label",
+        "info": "t:settings_schema.favicon.settings.favicon.info"
+      }
+    ]
+  },
+  {
+    "name": "Social share image",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "share_image",
+        "label": "Social share image"
+      }
+    ]
+  },
+  {
+    "name": "Klaviyo settings",
+    "settings": [
+      {
+        "type": "text",
+        "id": "klaviyo_list_id",
+        "label": "Klaviyo list ID"
+      },
+      {
+        "type": "text",
+        "id": "success_text",
+        "label": "Email capture success text"
+      }
+    ]
+  },
+  {
+    "name": "Social Media Links",
+    "settings": [
+      {
+        "type": "text",
+        "id": "facebook_url",
+        "label": "Facebook"
+      },
+      {
+        "type": "text",
+        "id": "tiktok_url",
+        "label": "TikTok"
+      },
+      {
+        "type": "text",
+        "id": "instagram_url",
+        "label": "Instagram"
+      },
+      {
+        "type": "text",
+        "id": "x_url",
+        "label": "X"
+      },
+      {
+        "type": "text",
+        "id": "linkedin_url",
+        "label": "Linkedin"
+      },
+      {
+        "type": "text",
+        "id": "pinterest_url",
+        "label": "Pinterest"
+      },
+      {
+        "type": "text",
+        "id": "youtube_url",
+        "label": "Youtube"
+      }
+    ]
+  },
+  {
+    "name": "Pencil Bar",
+    "settings": [
+      {
+        "type": "richtext",
+        "id": "pencil_bar_message",
+        "label": "Pencil Bar Message"
+      },
+      {
+        "type": "text",
+        "id": "pencil_bar_link_1",
+        "label": "Telephone Link"
+      },
+      {
+        "type": "text",
+        "id": "pencil_bar_link_2",
+        "label": "Email Link"
+      }
+    ]
+  },
+  {
+    "name": "Footer",
+    "settings": [
+      {
+        "type": "text",
+        "id": "email_capture_copy",
+        "label": "Email capture copy"
+      },
+      {
+        "type": "text",
+        "id": "store_link_1",
+        "label": "Apple app store link"
+      },
+      {
+        "type": "text",
+        "id": "store_link_2",
+        "label": "Google play store link"
+      },
+      {
+        "type": "text",
+        "id": "trademark",
+        "label": "Trademark",
+        "info": "Everything after © YEAR "
+      }
+    ]
+  },
+  {
+    "name": "Mini Cart",
+    "settings": [
+      {
+        "type": "text",
+        "id": "shipping_threshold",
+        "label": "Free shipping threshold",
+        "info": "Do not use yet - placeholders"
+      },
+      {
+        "type": "text",
+        "id": "free_shipping_unlocked",
+        "label": "Free shipping unlocked text",
+        "info": "Do not use yet - placeholders"
+      },
+      {
+        "type": "product",
+        "id": "related_product_1",
+        "label": "Default related product one",
+        "info": "Do not use yet - placeholders"
+      },
+      {
+        "type": "product",
+        "id": "related_product_2",
+        "label": "Default related product Two",
+        "info": "Do not use yet - placeholders"
+      },
+      {
+        "type": "product",
+        "id": "related_product_3",
+        "label": "Default related product three",
+        "info": "Do not use yet - placeholders"
+      },
+      {
+        "type": "product",
+        "id": "related_product_4",
+        "label": "Default related product four",
+        "info": "Do not use yet - placeholders"
+      }
+    ]
+  }
+]

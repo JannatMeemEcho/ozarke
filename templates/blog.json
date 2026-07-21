@@ -1,0 +1,152 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "blog-parent-main": {
+      "type": "blog-parent-main",
+      "settings": {
+        "header": "The Journal",
+        "hero_image": "shopify://shop_images/blog-landing.jpg"
+      }
+    },
+    "big_small_card_article_m3rrDh": {
+      "type": "big-small-card-article",
+      "settings": {
+        "empty": "3",
+        "big_right": false,
+        "big_card": "our-blog/5-indoor-lighting-placement-tips-for-a-stunning-home",
+        "small_card": "our-blog/a-minimalist-s-guide-to-interior-home-decor"
+      }
+    },
+    "three_small_article_EHegnC": {
+      "type": "three-small-article",
+      "blocks": {
+        "articles_FpXyGi": {
+          "type": "articles",
+          "settings": {
+            "article": "our-blog/lighting-trends-you-re-about-to-see-everywhere-in-2025"
+          }
+        },
+        "articles_8MFxYK": {
+          "type": "articles",
+          "settings": {
+            "article": "our-blog/how-to-use-outdoor-lighting-to-make-your-home-look-amazing"
+          }
+        },
+        "articles_cf3giA": {
+          "type": "articles",
+          "settings": {
+            "article": "our-blog/how-to-improve-your-home-value-with-wall-slats"
+          }
+        }
+      },
+      "block_order": [
+        "articles_FpXyGi",
+        "articles_8MFxYK",
+        "articles_cf3giA"
+      ],
+      "settings": {
+        "empty": "1"
+      }
+    },
+    "big_small_card_article_NBdJ43": {
+      "type": "big-small-card-article",
+      "settings": {
+        "empty": "2",
+        "big_right": true,
+        "big_card": "our-blog/embracing-ambient-lighting-why-big-lighting-trends-are-fading",
+        "small_card": ""
+      }
+    },
+    "three_small_article_Vkh4wg": {
+      "type": "three-small-article",
+      "blocks": {
+        "articles_8Gf7iB": {
+          "type": "articles",
+          "settings": {
+            "article": "our-blog/brightening-up-exploring-the-benefits-of-led-lights"
+          }
+        },
+        "articles_NVzPRr": {
+          "type": "articles",
+          "settings": {
+            "article": "our-blog/embracing-nature-the-organic-modern-trend-in-interior-design"
+          }
+        },
+        "articles_j4gfLK": {
+          "type": "articles",
+          "settings": {
+            "article": "our-blog/harmonizing-spaces-the-elegance-and-functionality-of-acoustic-wooden-wall-panels"
+          }
+        }
+      },
+      "block_order": [
+        "articles_8Gf7iB",
+        "articles_NVzPRr",
+        "articles_j4gfLK"
+      ],
+      "settings": {
+        "empty": "4"
+      }
+    },
+    "big_small_card_article_yFREXB": {
+      "type": "big-small-card-article",
+      "settings": {
+        "empty": "2",
+        "big_right": true,
+        "big_card": "our-blog/understanding-kelvins-and-lumens-in-lighting",
+        "small_card": "our-blog/illuminate-and-elevate-the-benefits-of-candle-warmer-lights"
+      }
+    },
+    "our_promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_fheC9W": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_xHMm3Y": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_bm6BTR": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_fheC9W",
+        "bottom_text_xHMm3Y",
+        "bottom_text_bm6BTR"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "blog-parent-main",
+    "big_small_card_article_m3rrDh",
+    "three_small_article_EHegnC",
+    "big_small_card_article_NBdJ43",
+    "three_small_article_Vkh4wg",
+    "big_small_card_article_yFREXB",
+    "our_promise"
+  ]
+}

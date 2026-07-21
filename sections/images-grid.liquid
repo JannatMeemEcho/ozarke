@@ -1,0 +1,124 @@
+<div class="c-40">
+    {% for block in section.blocks %}
+        <div class="row">
+            {%- case block.settings.empty -%}
+            {%- when '1' -%}
+                <div class="img-wrapper dummy"></div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_1.alt %} alt="{{ block.settings.image_1.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_1 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.image_1 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_2.alt %} alt="{{ block.settings.image_2.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_2 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.image_2 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_3.alt %} alt="{{ block.settings.image_3.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_3 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.image_3 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_4.alt %} alt="{{ block.settings.image_4.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_4 | image_url: width: 600 }}">
+                </div>
+            {%- when '2' -%}
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_1.alt %} alt="{{ block.settings.image_1.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_1 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.image_1 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper dummy"></div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_2.alt %} alt="{{ block.settings.image_2.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_2 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.image_2 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_3.alt %} alt="{{ block.settings.image_3.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_3 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.image_3 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_4.alt %} alt="{{ block.settings.image_4.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_4 | image_url: width: 600 }}">
+                </div>
+            {%- when '3' -%}
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_1.alt %} alt="{{ block.settings.image_1.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_1 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.image_1 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_2.alt %} alt="{{ block.settings.image_2.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_2 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.image_2 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper dummy"></div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_3.alt %} alt="{{ block.settings.image_3.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_3 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.image_3 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_4.alt %} alt="{{ block.settings.image_4.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_4 | image_url: width: 600 }}">
+                </div>
+            {%- when '4' -%}
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_1.alt %} alt="{{ block.settings.image_1.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_1 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.image_1 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_2.alt %} alt="{{ block.settings.image_2.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_2 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.image_2 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_3.alt %} alt="{{ block.settings.image_3.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_3 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.image_3 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper dummy"></div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_4.alt %} alt="{{ block.settings.image_4.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_4 | image_url: width: 600 }}">
+                </div>
+            {%- when '5' -%}
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_1.alt %} alt="{{ block.settings.image_1.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_1 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.image_1 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_2.alt %} alt="{{ block.settings.image_2.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_2 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.image_2 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_3.alt %} alt="{{ block.settings.image_3.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_3 | image_url: width: 600 }}" data-preload-mobile="https:{{ block.settings.image_3 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper">
+                    <img class="preload" {% if block.settings.image_4.alt %} alt="{{ block.settings.image_4.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image_4 | image_url: width: 600 }}">
+                </div>
+                <div class="img-wrapper dummy"></div>
+            {% endcase %}
+        </div>
+    {% endfor %}
+</div>
+
+{% schema %}
+{
+    "name": "Images grid",
+    "tag": "section",
+    "class": "images-grid mw",
+    "blocks": [
+        {
+            "name": "Images",
+            "type": "images",
+            "settings": [
+                {
+                    "type": "text",
+                    "id": "empty",
+                    "label": "Empty image"
+                },
+                {
+                    "type": "image_picker",
+                    "id": "image_1",
+                    "label": "Image"
+                },
+                {
+                    "type": "image_picker",
+                    "id": "image_2",
+                    "label": "Image"
+                },
+                {
+                    "type": "image_picker",
+                    "id": "image_3",
+                    "label": "Image"
+                },
+                {
+                    "type": "image_picker",
+                    "id": "image_4",
+                    "label": "Image"
+                }
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "Images grid"
+        }
+    ]
+}
+{% endschema %}

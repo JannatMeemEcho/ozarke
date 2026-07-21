@@ -1,0 +1,108 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_RrrWxN": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/outdoor-light.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>When it comes to enhancing the aesthetic and functionality of your backyard, one of the most impactful elements is <strong>outdoor lighting</strong>. </p><p>Thoughtfully placed <a href=\"https://ozarke.com/collections/outdoor-lighting\"><strong>exterior wall lights</strong></a> not only improve safety and visibility after dark but also creates an inviting<br/>ambiance perfect for entertaining, relaxing, or simply enjoying your private<br/>outdoor haven. Whether you're hosting evening gatherings or sipping wine under the stars, the right lighting choices can completely transform your backyard experience.</p><p>From large outdoor wall lighting fixtures to stylish outdoor wall sconces, the options for backyard lighting are vast and varied—offering both form and function. This guide explores the best ways to elevate your outdoor space through smart lighting design, with a focus on aesthetics, utility, and mood.</p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/newoak2.jpg",
+            "small_img_2": "shopify://shop_images/88__6TEAK_WOODSLATSV2R1.jpg",
+            "big_img": "shopify://shop_images/AcousticePanel_Oak2.jpg",
+            "caption": "Picture your living room with these teak acoustic wall slats...gorgeous right?"
+          }
+        },
+        "list_pCch6x": {
+          "type": "list",
+          "settings": {
+            "list_1": "<p>Create a focal point</p><p>Use wall slats to create a stunning accent wall in your living room or bedroom. A well-placed accent wall can draw attention and add a dynamic element to your interior design.</p>",
+            "list_2": "<p>Define Spaces</p><p>In open floor plans, wall slats can help define different areas without creating physical barriers. This subtle division can make your home feel more organized and spacious.</p>",
+            "list_3": "<p>Add Storage</p><p>Some wall slat designs include functional elements like shelves or hooks, providing additional storage space. This is especially useful in smaller homes where maximizing space is crucial.</p>",
+            "list_4": "<p>Complement Your Style</p><p>Choose slat designs and finishes that complement your home's overall style, whether it's modern, minimalist, or rustic. The right choice can seamlessly integrate with your existing decor, enhancing the overall aesthetic.</p>",
+            "list_5": "",
+            "list_6": ""
+          }
+        },
+        "richtext_efjXQ4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>Wall slats are the perfect solution to elevate your home's interior and increase its value. Samples for our entire range of wall panels start from just $9.99 + you get the sample order refunded from your full purchase, which means you can find your perfect match risk-free today!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m",
+        "list_pCch6x",
+        "richtext_efjXQ4"
+      ],
+      "settings": {
+        "cta_text": "Shop Wall Panels",
+        "cta_link": "shopify://collections/wall-panels"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_RrrWxN",
+    "article-body",
+    "our-promise"
+  ]
+}

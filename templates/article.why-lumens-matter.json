@@ -1,0 +1,78 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_xkYiaY": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/outdoor-light.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>Why Lumens Matter in Outdoor Lighting</strong></h2><p>When choosing outdoor lighting, most people focus on design — but brightness is just as important. Lumens measure how much visible light a bulb produces, and the right amount can make your home safer, more welcoming, and more stylish.</p><p>Too dim, and pathways aren’t safe. Too bright, and you create harsh glare. This guide explains how many lumens you need for different outdoor spaces.</p><h2><strong>Recommended Lumens by Area</strong></h2><h3><strong>Pathway & Driveway Lights</strong></h3><ul><li>Recommended: 100–200 lumens per fixture</li><li>Why: Just enough to guide the way without overpowering the environment</li><li>Best Fixture:<a href=\"https://ozarke.com/products/immense-solar-outdoor-minimalist-linear-wall-lamp-led-atmosphere-lighting-ip65\"><em> Immense Solar Outdoor Lamp</em></a></li></ul><h3>Entryway & Wall Sconces</h3><ul><li>Recommended: 250–400 lumens per fixture</li><li>Why: Provides visibility while creating a warm, welcoming glow</li><li>Best Fixture:<a href=\"https://ozarke.com/products/nordic-moon-wall-light\"><em> Nordic Moon Wall Light</em></a></li></ul><h3>Security & Flood Lights</h3><ul><li>Recommended: 700–1,300 lumens</li><li>Why: Bright enough to cover large areas and deter intruders</li><li>Best Fixture:<a href=\"https://ozarke.com/products/svelte-smart-outdoor-wall-lamp\"> Svelte Smart Outdoor Wall Lamp</a> with adjustable brightness</li></ul><h3>Patio & Backyard Lighting</h3><ul><li>Recommended: 300–600 lumens layered across fixtures</li><li>Why: Enough for dining, entertaining, and ambiance without harsh glare</li><li>Best Fixture:<a href=\"https://ozarke.com/products/new-outdoor-minimalist-linear-wall-lamp-led-atmosphere\"> New Outdoor Minimalist Linear Wall Lamp</a></li></ul><h3>Garden & Accent Lights</h3><ul><li>Recommended: 50–300 lumens</li><li>Why: Highlights plants, trees, and landscaping features with subtle illumination</li><li>Best Fixture: Explore the<a href=\"https://ozarke.com/collections/outdoor-lighting\"> Outdoor Lighting Collection</a> for accent-ready designs</li></ul><h2><strong>Factors That Affect Brightness</strong></h2><ul><li>Color Temperature: Warm white (2700–3000K) feels cozy, cool white (4000–5000K) is crisp and functional.</li><li>Fixture Design: Enclosed fixtures may diffuse light, requiring higher lumen bulbs.</li><li>Placement: The closer the light is to the ground, the fewer lumens you need.</li><li>Purpose: Accent lighting uses fewer lumens than task or security lighting.</li></ul><h2><strong>FAQs About Lumens & Outdoor Lighting</strong></h2><p><strong>Q: Are more lumens always better?</strong><br/> Not necessarily. The right lumen level depends on location and purpose. Too many lumens can cause glare and waste energy.</p><p><strong>Q: Can I adjust lumens in outdoor lights?</strong><br/> Yes. Many modern fixtures are dimmable or come with smart controls for flexible brightness.</p><p><strong>Q: Do solar lights provide enough lumens?</strong><br/> High-quality solar lights now reach up to 500+ lumens, enough for pathways and gardens.</p><p><strong>Q: What’s the difference between lumens and watts?</strong><br/> Watts measure energy consumption, lumens measure brightness. LED lights use fewer watts for the same lumens compared to traditional bulbs.</p><h2><strong>Final Takeaway</strong></h2><p>Getting outdoor lighting right isn’t just about style — it’s about choosing the right brightness for the right space. From subtle garden accents to powerful floodlights, lumens guide how your home looks and feels after dark.</p><p>Start upgrading today with Ozarke’s<a href=\"https://ozarke.com/collections/outdoor-lighting\"><em> Outdoor Lighting Collection</em></a> and shop top picks like:</p><ul><li><a href=\"https://ozarke.com/products/immense-solar-outdoor-minimalist-linear-wall-lamp-led-atmosphere-lighting-ip65\"><em>Immense Solar Outdoor Lamp</em></a><br/></li><li><a href=\"https://ozarke.com/products/nordic-moon-wall-light\"><em>Nordic Moon Wall Light</em></a><br/></li><li><a href=\"https://ozarke.com/products/svelte-smart-outdoor-wall-lamp\"><em>Svelte Smart Outdoor Wall Lamp</em></a><br/></li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa"
+      ],
+      "settings": {
+        "cta_text": "Shop Outdoor Lighting",
+        "cta_link": "shopify://collections/outdoor-lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_xkYiaY",
+    "article-body",
+    "our-promise"
+  ]
+}

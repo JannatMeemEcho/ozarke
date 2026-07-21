@@ -1,0 +1,149 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p></p><p></p><p></p><p>Minimalism is more than a design aesthetic. If you ask me, it’s a way of living. It’s about creating spaces that feel intentional, functional, and beautifully uncluttered. </p><p>And when done right, minimalist interiors don’t feel cold or sparse; they feel warm, elevated, and deeply calming.</p><p>At Ozarké, we’re constantly inspired by modern minimalism. It’s at the core of our design philosophy: clean silhouettes, refined materials, and lighting that brings balance rather than distraction.</p><p>Whether you’re just starting your minimalism journey or refining your current space, here are <strong>five rules we live by</strong>, along with Ozarké product picks that embody the 'less is more' mindset.</p><h2><strong>Rule 1: Let Lighting Lead the Design</strong></h2><p>In a minimalist space, every element should serve a purpose, and lighting is no exception. It’s not just about illumination. It’s about creating mood, enhancing structure, and adding visual rhythm without visual noise.</p><p>Instead of bulky chandeliers or ornate fixtures, opt for clean-lined lamps and sconces that double as sculptural elements. Look for finishes that are matte, monochromatic, or subtly metallic.</p><p>Here’s how you can do that:</p><ul><li>Use lighting to define zones in open-plan layouts</li><li>Choose fixtures with soft, ambient light to reduce visual harshness</li><li>Let floor lamps and sconces act as standalone design features</li></ul><p><strong>Ozarké Pick:</strong><a href=\"https://ozarke.com/products/aurelia-nordic-minimalist-floor-lamp\"> <span style=\"text-decoration:underline\">Aurelia Nordic Minimalist Floor Lamp</span></a></p><p>Its slim profile, warm glow, and sculptural base add softness and intention to any corner, making it an essential lighting piece for minimalist interiors.</p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/interior-lighting-aurelia.png",
+            "small_img_2": "shopify://shop_images/indoor-lighting-aurelia-floor-lamp-lifestyle.jpg",
+            "big_img": "shopify://shop_images/aurelia-lifestyle-model-shot.png",
+            "caption": "The Aurelia Floor Lamp brings sculptural elegance and a soft ambient glow to any corner of your home."
+          }
+        },
+        "richtext_efjXQ4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>Rule 2: Prioritize Form + Function (Equally)</strong></h2><p>Minimalism doesn’t mean sacrificing comfort or functionality; it means prioritizing it. Every piece in your home should serve a clear purpose, and the best ones also add subtle style.</p><p>The key is to invest in furniture and lighting that are as beautiful as they are practical. </p><p>Clean geometry, neutral tones, and smart functionality all help create a seamless experience that feels curated, not cluttered.</p><p>Here’s how to do that:</p><ul><li>Choose multi-purpose pieces (like adjustable lighting or compact storage)</li><li>Avoid overly decorative accents that don’t serve a use</li><li>Embrace subtle technology that enhances daily life</li></ul><p><strong>Ozarké Pick:</strong><a href=\"https://ozarke.com/products/minimalist-leger-led-table-lamp-with-app-alexa-google-home\"> <span style=\"text-decoration:underline\">Léger LED Table Lamp</span></a></p><p>This dimmable, app-connected lamp gives you control over brightness and color temperature, without interrupting the visual flow of your space. It’s a workhorse, disguised as art.</p>"
+          }
+        },
+        "images_8B3trg": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/indoor-lighting-leger-table-lamp.jpg",
+            "small_img_2": "shopify://shop_images/indoor-lighting-leger-table-lamp-blog-lifestyle.jpg",
+            "big_img": "shopify://shop_images/indoor-lighting-leger-table-lamp-blog.jpg",
+            "caption": "The Léger Table Lamp combines minimalist design with smart control, perfect for modern desks, nightstands, and tech-savvy spaces."
+          }
+        },
+        "richtext_GGWfpc": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>Rule 3: Embrace Negative Space</strong></h2><p>One of the most amazing things to utilize in minimalist design? Negative space. </p><p>It’s not about what you add, it’s about what you leave out. Open space gives the eye room to rest, and it helps the elements you <em>do</em> include feel more impactful.</p><p>That doesn’t mean your room should feel empty. It means every piece should have room to breathe.</p><p>To do that, you can:</p><ul><li>Leave space between furniture and walls for light to flow</li><li>Opt for slimmer lighting and vertical solutions instead of wide, low pieces</li><li>Use lighting to softly “fill” negative space without visual clutter</li></ul><p><strong>Ozarké Pick:</strong><a href=\"https://ozarke.com/products/corner-floor-lamp-xl\"> </a><a href=\"https://ozarke.com/products/corner-floor-lamp-minimalist-led-lamp-warm-color\"><span style=\"text-decoration:underline\">Corner Floor Lamp XL</span></a></p><p>It’s tall, slender, and explicitly designed for underused corners, adding glow, vertical interest, and ambiance without overwhelming the room.</p>"
+          }
+        },
+        "images_pHrBWt": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/corner-floor-lamp-XL-blog.png",
+            "small_img_2": "shopify://shop_images/corner-floor-lamp-XL-lifestyle.png",
+            "big_img": "shopify://shop_images/corner-floor-lamp-XL.png",
+            "caption": "This Corner Floor Lamp casts a warm, minimalist glow, ideal for cozy reading nooks, living rooms, or bedroom corners."
+          }
+        },
+        "richtext_WaUTn6": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>Rule 4: Limit the Color Palette</strong></h2><p>Minimalism thrives on harmony, and nothing brings harmony like a tightly edited color palette. </p><p>Stick to <strong>2–3 primary tones</strong> in a room, then layer in variation through texture, materials, and subtle shade shifts.</p><p>Whites, beiges, taupes, blacks, and soft greys are minimalist staples. Warm metals, such as brushed brass or matte black, offer a subtle contrast without visual noise.</p><p>Here’s how you can do that:</p><ul><li>Choose lighting finishes that match or softly contrast your palette</li><li>Use mirrors, glass, and lighting to reflect and diffuse colors naturally</li><li>Incorporate neutral-toned accent lighting to support your color scheme</li></ul><p><strong>Ozarké Pick:</strong><a href=\"https://ozarke.com/products/magic-in-milan-wall-sconce\"> </a><a href=\"https://ozarke.com/products/victorian-elegance-table-lamp\"><span style=\"text-decoration:underline\">Victorian Table Lamp</span></a></p><p>You can limit the color palette with this lamp’s neutral tones, which blend seamlessly into monochrome or muted interiors, offering visual harmony without overwhelming your space.</p>"
+          }
+        },
+        "images_NBQqRX": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/VictorianElegance_Lamp7.jpg",
+            "small_img_2": "shopify://shop_images/VictorianElegance_Lamp4.jpg",
+            "big_img": "shopify://shop_images/VictorianElegance_Lamp2.jpg",
+            "caption": "The Victorian Elegance Table Lamp adds a soft, vintage charm with its warm light and timeless silhouette—perfect for bedrooms, studies, and styled corners."
+          }
+        },
+        "richtext_ndrcb4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>Rule 5: Choose Statement Pieces with Substance</strong></h2><p>Minimalism doesn’t mean avoiding all drama. In fact, one carefully chosen statement piece can define an entire room; it just needs to be intentional, grounded in purpose, and clean in design.</p><p>Rather than filling your space with multiple decorative elements, <strong>choose one feature that makes a quiet yet impactful statement: a bold pendant, a tall mirror, or a single,</strong> large-scale light fixture.</p><p>You can:</p><ul><li>Use large-scale pieces to anchor minimalist spaces</li><li>Choose design-forward mirrors, lamps, or wall art that double as functional elements</li><li>Allow the piece to take center stage by keeping surroundings simple</li></ul><p><strong>Ozarké Pick:</strong><a href=\"https://ozarke.com/products/floor-led-vanity-mirror\"> </a><a href=\"https://ozarke.com/products/eleganza-di-italian-carrara-coffee-table\"><span style=\"text-decoration:underline\">Eleganza Carrara Table</span></a></p><p>This table anchors your room with a bold yet refined presence, delivering lasting impact through craftsmanship, materiality, and quiet elegance. It’s a true centerpiece that speaks without needing to shout.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m",
+        "richtext_efjXQ4",
+        "images_8B3trg",
+        "richtext_GGWfpc",
+        "images_pHrBWt",
+        "richtext_WaUTn6",
+        "images_NBQqRX",
+        "richtext_ndrcb4"
+      ],
+      "settings": {
+        "cta_text": "Shop Minimalist Decor",
+        "cta_link": "shopify://collections/all-items"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    },
+    "article_hero_pCmTeJ": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "intro_text": ""
+      }
+    }
+  },
+  "order": [
+    "article_hero_pCmTeJ",
+    "article-body",
+    "our-promise"
+  ]
+}

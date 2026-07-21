@@ -1,0 +1,33 @@
+<div class="c-40">
+  <div class="left">
+      <img class="preload" {% if section.settings.left_img.alt %} alt="{{ section.settings.left_img.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.left_img | image_url: width: 1000 }}" data-preload-mobile="https:{{ section.settings.left_img | image_url: width: 500 }}">
+  </div>
+  <div class="right">
+      <img class="preload" {% if section.settings.right_img.alt %} alt="{{ section.settings.right_img.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.right_img | image_url: width: 1000 }}" data-preload-mobile="https:{{ section.settings.right_img | image_url: width: 500 }}">
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Fifty fifty Images",
+  "tag": "section",
+  "class": "fifty-fifty-img mw",
+  "settings": [
+      {
+          "id": "left_img",
+          "type": "image_picker",
+          "label": "Left image"
+      },
+      {
+          "id": "right_img",
+          "type": "image_picker",
+          "label": "Right image"
+      }
+  ],
+  "presets": [
+    {
+      "name": "Fifty fifty Images"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,94 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_Qdmaa6": {
+      "type": "article-hero",
+      "settings": {
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p></p><p></p><p></p><p></p><p>When it comes to enhancing your home’s exterior, few things are as effective as well-placed outdoor wall lights. </p><p>Whether you’re looking to illuminate your porch, garden, or patio, the right lighting can create an inviting atmosphere and add an extra layer of security to your property.</p><p>So, if you’re ready to enhance your outdoor space, this guide will show you how to install outdoor wall lights properly. </p><p>I’ll also recommend some of Ozarké’s best outdoor lighting to ensure your home shines beautifully.</p><h2>Why Should You Choose Hardwired Outdoor Wall Lights?</h2><p>Hardwired outdoor wall lights offer consistent power, reliability, and a sleek, professional appearance. </p><p>Unlike solar or battery-operated alternatives, hardwired lights connect directly to your home’s electrical system, providing stronger illumination and more control.</p><p>Before you begin, ensure you have the right tools and equipment, including:</p><ul><li>- Lighting fixture</li><li>- Power drill</li><li>- Screwdriver</li><li>- Wire connectors</li><li>- Voltage tester</li><li>- Junction box</li><li>- Protective gloves</li></ul><h2><strong>Step-by-Step Guide: How to Install Outdoor Wall Lights</strong></h2><p>Remember, these will be handwired to the junction box.</p><h3><strong>Step 1: Turn Off the Power</strong></h3><p>Safety should always be first. </p><p>Switch off the power at your home’s breaker box to avoid the risk of electrical shock. Before proceeding, use a voltage tester to double-check that the power is completely off.</p><h3><strong>Step 2: Prepare the Junction Box</strong></h3><p>Hardwired outdoor wall lights require installation through a junction box. </p><p>If one is already in place, make sure it’s compatible with your new fixture. Otherwise, hire a licensed electrician to install one.</p><p>You should also check for compatibility and ensure the box is weatherproof and designed for outdoor use.</p><p>Once you’ve checked the compatibility, inspect the wiring. Confirm that all wiring is in good condition and adequately protected against moisture.</p><h3><strong>Step 3: Connect the Wiring</strong></h3><p>This is where the magic happens. </p><p>Carefully match the wires from your outdoor wall light fixture to the wires in the junction box.</p><ul><li><strong>Black Wire (Live):</strong> Connects to your junction box's black (hot) wire.</li><li><strong>White Wire (Neutral):</strong> Connects to the white (neutral) wire.</li><li><strong>Green or Bare Wire (Ground):</strong> Connects to the green or bare copper wire.</li></ul><p>Use wire connectors to secure the connections, then wrap them with electrical tape for added safety.</p><h3><strong>Step 4: Secure the Fixture to the Junction Box</strong></h3><p>Once the wiring is complete, carefully mount the outdoor wall light fixture to the junction box.</p><p>Align the mounting brakcet and secure it using the screws provided with your light fixture.</p><p>You should also follow the manufacturer’s instructions to ensure it’s firmly in place.</p><h3><strong>Step 5: Restore Power and Test the Light</strong></h3><p>Turn the power back on at the breaker box and test your outdoor wall light. </p><p>Ensure it functions correctly before securing all screws and tightening the fixture.</p><h3><strong>Step 6: Add the Finishing Touches</strong></h3><p>Once your outdoor wall light is installed and working, enhance its appearance with complementary decor. </p><p>For example, adding plants or minimalist outdoor furniture can elevate the overall ambiance.</p><h2><strong>Recommended Ozarké Product: Outdoor Minimalist Linear Wall Lamp</strong></h2><p>This is my favorite part because at Ozarké, we believe in helping you select quality products for your home.</p><p>So, if you’re looking to make a bold, modern statement, the <a href=\"https://ozarke.com/products/outdoor-minimalist-linear-wall-lamp-led-atmosphere-lighting\"><span style=\"text-decoration:underline\">Outdoor Minimalist Linear Wall Lamp</span></a> is the perfect choice. <br/></p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/6000k.jpg",
+            "small_img_2": "shopify://shop_images/3000k_ad346b34-d88f-49a5-8e76-a4ef0b7b517f.jpg",
+            "big_img": "shopify://shop_images/ozarke-outdoor-light-installation-guide-svelte.png",
+            "caption": "The 'Svelte' Outdoor Light is our flagship product, designed to make a bold statement"
+          }
+        },
+        "richtext_efjXQ4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>With its sleek design and powerful illumination, this fixture seamlessly integrates into various exterior styles.</p><p>It is perfect for entryways, garden pathways, patios, and porch walls.</p><p>You can pair it with clean architectural lines and minimalist furniture to enhance the contemporary aesthetic.</p><p>For the maintenance of this and other outdoor wall lights, here’s what I’d recommend:</p><ul><li><strong>- Regularly Clean the Fixtures:</strong> Dust and dirt can accumulate, reducing brightness and appearance.</li><li><strong>- Check for Weather Damage:</strong> Ensure all connections are properly sealed against moisture.</li><li><strong>- Replace Bulbs as Needed:</strong> Keep extra bulbs on hand for quick replacements.</li></ul><h2><strong>Final Thoughts</strong></h2><p>Learning how to install outdoor wall lights may seem daunting at first, but with the right tools and guidance, it’s a straightforward process. </p><p>Remember, the right outdoor wall lights can make all the difference, whether you’re highlighting architectural features or creating a cozy ambiance for outdoor gatherings.</p><p>Ready to transform your home’s exterior? Explore our complete collection of outdoor wall lights at Ozarké.</p><p><a href=\"https://ozarke.com/collections/lighting\"><span style=\"text-decoration:underline\"><strong>Explore Our Collection</strong></span></a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m",
+        "richtext_efjXQ4"
+      ],
+      "settings": {
+        "cta_text": "Shop Outdoor Lights",
+        "cta_link": "shopify://collections/outdoor-lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_Qdmaa6",
+    "article-body",
+    "our-promise"
+  ]
+}

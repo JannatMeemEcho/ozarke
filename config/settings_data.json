@@ -1,0 +1,102 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "favicon": "shopify://shop_images/favicon.png",
+    "share_image": "shopify://shop_images/DAKOTA_LP21647-WT-UNV_LIFESTYLE.webp",
+    "klaviyo_list_id": "TM9KLf",
+    "success_text": "Success!",
+    "facebook_url": "https://www.facebook.com/ozarke",
+    "tiktok_url": "https://www.tiktok.com/@ozarkeofficial",
+    "instagram_url": "https://www.instagram.com/ozarke",
+    "x_url": "",
+    "linkedin_url": "https://www.linkedin.com/company/ozarkeonline",
+    "pinterest_url": "https://www.pinterest.com/ozarke/",
+    "youtube_url": "https://www.youtube.com/@ozarke",
+    "pencil_bar_message": "<p>Get 20% OFF this Summer - Use Code: SUMMER20</p>",
+    "pencil_bar_link_1": "(800) 604-7271",
+    "pencil_bar_link_2": "info@ozarke.com",
+    "email_capture_copy": "Sign up for updates",
+    "store_link_1": "https://apps.apple.com/us/app/ozarke/id6475402546",
+    "store_link_2": "https://play.google.com/store/apps/details?id=co.shopney.ozarkjyxiiapp",
+    "trademark": "+ Ozarké LLC",
+    "content_for_index": [],
+    "blocks": {
+      "14060646107696862457": {
+        "type": "shopify://apps/judge-me-reviews/blocks/judgeme_core/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+        "disabled": false,
+        "settings": {}
+      },
+      "855628211100114053": {
+        "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
+        "disabled": false,
+        "settings": {}
+      },
+      "8962992520437913685": {
+        "type": "shopify://apps/yotpo-loyalty-rewards/blocks/loader-app-embed-block/2f9660df-5018-4e02-9868-ee1fb88d6ccd",
+        "disabled": true,
+        "settings": {
+          "inject_modules_loader": true,
+          "inject_sdk_loader": false
+        }
+      },
+      "16843599010748508989": {
+        "type": "shopify://apps/simply-shipping-protection/blocks/simply-insurance/e9bd463f-26d8-4126-9497-0375dca0f009",
+        "disabled": false,
+        "settings": {
+          "ssp_checkout_checkbox": false,
+          "ssp_checkout_btn_text_content": "Checkout + ##plan_price## (Protection)",
+          "ssp_checkout_label_bg_color": "#ffffff",
+          "ssp_checkout_label_text_color": "#000000",
+          "ssp_checkout_btn_bg_color": "#000000",
+          "ssp_checkout_btn_text_color": "#ffffff",
+          "ssp_checkout_btn_bg_hover_color": "#000000",
+          "ssp_checkout_btn_text_hover_color": "#ffffff",
+          "ssp_checkout_btn_border_color": "#000000",
+          "ssp_checkout_btn_text_size": 15,
+          "ssp_checkout_btn_padding": 15,
+          "ssp_checkout_btn_border_radius": 0,
+          "ssp_consent_popup_checkbox": false,
+          "ssp_consent_popup_position": "topRight"
+        }
+      },
+      "16874244701326129792": {
+        "type": "shopify://apps/angi-ozarke-prod/blocks/global_script/cfcfb331-9b4c-437d-9871-c4adc27b64da",
+        "disabled": false,
+        "settings": {}
+      },
+      "17676059084223943535": {
+        "type": "shopify://apps/triplewhale/blocks/triple_pixel_snippet/483d496b-3f1a-4609-aea7-8eee3b6b7a2a",
+        "disabled": false,
+        "settings": {}
+      },
+      "6146500278089136509": {
+        "type": "shopify://apps/bm-country-blocker-ip-blocker/blocks/boostmark-blocker/bf9db4b9-be4b-45e1-8127-bbcc07d93e7e",
+        "disabled": false,
+        "settings": {}
+      },
+      "4918592460924562117": {
+        "type": "shopify://apps/optimonk-popup-cro-a-b-test/blocks/app-embed/0b488be1-fc0a-4fe6-8793-f2bef383dba8",
+        "disabled": false,
+        "settings": {}
+      },
+      "11175655759228028154": {
+        "type": "shopify://apps/essential-a-b-testing/blocks/ab-testing/0154ac6b-7b9c-4958-8219-ed5b06e6d463",
+        "disabled": false,
+        "settings": {}
+      },
+      "10864971697205422121": {
+        "type": "shopify://apps/gorgias-live-chat-helpdesk/blocks/gorgias/a66db725-7b96-4e3f-916e-6c8e6f87aaaa",
+        "disabled": false,
+        "settings": {}
+      }
+    }
+  }
+}

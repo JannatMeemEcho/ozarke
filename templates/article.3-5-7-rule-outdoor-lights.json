@@ -1,0 +1,89 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_xkYiaY": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/outdoor-light.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h1><strong>Outdoor Lighting and the 3-5-7 Rule: How to Create Atmosphere Without Overdoing It</strong></h1><p>Outdoor lighting has the power to elevate a home — or completely flatten it.</p><p>When outdoor spaces feel harsh, overexposed, or visually busy, the issue is rarely the fixtures themselves. It’s almost always <strong>too much light, placed without structure</strong>.</p><p>Modern outdoor lighting works differently. Instead of flooding every surface, it focuses on rhythm, restraint, and architectural balance. One of the simplest ways to achieve that balance is by applying the <strong>3-5-7 rule</strong>.</p><p></p><p></p><h2><strong>What Is the 3-5-7 Rule — and Why It Works Outdoors</strong></h2><p>The 3-5-7 rule is a visual design principle used to create natural rhythm. Grouping elements in odd numbers — typically three, five, or seven — prevents spaces from feeling rigid or overly symmetrical.</p><p>Outdoors, this matters even more than indoors.</p><p>Exterior spaces are experienced from multiple angles and distances. When lighting is evenly spaced or overly dense, it removes depth and flattens architectural features. Odd groupings, on the other hand, guide the eye naturally across a façade or outdoor zone.</p><p>Applied to outdoor lighting, the 3-5-7 rule helps you decide <strong>where light belongs — and where it doesn’t</strong>.</p><p></p><p></p><h2><strong>Why Outdoor Spaces Are So Often Overlit</strong></h2><p>Most outdoor lighting plans prioritize coverage over atmosphere.</p><p>This leads to:</p><ul><li>Too many fixtures</li><li>Excessive brightness</li><li>No meaningful contrast between light and shadow</li></ul><p>Instead of highlighting materials like wood, stone, or concrete, overlighting washes them out. The space feels exposed rather than inviting.</p><p>Modern outdoor lighting takes the opposite approach: fewer fixtures, placed intentionally, with light that supports architecture instead of overpowering it.</p><p></p><p></p><h2><strong>How to Apply the 3-5-7 Rule to Outdoor Lighting</strong></h2><p>The rule isn’t about hitting an exact number. It’s about <strong>visual balance</strong>.</p><p>Think in terms of zones, not fixtures.</p><p></p><p></p><h3><strong>Small Outdoor Areas (3-Light Approach)</strong></h3><p>Best for:</p><ul><li>Entryways</li><li>Narrow side yards</li><li>Compact patios</li></ul><p>Three vertical light sources are often enough to anchor a small outdoor area without cluttering it. Wall-mounted fixtures work especially well here because they add depth while keeping glare low.</p><p>Minimal, architectural fixtures from the<a href=\"https://ozarke.ca/collections/outdoor-lighting\"> <span style=\"text-decoration:underline\"><strong>Outdoor Lighting collection</strong></span></a> are designed for exactly this kind of restrained placement — subtle during the day, atmospheric at night.</p><p></p><p></p><h3><strong>Medium Outdoor Spaces (5-Light Approach)</strong></h3><p>Best for:</p><ul><li>Standard façades</li><li>Front yards</li><li>Medium-sized patios</li></ul><p>Five lights allow the eye to move across the structure naturally. Instead of spacing fixtures evenly, let architectural features — doors, columns, or changes in material — determine placement.</p><p>Consistency in mounting height keeps the design cohesive, while uneven spacing prevents the layout from feeling rigid.</p><p></p><p></p><h3><strong>Larger Outdoor Layouts (7-Light Approach)</strong></h3><p>Best for:</p><ul><li>Wide façades</li><li>Wraparound patios</li><li>Multi-zone outdoor areas</li></ul><p>Seven lights don’t mean seven identical fixtures in a row. Break them into visual groupings:</p><ul><li>One group at the entry</li><li>One group highlighting a central architectural feature</li><li>One group guiding movement through the space</li></ul><p>This creates flow without overwhelming the environment.</p><p></p><p></p><h2><strong>Why Vertical Lighting Works Best With the 3-5-7 Rule</strong></h2><p>Vertical light sources — particularly wall-mounted outdoor fixtures — are the foundation of modern exterior lighting.</p><p>They:</p><ul><li>Emphasize height and structure</li><li>Reduce harsh ground glare</li><li>Create soft gradients instead of flat brightness</li></ul><p>Because vertical lighting interacts directly with architectural surfaces, it works naturally with rule-based placement. Instead of flooding an area, it frames it.</p><p>You’ll see this design philosophy reflected throughout the<a href=\"https://ozarke.ca/collections/outdoor-lighting\"> <span style=\"text-decoration:underline\"><strong>Outdoor Lighting collection</strong></span></a>, where projection and form are prioritized over raw output.</p><p></p><p></p><h2><strong>Common Outdoor Lighting Mistakes That Break the Balance</strong></h2><p>Even well-designed fixtures can fail when placement works against them. Common issues include:</p><ul><li>Using too many floodlights</li><li>Mixing multiple fixture styles within one zone</li><li>Installing lights too close together</li><li>Choosing cool or overly bright light temperatures</li></ul><p>If the light source itself is the first thing you notice, it’s usually doing too much.</p><p></p><p></p><h2><strong>Choosing Outdoor Fixtures That Support a Balanced Look</strong></h2><p>Outdoor fixtures that work well with the 3-5-7 rule tend to share a few qualities:</p><ul><li>Clean, minimal silhouettes</li><li>Directional or diffused output</li><li>Warm light temperature</li><li>A subtle presence during the day</li></ul><p>These characteristics allow the lighting to enhance the space rather than dominate it.</p><p>Fixtures curated with this approach in mind can be found in the<a href=\"https://ozarke.ca/collections/outdoor-lighting\"> <span style=\"text-decoration:underline\"><strong>Outdoor Lighting collection</strong></span></a>, where every piece is selected to support modern, intentional exterior design.</p><p></p><p></p><h2><strong>The Takeaway: Fewer Lights, Better Atmosphere</strong></h2><p>Great outdoor lighting doesn’t announce itself.</p><p>It guides, frames, and enhances — without drawing attention to the fixture count. By using the 3-5-7 rule as a guiding principle, outdoor spaces feel calmer, more intentional, and more refined.</p><p>Less light.<br/>Better placement.<br/>Stronger impact.</p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/outdoor-light-3.jpg",
+            "small_img_2": "shopify://shop_images/outdoor-light-2.jpg",
+            "big_img": "shopify://shop_images/outdoor-light.jpg",
+            "caption": "Picture your living room with these teak acoustic wall slats...gorgeous right?"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m"
+      ],
+      "settings": {
+        "cta_text": "Shop Outdoor Lighting",
+        "cta_link": "shopify://collections/outdoor-lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_xkYiaY",
+    "article-body",
+    "our-promise"
+  ]
+}

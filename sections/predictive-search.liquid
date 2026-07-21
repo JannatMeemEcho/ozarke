@@ -1,0 +1,54 @@
+{%- if predictive_search.performed -%}
+        <div class="top">
+            {% if predictive_search.resources.products.size > 0 %}
+                <div class="top-inner">
+                    <div>Products ({{ predictive_search.resources.products.size }})</div>
+                    <a class="view-all-link" href="/search?q={{ predictive_search.terms }}">
+                        <p>View all</p>
+                        <div class="svg-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 16"><path d="m10.836 13.748 4.9-5.208H0V6.58h15.736l-4.9-5.208L12.348 0l7 7.56-7 7.56-1.512-1.372Z" fill="#EFEFEF"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 16"><path d="m10.836 13.748 4.9-5.208H0V6.58h15.736l-4.9-5.208L12.348 0l7 7.56-7 7.56-1.512-1.372Z" fill="#EFEFEF"/></svg>
+                        </div>
+                    </a>
+                </div>
+                <div class="slider no-drag-free no-loop links-inside mw" data-align="start">
+                    <div class="slides">
+                        <div class="inner">
+                            {%- for thisProduct in predictive_search.resources.products -%}
+                                {%- assign hide_from_search = thisProduct.metafields.custom.hide_from_search -%}
+                                {%- if hide_from_search != true -%}
+                                    <div class="slide">
+                                        {% render 'product-card', cardProduct: thisProduct %}
+                                    </div>
+                                {%- endif -%}
+                            {% endfor %}
+                        </div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress"></div>
+                    </div>
+                </div>
+            {% else %}
+                <p class="no-result">No results matched your search</p>
+            {% endif %}
+        </div>
+    {% if predictive_search.resources.articles.size > 0 %}
+        <div class="modal-bottom">
+            <div class="top-inner">
+                <div>The Journal ({{ predictive_search.resources.articles.size }})</div>
+            </div>
+            <div class="releated-articles">
+                <div class="overflow-c">
+                    {% for article in predictive_search.resources.articles %}
+                        <div class="article">
+                            <a href="{{ article.url }}">
+                                <div class="title">{{ article.title }}</div>
+                                <p>{{ article.excerpt }}</p>
+                            </a>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    {% endif %}
+{%- endif -%}

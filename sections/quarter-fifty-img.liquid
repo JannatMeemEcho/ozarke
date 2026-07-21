@@ -1,0 +1,49 @@
+<div class="c-40">
+  <div class="left">
+    <div class="image-wrapper">
+      <img class="preload" {% if section.settings.left_img.alt %} alt="{{ section.settings.left_img.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.left_img | image_url: width: 1000 }}" data-preload-mobile="https:{{ section.settings.left_img | image_url: width: 500 }}">
+    </div>
+      
+      <div class="caption">{{ section.settings.text }}</div>
+    </div>
+  <div class="right">
+    <div class="image-wrapper">
+      <img class="preload" {% if section.settings.right_img.alt %} alt="{{ section.settings.right_img.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.right_img | image_url: width: 1000 }}" data-preload-mobile="https:{{ section.settings.right_img | image_url: width: 500 }}">
+    </div>
+      
+  </div>
+
+  <div class="caption c-small">{{ section.settings.text }}</div>
+</div>
+
+
+
+{% schema %}
+{
+  "name": "Quarter fifty Images",
+  "tag": "section",
+  "class": "quarter-fifty-img mw",
+  "settings": [
+      {
+          "id": "left_img",
+          "type": "image_picker",
+          "label": "Left image"
+      },
+      {
+          "id": "right_img",
+          "type": "image_picker",
+          "label": "Right image"
+      },
+      {
+        "type": "richtext",
+        "id": "text",
+        "label": "Text"
+      }
+  ],
+  "presets": [
+    {
+      "name": "Quarter fifty Images"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,46 @@
+<div class="c-40">
+    <div class="left">
+        <img class="preload-critical" {% if section.settings.left_image.alt %} alt="{{ section.settings.left_image.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.left_image | image_url: width: 1000 }}">
+    </div>
+    <div class="right">
+        <img class="preload-critical" {% if section.settings.right_image.alt %} alt="{{ section.settings.right_image.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.right_image | image_url: width: 600 }}" data-preload-mobile="https:{{ section.settings.right_image | image_url: width: 500 }}">
+        <div class="text">{{ section.settings.text }}</div>
+        <h1>{{ section.settings.header }}</h1>
+        <img class="preload-critical mobile" {% if section.settings.left_image.alt %} alt="{{ section.settings.left_image.alt }}"{% endif %} data-preload-mobile="https:{{ section.settings.left_image | image_url: width: 500 }}">
+    </div>
+</div>
+
+  {% schema %}
+  {
+    "name": "Editorialized Hero",
+    "tag": "section",
+    "class": "editorial-hero mw",
+    "settings": [
+      {
+        "id": "header",
+        "type": "text",
+        "label": "Header"
+      },
+      {
+        "id": "text",
+        "type": "richtext",
+        "label": "Text"
+      },
+      {
+        "id": "left_image",
+        "type": "image_picker",
+        "label": "Left Image"
+        },
+        {
+          "id": "right_image",
+          "type": "image_picker",
+          "label": "Right Image"
+          }
+    ],
+    "presets": [
+      {
+        "name": "Editorialized Hero"
+      }
+    ]
+  }
+  {% endschema %}

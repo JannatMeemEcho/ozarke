@@ -1,0 +1,89 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_xkYiaY": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/outdoor-light.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h1>Where Outdoor Wall Lights Actually Belong (A Placement Guide That Makes Sense)</h1><p>Outdoor wall lights are one of the most misunderstood parts of exterior design.</p><p>They’re often treated as decorative add-ons or installed wherever wiring happens to exist. The result is usually uneven lighting, visual clutter, or fixtures that feel disconnected from the architecture.</p><p>Modern outdoor lighting works best when wall lights are placed with <strong>purpose</strong>, not symmetry.</p><p></p><p></p><h2><strong>Why Placement Matters More Than the Fixture Itself</strong></h2><p>A well-designed outdoor wall light can still look wrong if it’s placed poorly.</p><p>When placement is off:</p><ul><li>Light feels harsh instead of ambient</li><li>Walls look flat instead of dimensional</li><li>The fixture draws attention to itself</li><li>The space feels accidental rather than intentional</li></ul><p>Good placement allows the light to enhance architecture quietly — doing its job without demanding attention.</p><p></p><p></p><h2><strong>Start With Architecture, Not Spacing</strong></h2><p>One of the biggest mistakes in outdoor wall lighting is spacing fixtures evenly across a surface.</p><p>Architecture should always lead.</p><p>Before placing lights, look for:</p><ul><li>Doorways and entry points</li><li>Vertical breaks or material changes</li><li>Corners and edges</li><li>Transitions between spaces</li></ul><p>Wall lights should frame these elements, not compete with them.</p><p>Fixtures designed for architectural placement — like those found in the<a href=\"https://ozarke.ca/collections/outdoor-lighting\"> <span style=\"text-decoration:underline\"><strong>Outdoor Lighting collection</strong></span></a> — work best when they interact with structure instead of floating aimlessly on a wall.</p><p></p><p></p><h2><strong>Ideal Height for Outdoor Wall Lights</strong></h2><p>Height plays a critical role in how outdoor wall lighting feels.</p><p>As a general guideline:</p><ul><li>Lights placed too low create glare</li><li>Lights placed too high lose impact</li><li>Mid-height placement creates balance</li></ul><p>Most outdoor wall lights work best when mounted so the light spreads across the wall surface rather than directly into open space. This creates soft gradients instead of harsh brightness.</p><p>Consistency matters more than exact measurements. When lights align visually, the space feels cohesive.</p><p></p><p></p><h2><strong>How Many Wall Lights Should You Use?</strong></h2><p>More wall lights do not equal better lighting.</p><p>In many cases:</p><ul><li>One well-placed wall light can anchor an entryway</li><li>Two can frame a doorway or transition</li><li>Three can guide the eye across a façade</li></ul><p>This restrained approach aligns naturally with modern lighting principles and reduces the risk of overlighting.</p><p>If you find yourself adding fixtures to “fix” the look, placement — not quantity — is usually the issue.</p><p></p><p></p><h2><strong>Why Vertical Light Creates Better Outdoor Atmosphere</strong></h2><p>Wall-mounted lights are most effective when they emphasize <strong>vertical surfaces</strong>.</p><p>Vertical lighting:</p><ul><li>Adds depth to exterior walls</li><li>Enhances texture in materials like wood and stone</li><li>Makes spaces feel calmer and more architectural</li><li>Reduces the need for additional fixtures</li></ul><p>Instead of flooding an area, vertical light defines it.</p><p>Many fixtures in the<a href=\"https://ozarke.ca/collections/outdoor-lighting\"> <span style=\"text-decoration:underline\"><strong>Outdoor Lighting collection</strong></span></a> are designed specifically for this kind of controlled projection, making them ideal for modern outdoor spaces.</p><p></p><p></p><h2><strong>Common Wall Lighting Mistakes to Avoid</strong></h2><p>Even thoughtful designs can fall apart with a few missteps:</p><ul><li>Mixing multiple fixture styles on one wall</li><li>Mounting lights without regard to architectural lines</li><li>Using fixtures that project too much light outward</li><li>Choosing brightness over direction</li></ul><p>Outdoor wall lights should feel integrated — not applied after the fact.</p><p></p><p></p><h2><strong>Let the Wall Do the Work</strong></h2><p>One of the most overlooked aspects of outdoor wall lighting is how much the wall itself contributes to the final effect.</p><p>When light grazes a surface:</p><ul><li>Materials gain depth</li><li>Shadows add contrast</li><li>The space feels intentional and composed</li></ul><p>This is why modern outdoor lighting often relies on fewer wall-mounted fixtures, placed carefully, rather than dense layouts.</p><p></p><p></p><h2><strong>The Takeaway: Place With Intention, Not Habit</strong></h2><p>Outdoor wall lights don’t belong everywhere — they belong where architecture needs support.</p><p>When placement is intentional, fewer fixtures are required, glare disappears, and the space feels refined instead of busy.</p><p>If you’re selecting fixtures with architectural placement in mind, explore the<a href=\"https://ozarke.ca/collections/outdoor-lighting\"> <span style=\"text-decoration:underline\"><strong>Outdoor Lighting collection</strong></span></a> — curated for modern exteriors that value atmosphere over excess.</p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/outdoor-light-3.jpg",
+            "small_img_2": "shopify://shop_images/outdoor-light-2.jpg",
+            "big_img": "shopify://shop_images/outdoor-light.jpg",
+            "caption": "Picture your living room with these teak acoustic wall slats...gorgeous right?"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m"
+      ],
+      "settings": {
+        "cta_text": "Shop Outdoor Lighting",
+        "cta_link": "shopify://collections/outdoor-lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_xkYiaY",
+    "article-body",
+    "our-promise"
+  ]
+}

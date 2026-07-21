@@ -1,0 +1,77 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_4XA4YB": {
+      "type": "article-hero",
+      "settings": {
+        "promo_image": "shopify:\/\/shop_images\/article-promo.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>In the realm of interior design, lighting serves as a cornerstone element that can transform a space from mundane to mesmerizing. For years, grandiose lighting fixtures have dominated the scene, acting as statement pieces that demand attention. However, a subtle shift is occurring in the world of design as ambient lighting takes center stage, rendering big lighting trends a thing of the past.<\/p><p>Gone are the days when oversized chandeliers and elaborate pendant lights reigned supreme. Instead, interior designers and homeowners alike are embracing the understated elegance and versatility of ambient lighting. So, what exactly is ambient lighting, and why is it becoming the go-to choice for contemporary spaces?<\/p><p>Ambient lighting, also known as general lighting, refers to the overall illumination of a room. Unlike focal lighting, which draws attention to specific areas or objects, ambient lighting sets the overall mood and atmosphere of a space. It creates a soft, diffused glow that bathes the room in a gentle radiance, evoking a sense of warmth and comfort.<\/p><p>One of the key reasons behind the shift towards ambient lighting is its ability to create a more inviting and relaxed environment. In today's fast-paced world, where stress and anxiety are all too common, people are seeking sanctuary in their homes. Ambient lighting helps to foster a sense of tranquility, turning living spaces into havens of peace and serenity.<\/p><p>Moreover, ambient lighting offers unparalleled flexibility and adaptability. Unlike fixed lighting fixtures that dictate the layout of a room, ambient lighting can be integrated seamlessly into any space, regardless of its size or layout. Whether it's recessed lighting, <a href=\"https:\/\/ozarke.com\/collections\/wall-lighting\" title=\"light sconces\"><strong>wall sconces<\/strong><\/a>, or strategically placed <a href=\"https:\/\/ozarke.com\/collections\/floor-lamps\" title=\"floor lamps\"><strong>floor lamps<\/strong><\/a>, ambient lighting can be tailored to suit individual preferences and design aesthetics.<\/p><p>Another factor driving the popularity of ambient lighting is its energy efficiency and sustainability. As the world becomes increasingly conscious of environmental issues, homeowners are seeking ways to reduce their carbon footprint. Ambient lighting, particularly LED fixtures, consumes significantly less energy than traditional incandescent bulbs, making it a more eco-friendly option.<\/p><p>Furthermore, the rise of smart lighting technology has revolutionized the way we illuminate our homes. With smart ambient lighting systems, homeowners can control the intensity, color, and even the timing of their lights with a simple tap on their smartphone. This level of customization not only enhances convenience but also allows for greater creativity in lighting design.<\/p><p>In contrast to the ostentatious nature of big lighting trends, ambient lighting embodies a more minimalist and understated aesthetic. Its emphasis on subtlety and simplicity aligns with the growing preference for clean, uncluttered spaces that prioritize functionality and comfort.<\/p><p>As we bid farewell to the era of big lighting trends, it's evident that ambient lighting is here to stay. Its ability to create inviting, adaptable, and eco-friendly spaces makes it the perfect choice for modern living. So, whether you're redesigning your home or embarking on a new construction project, consider embracing the soft glow of ambient lighting to transform your space into a sanctuary of style and serenity.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa"
+      ],
+      "settings": {
+        "cta_text": "Shop Lightning",
+        "cta_link": "shopify:\/\/collections\/lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_4XA4YB",
+    "article-body",
+    "our-promise"
+  ]
+}

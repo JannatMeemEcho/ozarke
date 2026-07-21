@@ -1,0 +1,158 @@
+<footer class="footer" id="footer">
+    <div class="c-40">
+        <a class="top" href="/" id="footer-logo">
+            {% render "global-logo" %}
+        </a>
+        <div class="bottom">
+            <div class="left">
+                <div class="footer-form">
+                    <div class="copy">{{ settings.email_capture_copy }}</div>
+                    <div class="form-wrapper">
+                        <form class="form bind-klaviyo-form" id="bind-klaviyo-form" data-id="{{ settings.klaviyo_list_id }}">
+                            <div class="input">
+                                <input id="email" class="has-submit field" name="Email" placeholder="Email" type="email" required>
+                                <button aria-label="Submit form" class="submit btn" type="submit">Sign up</button>
+                            </div>
+                        </form>
+                        <p class="success-message footer-success-message">{{ settings.success_text }}</p>
+                    </div>
+                </div>
+                <a href="{{ settings.store_link_1 }}" target="_blank">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 20"><path d="M15.764 6.819c-.116.09-2.165 1.244-2.165 3.81 0 2.968 2.607 4.019 2.685 4.045-.012.064-.414 1.438-1.374 2.838-.857 1.232-1.75 2.462-3.11 2.462-1.361 0-1.711-.79-3.281-.79-1.53 0-2.074.816-3.318.816-1.245 0-2.113-1.14-3.11-2.54C.933 15.816 0 13.26 0 10.837c0-3.888 2.528-5.95 5.016-5.95 1.323 0 2.425.868 3.255.868.79 0 2.022-.92 3.526-.92.57 0 2.618.051 3.967 1.984Zm-4.68-3.63c.621-.739 1.061-1.763 1.061-2.787A1.92 1.92 0 0 0 12.107 0c-1.012.038-2.216.674-2.942 1.516-.57.648-1.102 1.672-1.102 2.71 0 .156.026.312.038.362.064.012.168.026.272.026.908 0 2.05-.608 2.71-1.426Z" fill="#000"/></svg>
+                    <div>
+                        <p>Download on the </p>
+                        <p>App Store</p>
+                    </div>
+                </a>
+                <a href="{{ settings.store_link_2 }}" target="_blank">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 22"><path d="m9.465 10.553-8.39 8.79a2.276 2.276 0 0 0 3.332 1.35l9.44-5.377-4.382-4.763Z" fill="#1A1A1A" stroke="#EFEFEF"/><path d="M17.948 9.059 13.866 6.72 9.27 10.753l4.614 4.551 4.05-2.313a2.22 2.22 0 0 0 0-3.932h.013Z" fill="#1A1A1A" stroke="#EFEFEF"/><path d="M1.075 2.663c-.05.188-.076.381-.075.575v15.53c0 .193.026.387.075.575l8.677-8.565-8.677-8.115Z" fill="#1A1A1A" stroke="#EFEFEF"/><path d="m9.527 11.003 4.339-4.283L4.438 1.32A2.326 2.326 0 0 0 3.27 1a2.276 2.276 0 0 0-2.194 1.657l8.452 8.346Z" fill="#1A1A1A" stroke="#EFEFEF"/></svg>
+                    <div>
+                        <p>Get it on</p>
+                        <p>Google Play</p>
+                    </div>
+                </a>
+                <div class="socials">
+                    {% if settings.facebook_url != blank %}
+                        <a href="{{ settings.facebook_url }}" target="_blank" title="Ozarke's Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="inherit" viewBox="0 0 13 24"><path d="m11.925 13.267.671-4.174h-3.95V6.186c0-1.192.447-2.087 2.236-2.087h1.938V.3C11.776.148 10.584 0 9.54 0 6.112 0 3.727 2.087 3.727 5.814v3.28H0v4.173h3.727v10.51a13.72 13.72 0 0 0 4.92 0v-10.51h3.278Z" fill="inherit"/></svg>
+                        </a>
+                    {% endif %}
+                    {% if settings.instagram_url != blank %}
+                        <a href="{{ settings.instagram_url }}" target="_blank" title="Ozarke's Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="inherit" viewBox="0 0 24 24"><path d="M12.006.182c-4.935 0-6.378.005-6.659.028-1.012.084-1.642.244-2.329.585-.53.263-.946.568-1.358.995C.91 2.568.455 3.526.29 4.665c-.08.552-.103.665-.107 3.488-.002.941 0 2.18 0 3.841 0 4.931.005 6.373.029 6.653.082.985.236 1.605.563 2.284a4.98 4.98 0 0 0 3.228 2.636c.487.125 1.025.195 1.716.227.293.013 3.276.022 6.262.022 2.985 0 5.97-.004 6.256-.018.8-.038 1.265-.1 1.779-.233a4.95 4.95 0 0 0 3.227-2.642c.32-.661.483-1.305.557-2.24.016-.203.023-3.45.023-6.692 0-3.243-.008-6.484-.024-6.687-.074-.95-.237-1.587-.568-2.262a4.684 4.684 0 0 0-1.012-1.386C21.437.909 20.481.454 19.341.29 18.79.21 18.68.187 15.853.182h-3.847Z" fill="inherit"/><path d="M12.006.182c-4.935 0-6.378.005-6.659.028-1.012.084-1.642.244-2.329.585-.53.263-.946.568-1.358.995C.91 2.568.455 3.526.29 4.665c-.08.552-.103.665-.107 3.488-.002.941 0 2.18 0 3.841 0 4.931.005 6.373.029 6.653.082.985.236 1.605.563 2.284a4.98 4.98 0 0 0 3.228 2.636c.487.125 1.025.195 1.716.227.293.013 3.276.022 6.262.022 2.985 0 5.97-.004 6.256-.018.8-.038 1.265-.1 1.779-.233a4.95 4.95 0 0 0 3.227-2.642c.32-.661.483-1.305.557-2.24.016-.203.023-3.45.023-6.692 0-3.243-.008-6.484-.024-6.687-.074-.95-.237-1.587-.568-2.262a4.684 4.684 0 0 0-1.012-1.386C21.437.909 20.481.454 19.341.29 18.79.21 18.68.187 15.853.182h-3.847Z" fill="inherit"/><path d="M12 3.272c-2.37 0-2.667.01-3.598.053-.929.043-1.563.19-2.118.406a4.273 4.273 0 0 0-1.546 1.006 4.284 4.284 0 0 0-1.007 1.546c-.217.555-.364 1.19-.406 2.118-.041.93-.052 1.229-.052 3.599s.01 2.666.052 3.597c.043.93.19 1.564.406 2.119.223.574.521 1.06 1.006 1.546.485.485.972.784 1.546 1.007.555.216 1.19.363 2.118.405.931.043 1.229.053 3.599.053s2.667-.01 3.598-.053c.929-.042 1.563-.19 2.119-.405a4.27 4.27 0 0 0 1.545-1.007 4.283 4.283 0 0 0 1.007-1.546c.215-.555.362-1.19.405-2.118.042-.931.053-1.228.053-3.598s-.01-2.668-.053-3.599c-.043-.929-.19-1.563-.405-2.118a4.282 4.282 0 0 0-1.007-1.546 4.265 4.265 0 0 0-1.546-1.006c-.556-.216-1.19-.363-2.12-.406-.93-.042-1.227-.053-3.598-.053h.003Zm-.782 1.573H12c2.33 0 2.606.009 3.526.05.851.04 1.313.181 1.62.3a2.7 2.7 0 0 1 1.004.654c.305.305.494.596.653 1.003.12.308.262.77.3 1.62.042.92.051 1.197.051 3.526 0 2.329-.009 2.605-.05 3.525-.04.851-.182 1.313-.301 1.62a2.697 2.697 0 0 1-.653 1.003 2.7 2.7 0 0 1-1.003.652c-.308.12-.77.262-1.62.301-.92.042-1.197.051-3.527.051s-2.607-.009-3.527-.05c-.85-.04-1.313-.182-1.62-.302a2.704 2.704 0 0 1-1.004-.652 2.706 2.706 0 0 1-.653-1.004c-.12-.307-.262-.769-.3-1.62-.042-.92-.05-1.196-.05-3.526 0-2.331.008-2.606.05-3.526.038-.85.18-1.313.3-1.62.158-.408.348-.698.653-1.004a2.708 2.708 0 0 1 1.004-.653c.307-.12.77-.262 1.62-.3.805-.037 1.117-.048 2.744-.05v.002Zm5.441 1.45a1.047 1.047 0 1 0 0 2.094 1.047 1.047 0 0 0 0-2.095Zm-4.658 1.223a4.482 4.482 0 1 0 0 8.964 4.482 4.482 0 0 0 0-8.964Zm0 1.573a2.91 2.91 0 1 1 0 5.818 2.91 2.91 0 0 1 0-5.818Z" fill="#EFEFEF"/></svg>
+                        </a>
+                    {% endif %}
+                    {% if settings.pinterest_url != blank %}
+                        <a href="{{ settings.pinterest_url }}" target="_blank" title="Ozarke's Pinterest">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="inherit" viewBox="0 0 24 24"><path d="M24 12c0 6.627-5.373 12-12 12S0 18.627 0 12 5.373 0 12 0s12 5.373 12 12Z" fill="#EFEFEF"/><path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.43 7.627 11.178-.105-.95-.2-2.41.042-3.446.218-.936 1.407-5.965 1.407-5.965s-.36-.718-.36-1.781c0-1.669.968-2.915 2.172-2.915 1.024 0 1.518.77 1.518 1.69 0 1.03-.655 2.57-.993 3.996-.283 1.195.598 2.169 1.777 2.169 2.132 0 3.772-2.25 3.772-5.495 0-2.874-2.065-4.882-5.013-4.882-3.414 0-5.418 2.56-5.418 5.207 0 1.031.397 2.137.893 2.739a.359.359 0 0 1 .083.344c-.091.379-.293 1.194-.333 1.36-.053.22-.174.267-.402.161-1.498-.697-2.435-2.889-2.435-4.649 0-3.785 2.75-7.261 7.929-7.261 4.162 0 7.397 2.966 7.397 6.93 0 4.136-2.607 7.464-6.226 7.464-1.217 0-2.36-.631-2.751-1.378 0 0-.602 2.291-.748 2.853-.27 1.042-1.002 2.349-1.491 3.146C9.57 23.813 10.763 24 12 24c6.628 0 12-5.373 12-12S18.628 0 12 0Z" fill="inherit"/></svg>
+                        </a>
+                    {% endif %}
+                    {% if settings.tiktok_url != blank %}
+                        <a href="{{ settings.tiktok_url }}" target="_blank" title="Ozarke's Tiktok">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="inherit" viewBox="0 0 21 24"><path d="M20.534 9.71c-.196.019-.393.029-.59.03a6.407 6.407 0 0 1-5.36-2.897v9.865a7.292 7.292 0 1 1-7.292-7.291c.152 0 .3.013.45.023v3.593c-.15-.018-.296-.045-.45-.045a3.722 3.722 0 0 0 0 7.443c2.055 0 3.87-1.62 3.87-3.676L11.2 0h3.437a6.403 6.403 0 0 0 5.902 5.717V9.71" fill="inherit"/></svg>
+                        </a>
+                    {% endif %}
+                    {% if settings.x_url != blank %}
+                        <a href="{{ settings.x_url }}" target="_blank" title="Ozarke's X account">
+                            <svg viewBox="0 0 534 500" fill="inherit" xmlns="http://www.w3.org/2000/svg"><path d="M1.59803 -0.0511932L207.928 275.786L0.29509 500.053H47.0249L228.807 303.704L375.682 500.053H534.705L316.766 208.7L510.029 -0.0511932H463.299L295.887 180.783L160.621 -0.0511932H1.59803ZM70.3176 34.3644H143.373L465.975 465.632H392.919L70.3176 34.3644Z" fill="inherit"/></svg>
+                        </a>
+                    {% endif %}
+                    {% if settings.linkedin_url != blank %}
+                        <a href="{{ settings.linkedin_url }}" target="_blank" title="Ozarke's Linkedin">
+                            <svg viewBox="0 0 22 22" fill="inherit" xmlns="http://www.w3.org/2000/svg"><path d="M20 0H2C0.895 0 0 0.895 0 2V20C0 21.105 0.895 22 2 22H20C21.105 22 22 21.105 22 20V2C22 0.895 21.105 0 20 0ZM6.954 18H4.004V8.508H6.954V18ZM5.449 7.151C4.498 7.151 3.729 6.38 3.729 5.431C3.729 4.482 4.499 3.712 5.449 3.712C6.397 3.712 7.168 4.483 7.168 5.431C7.168 6.38 6.397 7.151 5.449 7.151ZM18.004 18H15.056V13.384C15.056 12.283 15.036 10.867 13.523 10.867C11.988 10.867 11.752 12.066 11.752 13.304V18H8.804V8.508H11.634V9.805H11.674C12.068 9.059 13.03 8.272 14.465 8.272C17.452 8.272 18.004 10.238 18.004 12.794V18Z" fill="inherit"/></svg>
+                        </a>
+                    {% endif %}
+                </div>
+                <div class="bottom-left">
+                    {%- assign country_selector = false -%}
+                    {%- assign locale_selector = false -%}
+                    <div class="trademark-currency">
+                        {%- if localization.available_countries.size > 1 -%}
+                            {%- assign country_selector = true -%}
+                        {%- endif -%}
+
+                        {%- if localization.available_languages.size > 1 -%}
+                            {%- assign locale_selector = true -%}
+                        {%- endif -%}
+
+                        {%- if locale_selector or country_selector -%}
+                            <div class="localization-wrapper">
+                                {%- form 'localization', id: 'localization_form_footer', class: 'localization-form' -%}
+                                    {%- if country_selector -%}
+                                        <div class="group localization-group">
+                                            <input type="hidden" name="country_code" value="{{ localization.country.iso_code }}">
+                                            <span class="visually-hidden">{{ 'footer.general.country' | t }}</span>
+
+                                            <button type="button" class="select-button" aria-haspopup="true" aria-expanded="false" aria-controls="footer-currency-popover">{{- localization.country.name -}}&nbsp;&nbsp;({{- localization.country.currency.iso_code -}} {%- if localization.country.currency.symbol -%}{{- localization.country.currency.symbol -}}{%- endif -%})</button>
+
+                                            <div id="footer-currency-popover" class="popover" aria-hidden="true">
+                                                <div class="popover-content">
+                                                    {%- for country in localization.available_countries -%}
+                                                        <button type="submit" name="country_code" class="popover-value {% if country.iso_code == localization.country.iso_code %}is-selected{% endif %}"  value="{{ country.iso_code }}" {% if country.iso_code == localization.country.iso_code %}aria-current="true"{% endif %}>{{- country.name -}}&nbsp;&nbsp;({{- country.currency.iso_code -}} {%- if country.currency.symbol -%}{{- country.currency.symbol -}}{%- endif -%})</button>
+                                                    {%- endfor -%}
+                                                </div>
+                                            </div>
+                                        </div>
+                                    {%- endif -%}
+
+                                    {%- if locale_selector -%}
+                                        <div class="group language-group">
+                                            <input type="hidden" name="locale_code" value="{{ localization.language.iso_code }}">
+                                            <span class="visually-hidden">{{ 'footer.general.locale' | t }}</span>
+
+                                            <button type="button" class="select-button" aria-haspopup="true" aria-expanded="false" aria-controls="footer-locale-popover">{{- localization.language.endonym_name -}}</button>
+
+                                            <div id="footer-locale-popover" class="popover" aria-hidden="true">
+                                                <div class="popover-content">
+                                                    <div class="popover-content-inner" data-scrollable>
+                                                        {%- for language in localization.available_languages -%}
+                                                            <button type="submit" name="locale_code" class="popover-value {% if language.iso_code == localization.language.iso_code %}is-selected{% endif %} Heading Link Link--primary u-h6" value="{{ language.iso_code }}" {% if language.iso_code == localization.language.iso_code %}aria-current="true"{% endif %}>{{- language.endonym_name | capitalize -}}</button>
+                                                        {%- endfor -%}
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    {%- endif -%}
+                                {%- endform -%}
+                            </div>
+                        {%- endif -%}
+                       
+                    </div>
+                    <div class="utility-links">
+                        <p class="date">© {{ "now" | date: "%Y" }} {{- settings.trademark -}}</p>
+                        {% for link in linklists.utility-links.links %}
+                            <a href="{{ link.url }}" class="prefetch-inview">{{ link.title }}</a>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+            <div class="right">
+                <div class="column drawer" data-at="767">
+                    <div class="title">Shop<span>+</span></div>
+                    <div class="drawer-items">
+                        {% for link in linklists.nav-menu-one.links %}
+                            <a href="{{ link.url }}" class="prefetch-inview">{{ link.title }}</a>
+                        {% endfor %}
+                    </div>
+                </div>
+                <div class="column drawer" data-at="767">
+                    <div class="title">About<span>+</span></div>
+                    <div class="drawer-items">
+                        {% for link in linklists.nav-menu-two.links %}
+                            <a href="{{ link.url }}" class="prefetch-inview">{{ link.title }}</a>
+                        {% endfor %}
+                    </div>
+                </div>
+                <div class="column drawer" data-at="767">
+                    <div class="title">Orders<span>+</span></div>
+                    <div class="drawer-items">
+                        <a href="{% if customer %}{{ routes.account_url }}{% else %}{{ routes.account_login_url }}{% endif %}" title="Account" data-router-disabled>Account</a>
+                        {% for link in linklists.footer-column-three.links %}
+                            <a href="{{ link.url }}" class="prefetch-inview">{{ link.title }}</a>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>

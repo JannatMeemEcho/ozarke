@@ -1,0 +1,45 @@
+<div class="c-40">
+    <div class="top">
+        <h1 id="entrance-header">{{ article.title }}</h1>
+        <div class="left">
+            <p>{{ article.published_at | date: "%B %d"  }}<br>{{ article.published_at | date: "%Y" }}</p>
+            <div>
+                {% if section.settings.promo_image != blank %}
+                    <img class="preload-critical" {% if section.settings.promo_image.alt %} alt="{{ section.settings.promo_image.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.promo_image | image_url: width: 600 }}" data-preload-mobile="https:{{ section.settings.promo_image | image_url: width: 500 }}">
+                {% endif %}
+                {% assign authorName = article.author | split: " " %}
+                <p>By {{ authorName[0] }}</p>
+                <p>{{ authorName[1] }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="slide">
+        <img class="preload-critical" {% if article.image.alt %} alt="{{ article.image.alt }}"{% endif %} data-preload-desktop="https:{{ article.image | image_url: width: 1800 }}" data-preload-mobile="https:{{ article.image | image_url: width: 500 }}">
+    </div>
+    <p class="intro-text">{{ section.settings.intro_text }}</p>
+</div>
+
+{% schema %}
+{
+  "name": "Article hero",
+  "tag": "section",
+  "class": "home-hero mw",
+  "settings": [
+    {
+      "id": "promo_image",
+      "type": "image_picker",
+      "label": "Optional Promo Image"
+    },
+    {
+      "id": "intro_text",
+      "type": "text",
+      "label": "Large intro text"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Article Hero"
+    }
+  ]
+}
+{% endschema %}

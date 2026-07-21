@@ -1,0 +1,131 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_7nR4FN": {
+      "type": "article-hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/indoor-lighting-aurelia-floor-lamp-lifestyle.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p></p><p></p><p></p><p></p><p></p><p>If you desire a beautiful and functional home, I have a secret: indoor lighting placement is <em>everything</em>. </p><p>The way you position your lights can dramatically transform your space, enhancing its aesthetics, functionality, and overall ambiance. </p><p>As someone who has spent years perfecting lighting setups for various interiors, I can tell you that the right lighting placement makes all the difference.</p><p>From creating a cozy reading nook to highlighting architectural details, thoughtful lighting placement can elevate every corner of your home. </p><p>And with Ozarké’s expertly designed fixtures, achieving a stunning, well-lit home has never been easier.</p><p>I’ll share my 5 indoor lighting placement tips in this guide to enhance your living spaces. Each tip is paired with a carefully selected Ozarké product to guide your design journey.</p><p>Let’s take a look at them.</p><h1><strong>1. Layer Your Lighting</strong></h1><p>If you rely on a single overhead light to brighten an entire room, you’re missing out on the magic of layered lighting. </p><p>Adding multiple light sources and accent lighting adds depth and dimension to your space and gives you complete control over the room’s atmosphere.</p><p>Here’s how you can layer lighting in your space:</p><ul><li><strong>Ambient Lighting:</strong> This is your primary light source, providing overall illumination. Think ceiling fixtures, chandeliers, or recessed lights that set the room's foundational brightness.<br/><br/></li><li><strong>Task Lighting:</strong> These functional lights are designed to brighten specific areas for reading, cooking, or working activities.<br/><br/></li><li><strong>Accent Lighting:</strong> Use these to highlight architectural features, artwork, or other focal points.</li></ul><h3>Product Recommendation: Aurelia Nordic Minimalist Floor Lamp</h3><p>The <a href=\"https://ozarke.com/products/aurelia-nordic-minimalist-floor-lamp\"><span style=\"text-decoration:underline\">Aurelia Nordic Minimalist Floor Lamp</span></a> enhances your space with versatile lighting. Its clean, sophisticated design makes it a perfect addition to living rooms, bedrooms, or cozy reading nooks.</p><p></p><p>I’d suggest placing the Aurelia Floor Lamp near a corner to cast a soft, diffused glow that warms up the entire room.</p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/indoor-lighting-aurelia-floor-lamp-lifestyle-blog.jpg",
+            "small_img_2": "shopify://shop_images/indoor-lighting-aurelia-floor-lamp-lifestyle.jpg",
+            "big_img": "shopify://shop_images/indoor-lighting-aurelia-floor-lamp.png",
+            "caption": "Ozarke's Aurelia floor lamp is perfect for living & bedroom corners with its soft, ambient glow"
+          }
+        },
+        "richtext_efjXQ4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>2. Highlight Architectural Features</strong></h2><p>Great design is all about drawing attention to what matters most. </p><p>Accent lighting can also add character and depth to interiors by highlighting architectural elements such as textured walls, alcoves, or statement artwork. </p><p>The key is to be intentional about where your light falls and how it interacts with the surrounding space.</p><p>Here’s how you can highlight architectural features using lights:</p><ul><li><strong>Spotlights:</strong> Use directional spotlights to enhance textured walls or unique structural details.<br/><br/></li><li><strong>Wall Sconces:</strong> Add warmth and emphasis to hallways or niches with carefully placed sconces.<br/><br/></li><li><strong>LED Strips:</strong> Perfect for backlighting shelves or creating dramatic underlighting effects.</li></ul><h3>Product Recommendation: Minimalist Round Wall Sconce</h3><p>The <a href=\"https://ozarke.com/products/minimalist-wall-lamp-led-light-scone-2\"><span style=\"text-decoration:underline\">Minimalist Round Wall Sconce</span></a>'s sleek design complements various interior styles, making it ideal for accentuating architectural elements.</p><p></p><p>You can install the sconce on textured walls or beside doorways to highlight unique structures. You can also place it in hallways or corridors to create a warm, inviting atmosphere with ambient lighting.</p><p>I’d advise choosing a finish contrasting with your wall color to make the fixture stand out as a design element.</p><h2><strong>3. Utilize Dimmable Lighting</strong></h2><p>One thing you have to know is that lighting isn't just about brightness; it's about control. </p><p>Dimmable lighting allows you to adjust light intensity based on mood, activity, and time of day. It’s a simple upgrade that brings convenience and sophistication to your home.</p><p>Here’s how you can use dimmable lighting:</p><ul><li><strong>Mood Setting:</strong> Lower the brightness for a relaxing, cozy evening atmosphere.<br/><br/></li><li><strong>Functional Lighting: </strong>Increase brightness when you need focused task lighting, such as during reading or cooking.<br/><br/></li><li><strong>Energy Efficiency:</strong> Dimming lights can also help reduce energy consumption.</li></ul><h3>Product Recommendation: Easy to Love Scones</h3><p>The <a href=\"https://ozarke.com/products/easy-to-love-wall-light\"><span style=\"text-decoration:underline\">Easy to Love Wall Light</span></a> offers adjustable brightness settings, allowing you to create the ideal lighting for any occasion. </p><p>Its elegant design complements various interior styles, making it a versatile addition to your home.</p><p></p><p>Install this wall light in living rooms or bedrooms to provide flexible lighting options that cater to different moods and activities.</p><p>You can also use it in corridors to offer gentle illumination that can be adjusted to prevent harsh lighting during nighttime.</p><p>I’d suggest pairing the wall light with neutral-colored walls and minimalist décor to highlight its sleek design.</p>"
+          }
+        },
+        "images_pGKKeB": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/indoor-lighting-easy-to-love-wall-sconce-blog-lifestyle.jpg",
+            "small_img_2": "shopify://shop_images/indoor-lighting-easy-to-love-wall-sconce_00ffd1fa-6bca-4877-9043-6bc230ed8222.png",
+            "big_img": "shopify://shop_images/indoor-lighting-easy-to-love-wall-sconce-blog.jpg",
+            "caption": "Flawlessly capture every detail with this beautiful wall sconce"
+          }
+        },
+        "richtext_YMKKnz": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>4. Incorporate Statement Pieces</strong></h2><p>Sometimes, it only takes one bold lighting fixture to redefine an entire room. </p><p>In my opinion, statement pieces not only provide functional lighting but also serve as artful décor that elevates your space.</p><p>Here’s how you can choose statement lighting for your home:</p><ul><li><strong>Scale & Proportion:</strong> Ensure the fixture fits the size of the room. It gets lost if it is too small; if it is too large, it overwhelms the space.<br/><br/></li><li><strong>Material & Finish:</strong> Choose materials that complement your overall style, such as industrial metal, elegant glass, or minimalist acrylic.<br/><br/></li><li><strong>Purpose & Placement:</strong> Place statement pieces in areas where they can be admired, such as entryways, dining rooms, or over staircases.</li></ul><h3>Product Recommendation: Bella Wabi Sabi Chandelier</h3><p>Inspired by Japanese philosophy, the <a href=\"https://ozarke.com/products/bella-wabi-sabi\"><span style=\"text-decoration:underline\">Bella Wabi Sabi</span></a> makes a bold impression with its asymmetrical design and raw elegance. It’s an ideal piece for anyone looking to make a sophisticated statement.</p><p></p><p>You can hang it above your dining table to create a stunning focal point that enhances dinner conversations. Or you can position it in the foyer for a breathtaking first impression.</p><p>Wherever you decide to install it, I suggest pairing it with minimalist furniture and natural materials to complement its wabi-sabi essence.</p><h2><strong>5. Enhance Functionality in Workspaces</strong></h2><p>While lighting is definitely about creating your desired aesthetics, you shouldn’t forget that it is just as much about enhancing productivity. </p><p>This is why, proper lighting placement in home offices and kitchens can make everyday tasks more efficient and enjoyable.</p><p>Here’s how to light your workspaces:</p><ul><li><strong>Task Lighting:</strong> Position focused lights near desks or countertops for better visibility during detailed tasks.<br/><br/></li><li><strong>Ambient Lighting: </strong>Ensure the room lighting is bright enough to reduce eye strain.<br/><br/></li><li><strong>Adjustable Fixtures</strong>: Use lamps with adjustable arms or dimming capabilities for maximum versatility.</li></ul><h3>Product Recommendation: Léger LED Table Lamp</h3><p>The <a href=\"https://ozarke.com/products/minimalist-leger-led-table-lamp-with-app-alexa-google-home\"><span style=\"text-decoration:underline\">Léger LED Table Lamp</span></a> combines minimalist design with advanced functionality, making it an ideal addition to any workspace. Its sleek profile and adjustable lighting cater to various tasks and moods.</p>"
+          }
+        },
+        "images_tDebzY": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/indoor-lighting-leger-table-lamp-blog-lifestyle.jpg",
+            "small_img_2": "shopify://shop_images/indoor-lighting-leger-table-lamp-blog.jpg",
+            "big_img": "shopify://shop_images/indoor-lighting-leger-table-lamp.jpg",
+            "caption": "Position the Léger LED Table Lamp To Create a Cozy Spot With Ample Lighting"
+          }
+        },
+        "richtext_wUDcz4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>Whether you’re enhancing architectural features, setting the mood with dimmable lighting, or making a bold statement with a chandelier, Ozarké has the perfect pieces to complement your home’s style and functionality. </p><p>Ready to transform your space?</p><p><a href=\"https://ozarke.com/collections/lighting\"><span style=\"text-decoration:underline\">Explore Our Full Collection</span></a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m",
+        "richtext_efjXQ4",
+        "images_pGKKeB",
+        "richtext_YMKKnz",
+        "images_tDebzY",
+        "richtext_wUDcz4"
+      ],
+      "settings": {
+        "cta_text": "Shop Lighting",
+        "cta_link": "shopify://collections/lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_7nR4FN",
+    "article-body",
+    "our-promise"
+  ]
+}

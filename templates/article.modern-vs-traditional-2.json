@@ -1,0 +1,89 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_xkYiaY": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/outdoor-light.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h1>Modern Outdoor Lighting vs Traditional Fixtures: What Actually Looks Better (and Why)<br/></h1><p>Outdoor lighting has changed — even if many homes haven’t.</p><p>Traditional outdoor fixtures were designed for a different era, one where brightness mattered more than atmosphere and visibility mattered more than experience. Modern outdoor lighting takes a very different approach. Instead of flooding spaces with light, it focuses on <strong>balance, restraint, and architectural clarity</strong>.</p><p>The difference between the two isn’t subtle once you know what to look for.</p><p></p><p></p><h2><strong>How Traditional Outdoor Lighting Was Designed</strong></h2><p>Traditional outdoor lighting prioritizes function above all else. Most fixtures are built to maximize brightness and coverage, often at the expense of atmosphere.</p><p>Common characteristics include:</p><ul><li>Bulky or decorative hardware</li><li>Wide, uncontrolled light spread</li><li>High brightness levels</li><li>Cool or neutral light temperatures</li></ul><p>These fixtures are effective at making areas visible, but they often overwhelm exterior materials and flatten architectural details. Instead of enhancing a home’s design, they tend to dominate it.</p><p></p><p></p><h2><strong>Why Traditional Fixtures Often Feel Harsh Outdoors</strong></h2><p>Outdoor environments behave differently than interiors. Light reflects off open space, hard surfaces, and landscaping in unpredictable ways. When fixtures are too bright or too exposed, the result is glare rather than depth.</p><p>Traditional fixtures frequently:</p><ul><li>Wash out textures like wood and stone</li><li>Eliminate shadow, removing contrast</li><li>Make outdoor spaces feel exposed rather than inviting</li></ul><p>This is why many traditionally lit exteriors feel more utilitarian than comfortable.</p><p></p><p></p><h2><strong>What Defines Modern Outdoor Lighting</strong></h2><p>Modern outdoor lighting is less about visibility and more about <strong>experience</strong>.</p><p>Instead of asking “How bright should this be?” modern lighting asks:</p><ul><li>What should be highlighted?</li><li>Where should the eye rest?</li><li>How should the space feel at night?</li></ul><p>As a result, modern fixtures tend to feature:</p><ul><li>Clean, minimal silhouettes</li><li>Directional or diffused light output</li><li>Warm, controlled light temperatures</li><li>A subtle daytime presence</li></ul><p>This design-led approach allows lighting to support architecture rather than compete with it.</p><p>You’ll see these principles reflected throughout the<a href=\"https://ozarke.ca/collections/outdoor-lighting\"> <span style=\"text-decoration:underline\"><strong>Outdoor Lighting collection</strong></span></a>, where fixtures are chosen for atmosphere and form—not excess.</p><p></p><p></p><h2><strong>Placement Matters More Than Brightness</strong></h2><p>One of the biggest differences between modern and traditional outdoor lighting is <strong>how fixtures are placed</strong>.</p><p>Traditional layouts often space lights evenly, regardless of architectural features. Modern lighting follows structure instead:</p><ul><li>Framing entrances rather than lighting entire walls</li><li>Highlighting vertical surfaces instead of open ground</li><li>Letting shadow exist between fixtures</li></ul><p>This approach creates rhythm and depth while naturally reducing the number of lights needed.</p><p></p><p></p><h2><strong>Why Modern Outdoor Lighting Feels More Intentional</strong></h2><p>Modern outdoor lighting works because it’s selective.</p><p>By using fewer fixtures with controlled output, the space feels calmer and more composed. Light becomes part of the architecture rather than an overlay on top of it.</p><p>This restraint:</p><ul><li>Enhances materials instead of washing them out</li><li>Creates contrast that feels natural at night</li><li>Makes homes feel designed rather than merely lit</li></ul><p>In many cases, replacing several traditional fixtures with a small number of modern ones leads to a dramatic improvement — without increasing brightness.</p><p></p><p></p><h2><strong>Transitioning From Traditional to Modern Outdoor Lighting</strong></h2><p>A full replacement isn’t always necessary.</p><p>Many homes can shift toward a modern look by:</p><ul><li>Swapping floodlights for wall-mounted fixtures</li><li>Reducing the total number of light sources</li><li>Choosing warmer light temperatures</li><li>Letting architecture guide placement</li></ul><p>Even incremental changes can dramatically improve how an outdoor space feels after dark.</p><p>Fixtures designed for this kind of controlled, architectural lighting can be found in the<a href=\"https://ozarke.ca/collections/outdoor-lighting\"> <span style=\"text-decoration:underline\"><strong>Outdoor Lighting collection</strong></span></a>, where simplicity and placement are prioritized.</p><p></p><p></p><h2><strong>Which Approach Actually Looks Better?</strong></h2><p>Traditional outdoor lighting makes spaces visible.<br/>Modern outdoor lighting makes spaces feel considered.</p><p>In most residential settings, the latter creates a more welcoming, refined environment. It highlights what matters, softens what doesn’t, and allows outdoor areas to feel like an extension of the home rather than an afterthought.</p><p></p><p></p><h2><strong>The Takeaway: Less Fixture, Better Result</strong></h2><p>The shift from traditional to modern outdoor lighting isn’t about trends. It’s about understanding how light interacts with space.</p><p>When lighting is restrained, intentional, and aligned with architecture, outdoor environments feel calmer, warmer, and more inviting.</p><p>Brightness alone can’t do that.<br/>Design can.</p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/outdoor-light-3.jpg",
+            "small_img_2": "shopify://shop_images/outdoor-light-2.jpg",
+            "big_img": "shopify://shop_images/outdoor-light.jpg",
+            "caption": "Picture your living room with these teak acoustic wall slats...gorgeous right?"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m"
+      ],
+      "settings": {
+        "cta_text": "Shop Outdoor Lighting",
+        "cta_link": "shopify://collections/outdoor-lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_xkYiaY",
+    "article-body",
+    "our-promise"
+  ]
+}

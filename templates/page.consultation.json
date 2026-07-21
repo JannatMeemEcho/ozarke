@@ -1,0 +1,260 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "contact-hero": {
+      "type": "contact-hero",
+      "blocks": {
+        "buttons_hLfTNN": {
+          "type": "buttons",
+          "settings": {
+            "copy": "<p>Scroll for more.</p>",
+            "url": ""
+          }
+        },
+        "buttons_hWFYQa": {
+          "type": "buttons",
+          "settings": {
+            "copy": "<p>Phone </p><p>+1 (800) 604–7271</p>",
+            "url": "te:+1 (800) 604–7271"
+          }
+        },
+        "buttons_yGNiMG": {
+          "type": "buttons",
+          "settings": {
+            "copy": "<p>Email </p><p>sales@ozarke.com</p>",
+            "url": "email:sales@ozarke.com"
+          }
+        }
+      },
+      "block_order": [
+        "buttons_hLfTNN",
+        "buttons_hWFYQa",
+        "buttons_yGNiMG"
+      ],
+      "settings": {
+        "header": "Consulation",
+        "text": "<p><em>Expert design, tailored to you–and always complimentary. </em>Transform your space with the help of our talented designers—from full homes to room refreshes and everything in between.</p>",
+        "hero_image": "shopify://shop_images/Rectangle_27.jpg",
+        "hero_image_mobile": "shopify://shop_images/Rectangle_31_f9f3e04a-45b4-48c4-9c68-755dc7ae60e4.jpg"
+      }
+    },
+    "title_copy_tgm9t4": {
+      "type": "title-copy",
+      "name": "Title + copy",
+      "settings": {
+        "title": "Meet from Anywhere",
+        "copy": "<p><strong>Connect with a designer online for expert advice, handpicked product recommendations, and a custom mood board tailored to your style. Whether you're redecorating a single room or starting from scratch, we make it easy to bring your vision to life—no matter where you are in the world. Your dream space is just a click away.</strong></p>",
+        "button_text": "Book Your Free Appointment",
+        "button_link": "https://meetings-na2.hubspot.com/sadra-hadah",
+        "button": true
+      }
+    },
+    "faq_section_jajr7Y": {
+      "type": "faq-section",
+      "blocks": {
+        "faq_ntLPVU": {
+          "type": "faq",
+          "settings": {
+            "question": "Step 1: Consultation",
+            "answer": "<p>Meet your Ozarké designer virtually or in-store. Tell us about your space, your vision, and the pieces you already own and love. This is where we listen, get inspired, and start building your perfect design story.</p>"
+          }
+        },
+        "faq_yXyRy9": {
+          "type": "faq",
+          "settings": {
+            "question": "Step 2: Design",
+            "answer": "<p>Based on your needs and style, we’ll create a custom design plan with a curated and personalized product list, mood board, and layout suggestions. Every piece is handpicked to bring beauty, balance, and intention to your space.</p>"
+          }
+        },
+        "faq_qNzfhf": {
+          "type": "faq",
+          "settings": {
+            "question": "Step 3: Result",
+            "answer": "<p>Watch your vision come to life. Once you're ready, simply order your favorites from the plan and enjoy seamless delivery. Need more help along the way? We're just a message away.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_ntLPVU",
+        "faq_yXyRy9",
+        "faq_qNzfhf"
+      ],
+      "name": "FAQ's",
+      "settings": {
+        "header": "The Process"
+      }
+    },
+    "fifty_fifty_img_3LF3GE": {
+      "type": "fifty-fifty-img",
+      "name": "Fifty fifty Images",
+      "settings": {
+        "left_img": "shopify://shop_images/Rectangle_223_284096f0-78eb-4e9a-85bb-49fa22ad1846.jpg",
+        "right_img": "shopify://shop_images/Rectangle_224_b9536f92-05a2-43b3-8d06-518bdd7d2d31.jpg"
+      }
+    },
+    "title_copy_H7cECf": {
+      "type": "title-copy",
+      "name": "Title + copy",
+      "settings": {
+        "title": "Bring Your Vision to Life",
+        "copy": "<p><strong>We specialize in custom designs tailored to your unique needs. Our experienced product designers work closely with you to bring your vision to life, ensuring creativity, precision, and quality at every step. No idea is too big or small – we’re here to make it a reality.</strong></p>",
+        "button_text": "Book Your Free Appointment",
+        "button_link": "https://meetings-na2.hubspot.com/sadra-hadah",
+        "button": true
+      }
+    },
+    "quarter_fifty_img_M46igd": {
+      "type": "quarter-fifty-img",
+      "name": "Quarter fifty Images",
+      "settings": {
+        "left_img": "shopify://shop_images/Rectangle_254.jpg",
+        "right_img": "shopify://shop_images/Rectangle_253.jpg",
+        "text": "<p>Before and After</p><p>Brooklyn Brownstone Dining Room</p>"
+      }
+    },
+    "faq_section_ey6TgR": {
+      "type": "faq-section",
+      "blocks": {
+        "faq_8B4gLb": {
+          "type": "faq",
+          "settings": {
+            "question": "Is Ozarke an interior design company?",
+            "answer": "<p>Not quite. Ozarké is a design-forward home brand that offers complimentary design consultations to help you create a space that feels elevated and intentional, without needing a traditional interior designer.</p>"
+          }
+        },
+        "faq_Lpn6LE": {
+          "type": "faq",
+          "settings": {
+            "question": "Does Ozarke offer free virtual interior design services?",
+            "answer": "<p>Yes! Our expert designers are available to meet virtually and help you reimagine your space with curated recommendations, mood boards, and layout tips.</p>"
+          }
+        },
+        "faq_jhLtW4": {
+          "type": "faq",
+          "settings": {
+            "question": "Are Ozarke design services free?",
+            "answer": "<p>100%. Every consultation, product suggestion, and design plan we offer is complimentary, whether you're redesigning a single corner or an entire room.</p>"
+          }
+        },
+        "faq_rMikJx": {
+          "type": "faq",
+          "settings": {
+            "question": "Does the Ozarke Design Services program include commercial interior design?",
+            "answer": "<p>Yes. Our design consultants work on both residential and commercial spaces. If you're a business owner or commercial designer, be sure to explore our Trade Program for exclusive perks and discounts.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_8B4gLb",
+        "faq_Lpn6LE",
+        "faq_jhLtW4",
+        "faq_rMikJx"
+      ],
+      "name": "FAQ's",
+      "settings": {
+        "header": "Frequently Asked Questions"
+      }
+    },
+    "text_cta_fqdYhQ": {
+      "type": "text-cta",
+      "name": "Text + CTA",
+      "settings": {
+        "title": "Top-Tier Design, One Click Away",
+        "button_text": "Book Your Free Appointment",
+        "button_link": "https://meetings-na2.hubspot.com/sadra-hadah"
+      }
+    },
+    "pdp_recirc_nebVbr": {
+      "type": "pdp-recirc",
+      "name": "PDP Product Recirculation",
+      "settings": {
+        "heading": "Featured Products"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    },
+    "images_grid_hYe9Ap": {
+      "type": "images-grid",
+      "blocks": {
+        "images_AiUUUx": {
+          "type": "images",
+          "settings": {
+            "empty": "2",
+            "image_1": "shopify://shop_images/img1.jpg",
+            "image_2": "shopify://shop_images/img2.jpg",
+            "image_3": "shopify://shop_images/img3.jpg",
+            "image_4": "shopify://shop_images/img4.jpg"
+          }
+        },
+        "images_XT4g7c": {
+          "type": "images",
+          "settings": {
+            "empty": "4",
+            "image_1": "shopify://shop_images/img5.jpg",
+            "image_2": "shopify://shop_images/img6.jpg",
+            "image_3": "shopify://shop_images/img7.jpg",
+            "image_4": "shopify://shop_images/img8.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "images_AiUUUx",
+        "images_XT4g7c"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "contact-hero",
+    "title_copy_tgm9t4",
+    "faq_section_jajr7Y",
+    "fifty_fifty_img_3LF3GE",
+    "title_copy_H7cECf",
+    "quarter_fifty_img_M46igd",
+    "faq_section_ey6TgR",
+    "text_cta_fqdYhQ",
+    "pdp_recirc_nebVbr",
+    "our-promise",
+    "images_grid_hYe9Ap"
+  ]
+}

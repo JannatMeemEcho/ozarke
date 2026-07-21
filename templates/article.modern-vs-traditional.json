@@ -1,0 +1,77 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_4XA4YB": {
+      "type": "article-hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/Immense_OutdoorLamp_5.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2><strong>Choosing the Right Style for Your Home</strong></h2><p>Outdoor lighting is more than practical — it sets the tone of your home’s exterior. Whether you lean toward sleek, minimalist designs or ornate, timeless fixtures, your choice of lighting defines curb appeal, atmosphere, and functionality.</p><p>This guide breaks down the differences between modern and traditional outdoor lighting, with style tips and fixture recommendations to help you decide.</p><h2><strong>What Defines Modern Outdoor Lighting?</strong></h2><p>Modern outdoor lighting emphasizes simplicity, innovation, and technology.</p><p>Key Features:</p><ul><li>Clean, geometric lines</li><li>Neutral or metallic finishes (matte black, brushed steel)</li><li>Integration with smart technology (app or voice control)</li><li>Focus on energy efficiency (LED, solar)</li></ul><p>Best Examples:</p><ul><li><a href=\"https://ozarke.com/products/new-outdoor-minimalist-linear-wall-lamp-led-atmosphere\"><em>New Outdoor Minimalist Linear Wall Lamp</em></a></li><li><a href=\"https://ozarke.com/products/svelte-smart-outdoor-wall-lamp\"><em>Svelte Smart Outdoor Wall Lamp</em></a></li></ul><p>Modern lighting works well with contemporary architecture, minimalist landscaping, and smart homes.</p><h2><strong>What Defines Traditional Outdoor Lighting?</strong></h2><p>Traditional outdoor lighting emphasizes ornamentation, warmth, and timeless appeal.</p><p>Key Features:</p><ul><li>Curved shapes and decorative elements</li><li>Warm finishes (bronze, brass, or gold)</li><li>Use of glass, crystal, or intricate detailing</li><li>Soft, ambient glow for a classic look</li></ul><p>Best Examples:</p><ul><li><a href=\"https://ozarke.com/products/luxurious-luster-crystal-chandelier\"><em>Luxurious Luster Crystal Chandelier</em></a></li><li><a href=\"https://ozarke.com/products/nordic-luxury-wall-light\"><em>Nordic Luxury Wall Light</em></a></li></ul><p>Traditional lighting works well with classic homes, gardens, and properties that value elegance and history.</p><h2><strong>Modern vs. Traditional: Key Differences</strong></h2><p>Modern lighting has a minimalist and sleek design, often using simple geometric shapes. Traditional lighting, on the other hand, tends to be more decorative and classic, with ornate details and vintage charm.</p><p>In terms of technology, modern options usually include smart, solar, or LED systems that save energy and offer flexible control. Traditional lighting is typically wired and gives off a warm, soft glow that feels familiar and comforting.</p><p>Modern materials often include matte metal, acrylic, and clear glass for a clean, simple look. Traditional fixtures usually feature crystal, bronze, brass, or detailed glass that add richness and texture.</p><p>Modern lighting fits best in contemporary homes and smart living spaces, creating a crisp and efficient atmosphere. Traditional lighting is ideal for classic homes or anyone who prefers a cozy, timeless feel.</p><h2><strong>How to Decide Which Fits Your Home</strong></h2><p>Ask yourself:</p><ul><li>Does your home have a modern or traditional architectural style?</li><li>Do you prefer smart features like app control, or a classic glow from ornate fixtures?</li><li>Are you aiming for minimalism or elegance?</li></ul><p>For mixed preferences, consider a hybrid approach — modern pathway lights with traditional wall sconces.</p><h2><strong>FAQs: Modern vs. Traditional Outdoor Lighting</strong></h2><p>Q: Can I mix modern and traditional outdoor lights?<br/> Yes. Blending styles can create visual interest, especially if fixtures are used in different zones (e.g., modern pathway lights with traditional porch sconces).</p><p>Q: Which lasts longer — modern or traditional outdoor lighting?<br/> Durability depends on materials. Both can last years, but LED-based modern fixtures are more energy-efficient and often require less maintenance.</p><p>Q: Are traditional fixtures compatible with LED bulbs?<br/> Yes. Many traditional-style fixtures can use modern LED bulbs for efficiency while keeping a classic look.</p><h2><strong>Final Takeaway</strong></h2><p>The choice between modern and traditional outdoor lighting comes down to personal style and your home’s architecture. Both can elevate your exterior — modern lighting with its sleek innovation, traditional lighting with its timeless charm.</p><p>Explore Ozarke’s<a href=\"https://ozarke.com/collections/outdoor-lighting\"> <em>Outdoor Lighting Collection</em></a><em> </em>to shop both modern and traditional designs, including:</p><ul><li><a href=\"https://ozarke.com/products/svelte-smart-outdoor-wall-lamp\"><em>Svelte Smart Outdoor Wall Lamp</em></a></li><li><a href=\"https://ozarke.com/products/luxurious-luster-crystal-chandelier\"><em>Luxurious Luster Crystal Chandelier</em></a></li><li><a href=\"https://ozarke.com/products/new-outdoor-minimalist-linear-wall-lamp-led-atmosphere\"><em>New Outdoor Minimalist Linear Wall Lamp</em></a><br/></li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa"
+      ],
+      "settings": {
+        "cta_text": "Shop Outdoor Lighting",
+        "cta_link": "shopify://collections/outdoor-lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_4XA4YB",
+    "article-body",
+    "our-promise"
+  ]
+}

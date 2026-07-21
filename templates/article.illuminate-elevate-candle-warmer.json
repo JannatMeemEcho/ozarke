@@ -1,0 +1,126 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_4XA4YB": {
+      "type": "article-hero",
+      "settings": {
+        "promo_image": "shopify:\/\/shop_images\/article-promo.jpg",
+        "intro_text": "Wall slats and panels are modern, versatile design features that add depth, texture, and a touch of elegance to any room. Crafted from high-quality materials, they come in various styles, colors, and finishes to complement any interior aesthetic."
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>In the realm of home decor and ambiance, few things evoke the cozy charm and inviting atmosphere of a flickering candle. However, traditional candle burning comes with its own set of challenges, from concerns about open flames to issues with uneven wax melting. Enter <a href=\"https:\/\/ozarke.com\/products\/everlasting-candle-warmer\" title=\"candle warmer light\"><strong>candle warmer lights<\/strong><\/a> – a modern solution that combines the warm glow of candlelight with the convenience and safety of electric heating. Let's explore the benefits of these innovative devices and why they're lighting up homes everywhere.<\/p>"
+          }
+        },
+        "richtext_efjXQ4": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Safety First<\/strong><\/p><p>One of the primary benefits of candle warmer lights is their enhanced safety compared to traditional candles. With no open flame, there's no risk of accidental fires or burns, making candle warmer lights a safer option for households with children, pets, or elderly individuals. Additionally, since there's no need for matches or lighters, the risk of fire hazards is significantly reduced, providing peace of mind for homeowners.<\/p>"
+          }
+        },
+        "richtext_xPhmQV": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Even Wax Melting<\/strong><\/p><p>Have you ever experienced the frustration of a candle burning unevenly, leaving behind unsightly wax residue along the sides of the container? <a href=\"https:\/\/ozarke.com\/products\/everlasting-candle-warmer\" title=\"candle warmer light\"><strong>Candle warmer lights<\/strong><\/a> eliminate this issue by evenly melting the wax from below, ensuring a smooth and consistent burn every time. This not only maximizes the lifespan of your candles but also enhances their aesthetic appeal, allowing you to fully enjoy their fragrance and ambiance without the hassle of constant maintenance.<\/p>"
+          }
+        },
+        "richtext_phhFj3": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Extended Burn Time<\/strong><\/p><p>By gently warming the wax without burning it, candle warmer lights prolong the burn time of your candles, allowing you to savor their scent and ambiance for longer periods. Unlike traditional candles that gradually diminish with each use, candle warmer lights enable you to enjoy the full potential of your favorite candles without worrying about them burning out too quickly. This makes them a cost-effective and efficient alternative for candle enthusiasts who love to indulge in aromatic experiences.<\/p>"
+          }
+        },
+        "richtext_TfN9aD": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Versatility in Design<\/strong><\/p><p>Candle warmer lights come in a variety of designs and styles to suit any decor preferences. Whether you prefer sleek and modern aesthetics or vintage-inspired charm, there's a candle warmer light to complement your home's interior design. From elegant ceramic warmers to rustic lantern-style models, the versatility of candle warmer lights allows you to elevate your space with both functionality and style.<\/p>"
+          }
+        },
+        "richtext_LXgxnr": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Multi-Purpose Use<\/strong><\/p><p>Beyond their primary function of warming candles, candle warmer lights offer additional versatility in their use. Many models feature removable wax dishes that can be used to melt scented wax melts or essential oils, providing a customizable aromatherapy experience. Some candle warmer lights even double as decorative accent pieces when not in use, adding visual interest to tabletops, shelves, or mantels.<\/p>"
+          }
+        },
+        "richtext_WxcPnU": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>Environmentally Friendly<\/strong><\/p><p>In an era where sustainability is paramount, candle warmer lights offer an environmentally friendly alternative to traditional candles. By eliminating the need for disposable candle wicks and containers, candle warmer lights reduce waste and minimize their ecological impact. Additionally, since they use electricity instead of burning fuel, candle warmer lights produce fewer greenhouse gas emissions, making them a greener choice for eco-conscious consumers.<\/p>"
+          }
+        },
+        "richtext_TCMVNk": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>In conclusion, candle warmer lights offer a myriad of benefits that combine the charm of traditional candles with modern convenience and safety. From enhanced safety and even wax melting to extended burn time and versatile design options, candle warmer lights are illuminating homes with their practicality and style. Whether you're looking to create a cozy ambiance, indulge in aromatherapy, or elevate your decor, candle warmer lights are a must-have addition to any home.<\/p><p>So why not brighten up your space and experience the warmth and glow of candlelight in a safer and more efficient way with candle warmer lights? <\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "richtext_efjXQ4",
+        "richtext_xPhmQV",
+        "richtext_phhFj3",
+        "richtext_TfN9aD",
+        "richtext_LXgxnr",
+        "richtext_WxcPnU",
+        "richtext_TCMVNk"
+      ],
+      "settings": {
+        "cta_text": "Shop Wall Panels",
+        "cta_link": "shopify:\/\/collections\/wall-panels"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_4XA4YB",
+    "article-body",
+    "our-promise"
+  ]
+}

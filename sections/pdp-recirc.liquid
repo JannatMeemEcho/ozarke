@@ -1,0 +1,48 @@
+{% assign products = ''  %}
+
+{% if page.handle == 'consultation' %}
+  {% assign products = collections['outdoor-lighting'].products  %}
+{% elsif recommendations.products and recommendations.products.size > 0 %}
+  {% assign products = recommendations.products %}
+{% endif %}
+
+
+<div class="c-40" id="recommended-products" data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&product_id={{ product.id }}&limit=8&intent=related">
+    <h3>{{ section.settings.heading }}</h3>
+    <div class="slider drag-cursor no-loop links-inside">
+        <div class="slides">
+            <div class="inner">
+                {%- for thisProduct in products -%}
+                    {%- assign hide_from_search = thisProduct.metafields.custom.hide_from_search -%}
+                    {%- if hide_from_search != true -%}
+                        {% render 'product-card', cardProduct: thisProduct %}
+                    {%- endif -%}
+                {%- endfor -%}
+            </div>
+        </div>
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+    </div>
+</div>
+
+
+{% schema %}
+{
+  "name": "PDP Product Recirculation",
+  "tag": "section",
+  "class": "pdp-recirc mw",
+  "settings": [
+    {
+      "id": "heading",
+      "type": "text",
+      "label": "Heading"
+    }
+  ],
+  "presets": [
+    {
+      "name": "PDP Product Recirculation"
+    }
+  ]
+}
+{% endschema %}

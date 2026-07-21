@@ -1,0 +1,141 @@
+<div class="c-40">
+    <div class="top">
+        <h1 id="entrance-header">{{ section.settings.header }}</h1>
+        <div class="left">
+            {% if section.settings.text_1 != blank %}
+                <p>{{ section.settings.text_1 }}</p>
+            {% endif %}
+            <div>
+                {% if section.settings.promo_image != blank %}
+                  {% if section.settings.promo_link != blank %}
+                  <a href="{{ section.settings.promo_link }}" class="promo-link">
+                    <img class="preload-critical" {% if section.settings.promo_image.alt %} alt="{{ section.settings.promo_image.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.promo_image | image_url: width: 600 }}">
+                  </a>
+                  {% else %}
+                    <img class="preload-critical" {% if section.settings.promo_image.alt %} alt="{{ section.settings.promo_image.alt }}"{% endif %} data-preload-desktop="https:{{ section.settings.promo_image | image_url: width: 600 }}">
+                  {% endif %}
+                  {% endif %}
+                {% if section.settings.below_image_text != blank  %}
+                    <p>{{ section.settings.below_image_text }}</p>
+                {% else %}
+                    {% if section.settings.text_2 != blank  %}
+                        <p>{{ section.settings.text_2 }}</p>
+                    {% endif %}
+                    {% if section.settings.promo_code != blank  %}
+                        <p id="coupon-text">{{ section.settings.promo_code }}</p>
+                    {% endif %}
+                {% endif %}
+            </div>
+        </div>
+    </div>
+    {% assign blockSize = section.blocks | size %}
+    {% if blockSize > 1 %}
+        <div class="slider autoplay no-drag-free no-loop-mobile">
+            <div class="slides">
+                <div class="inner">
+                    {% for block in section.blocks %}
+                        <div class="slide">
+                            <img class="preload-critical" {% if block.settings.image.alt %} alt="{{ block.settings.image.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image | image_url: width: 1800 }}" data-preload-mobile="https:{{ block.settings.image | image_url: width: 1800 }}">
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+            <div class="dots">
+                {% for block in section.blocks %}
+                    <button class="dot{% if forloop.first %} active{% endif %}"></button>
+                {% endfor %}
+            </div>
+        </div>
+    {% else %}
+        {% for block in section.blocks %}
+            <div class="slide">
+                <img class="preload-critical" {% if block.settings.image.alt %} alt="{{ block.settings.image.alt }}"{% endif %} data-preload-desktop="https:{{ block.settings.image | image_url: width: 1800 }}" data-preload-mobile="https:{{ block.settings.image | image_url: width: 1800 }}">
+            </div>
+        {% endfor %}
+    {% endif %}
+    <div class="text-wrapper">
+        <p>{{ section.settings.cta_header }}</p>
+        <a class="btn prefetch-inview" href="{{ section.settings.url }}">{{ section.settings.text }}</a>
+    </div>
+</div>
+
+{% schema %}
+{
+  "name": "Home hero",
+  "tag": "section",
+  "class": "home-hero mw",
+  "settings": [
+    {
+      "id": "header",
+      "type": "text",
+      "label": "Header"
+    },
+    {
+      "id": "text_1",
+      "type": "text",
+      "label": "Optional Promo Text"
+    },
+    {
+      "id": "below_image_text",
+      "type": "text",
+      "label": "Optional promo text two",
+      "info": "Fill this in if not using a coupon code"
+    },
+    {
+      "id": "text_2",
+      "type": "text",
+      "label": "Optional Promo Code Header",
+      "info": "Fill this in if using a coupon code"
+    },
+    {
+      "id": "promo_code",
+      "type": "text",
+      "label": "Optional Promo Code",
+      "info": "Fill this in if using a coupon code"
+    },
+    {
+      "id": "promo_image",
+      "type": "image_picker",
+      "label": "Optional Promo Image"
+    },
+    {
+      "id": "promo_link",
+      "type": "url",
+      "label": "Optional Promo URL"
+    },
+    {
+      "id": "cta_header",
+      "type": "text",
+      "label": "CTA header"
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "label": "CTA Text"
+    },
+    {
+      "id": "url",
+      "type": "text",
+      "label": "CTA Link"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Slides",
+      "type": "slides",
+      "settings": [
+        {
+          "id": "image",
+          "type": "image_picker",
+          "label": "Slider Image"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Home Hero"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,392 @@
+<div class="c-40">
+    {% for block in section.blocks %}
+        {% case block.type %}
+            {% when 'title_drawers' %}
+                <div class="title-drawers">
+                    <h2 class="header">{{ block.settings.title }}</h2>
+                    <div class="right">
+                        <div class="drawer">
+                            <div class="title">{{ block.settings.drawer_title_1 }}<span>+</span></div>
+                            <div class="drawer-items">
+                                <p>{{ block.settings.drawer_text_1 }}</p>
+                            </div>
+                        </div>
+                        <div class="drawer">
+                            <div class="title">{{ block.settings.drawer_title_2 }}<span>+</span></div>
+                            <div class="drawer-items">
+                                <p>{{ block.settings.drawer_text_2 }}</p>
+                            </div>
+                        </div>
+                        <div class="drawer">
+                            <div class="title">{{ block.settings.drawer_title_3 }}<span>+</span></div>
+                            <div class="drawer-items">
+                                <p>{{ block.settings.drawer_text_3 }}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        {% endcase %}
+        {% case block.type %}
+            {% when 'title_list_copy' %}
+            <div class="title-list-copy">
+                <h3>{{ block.settings.title }}</h3>
+                <div class="list right">
+                    <div class="list-item">
+                        <p>{{ block.settings.left_item_1 }}</p>
+                        <p>{{ block.settings.right_item_1 }}</p>
+                    </div>
+                    <div class="list-item">
+                        <p>{{ block.settings.left_item_2 }}</p>
+                        <p>{{ block.settings.right_item_2 }}</p>
+                    </div>
+                    <div class="list-item">
+                        <p>{{ block.settings.left_item_3 }}</p>
+                        <p>{{ block.settings.right_item_3 }}</p>
+                    </div>
+                    {% if block.settings.left_item_4 != blank %}
+                        <div class="list-item">
+                            <p>{{ block.settings.left_item_4 }}</p>
+                            <p>{{ block.settings.right_item_4 }}</p>
+                        </div>
+                    {% endif %}
+                    {% if block.settings.left_item_5 != blank %}
+                        <div class="list-item">
+                            <p>{{ block.settings.left_item_5 }}</p>
+                            <p>{{ block.settings.right_item_5 }}</p>
+                        </div>
+                    {% endif %}
+                    {% if block.settings.left_item_6 != blank  %}
+                        <div class="list-item">
+                            <p>{{ block.settings.left_item_6 }}</p>
+                            <p>{{ block.settings.right_item_6 }}</p>
+                        </div>
+                    {% endif %}
+                    <div class="rich-text">{{ block.settings.copy }}</div>
+                </div>
+            </div>
+        {% endcase %}
+        {% case block.type %}
+            {% when 'title_list_cta' %}
+            <div class="title-list-cta">
+                <h3>{{ block.settings.title }}</h3>
+                <div class="list right">
+                        <div class="list-item">
+                            <p>{{ block.settings.left_item_1 }}</p>
+                            <p>{{ block.settings.right_item_1 }}</p>
+                        </div>
+                        <div class="list-item">
+                            <p>{{ block.settings.left_item_2 }}</p>
+                            <p>{{ block.settings.right_item_2 }}</p>
+                        </div>
+                        <div class="list-item">
+                            <p>{{ block.settings.left_item_3 }}</p>
+                            <p>{{ block.settings.right_item_3 }}</p>
+                        </div>
+                    {% if block.settings.left_item_4 != blank %}
+                        <div class="list-item">
+                            <p>{{ block.settings.left_item_4 }}</p>
+                            <p>{{ block.settings.right_item_4 }}</p>
+                        </div>
+                    {% endif %}
+                    {% if block.settings.left_item_5 != blank %}
+                        <div class="list-item">
+                            <p>{{ block.settings.left_item_5 }}</p>
+                            <p>{{ block.settings.right_item_5 }}</p>
+                        </div>
+                    {% endif %}
+                    {% if block.settings.left_item_6 != blank  %}
+                        <div class="list-item">
+                            <p>{{ block.settings.left_item_6 }}</p>
+                            <p>{{ block.settings.right_item_6 }}</p>
+                        </div>
+                    {% endif %}
+                    <button class="btn activate-rewards">Redeem Points</button>
+                </div>
+            </div>
+        {% endcase %}
+        {% case block.type %}
+            {% when 'marquee' %}
+                {% if block.settings.marquee_text != blank  %}
+                <div class="marquee">
+                    <div class="inner" data-dur="{{ block.settings.marquee_duration }}" data-mobile-dur="{{ block.settings.marquee_duration_mob }}">
+                        <div class="group">
+                            <p>{{ block.settings.marquee_text }}</p>
+                        </div>
+                        <div class="group" aria-hidden="true">
+                            <p>{{ block.settings.marquee_text }}</p>
+                        </div>
+                    </div>
+                </div>
+                {% endif %}
+        {% endcase %}
+        {% case block.type %}
+            {% when 'reward_banner' %}
+                <div class="yotpo-widget-instance" data-yotpo-instance-id="1028020"></div>
+        {% endcase %}
+    {% endfor %}
+  </div>
+
+{% schema %}
+    {
+        "name": "Rewards main",
+        "tag": "section",
+        "class": "rewards-main mw",
+        "blocks": [
+            {
+                "name": "Title + drawers",
+                "type": "title_drawers",
+                "settings": [
+                    {
+                        "id": "title",
+                        "type": "text",
+                        "label": "Title"
+                    },
+                    {
+                        "id": "drawer_title_1",
+                        "type": "text",
+                        "label": "Drawer title"
+                    },
+                    {
+                        "id": "drawer_text_1",
+                        "type": "text",
+                        "label": "Drawer text"
+                    },
+                    {
+                        "id": "drawer_title_2",
+                        "type": "text",
+                        "label": "Drawer title"
+                    },
+                    {
+                        "id": "drawer_text_2",
+                        "type": "text",
+                        "label": "Drawer text"
+                    },
+                    {
+                        "id": "drawer_title_3",
+                        "type": "text",
+                        "label": "Drawer title"
+                    },
+                    {
+                        "id": "drawer_text_3",
+                        "type": "text",
+                        "label": "Drawer text"
+                    }
+                ]
+            },
+            {
+                "name": "Title + list + copy",
+                "type": "title_list_copy",
+                "settings": [
+                    {
+                        "id": "title",
+                        "type": "text",
+                        "label": "Title"
+                    },
+                    {
+                        "id": "left_item_1",
+                        "type": "text",
+                        "label": "Left item"
+                    },
+                    {
+                        "id": "right_item_1",
+                        "type": "text",
+                        "label": "Right item"
+                    },
+                    {
+                        "id": "left_item_2",
+                        "type": "text",
+                        "label": "Left item"
+                    },
+                    {
+                        "id": "right_item_2",
+                        "type": "text",
+                        "label": "Right item"
+                    },
+                    {
+                        "id": "left_item_3",
+                        "type": "text",
+                        "label": "Left item"
+                    },
+                    {
+                        "id": "right_item_3",
+                        "type": "text",
+                        "label": "Right item"
+                    },
+                    {
+                        "id": "left_item_4",
+                        "type": "text",
+                        "label": "Left item"
+                    },
+                    {
+                        "id": "right_item_4",
+                        "type": "text",
+                        "label": "Right item"
+                    },
+                    {
+                        "id": "left_item_5",
+                        "type": "text",
+                        "label": "Left item"
+                    },
+                    {
+                        "id": "right_item_5",
+                        "type": "text",
+                        "label": "Right item"
+                    },
+                    {
+                        "id": "left_item_6",
+                        "type": "text",
+                        "label": "Left item"
+                    },
+                    {
+                        "id": "right_item_6",
+                        "type": "text",
+                        "label": "Right item"
+                    },
+                    {
+                        "id": "copy",
+                        "type": "richtext",
+                        "label": "Copy"
+                    }
+                ]
+            },
+            {
+                "name": "Title + list + CTA",
+                "type": "title_list_cta",
+                "settings": [
+                    {
+                        "id": "title",
+                        "type": "text",
+                        "label": "Title"
+                    },
+                    {
+                        "id": "left_item_1",
+                        "type": "text",
+                        "label": "Left item"
+                    },
+                    {
+                        "id": "right_item_1",
+                        "type": "text",
+                        "label": "Right item"
+                    },
+                    {
+                        "id": "left_item_2",
+                        "type": "text",
+                        "label": "Left item"
+                    },
+                    {
+                        "id": "right_item_2",
+                        "type": "text",
+                        "label": "Right item"
+                    },
+                    {
+                        "id": "left_item_3",
+                        "type": "text",
+                        "label": "Left item"
+                    },
+                    {
+                        "id": "right_item_3",
+                        "type": "text",
+                        "label": "Right item"
+                    },
+                    {
+                        "id": "left_item_4",
+                        "type": "text",
+                        "label": "Left item"
+                    },
+                    {
+                        "id": "right_item_4",
+                        "type": "text",
+                        "label": "Right item"
+                    },
+                    {
+                        "id": "left_item_5",
+                        "type": "text",
+                        "label": "Left item"
+                    },
+                    {
+                        "id": "right_item_5",
+                        "type": "text",
+                        "label": "Right item"
+                    },
+                    {
+                        "id": "left_item_6",
+                        "type": "text",
+                        "label": "Left item"
+                    },
+                    {
+                        "id": "right_item_6",
+                        "type": "text",
+                        "label": "Right item"
+                    },
+                    {
+                        "id": "cta_url",
+                        "type": "text",
+                        "label": "CTA Url"
+                    }
+                ]
+            },
+            {
+                "name": "Marquee",
+                "type": "marquee",
+                "settings": [
+                    {
+                        "id": "marquee_duration",
+                        "type": "text",
+                        "label": "Marquee duration"
+                      },
+                      {
+                        "id": "marquee_duration_mob",
+                        "type": "text",
+                        "label": "Marquee duration mobile"
+                      },
+                      {
+                        "id": "marquee_text",
+                        "type": "text",
+                        "label": "Marquee Text"
+                      }
+                ]
+            },
+            {
+                "name": "Reward banner",
+                "type": "reward_banner",
+                "settings": [
+                    {
+                        "id": "header",
+                        "type": "text",
+                        "label": "Header"
+                    },
+                    {
+                        "id": "copy",
+                        "type": "text",
+                        "label": "Copy"
+                    },
+                    {
+                        "id": "coin_1",
+                        "type": "image_picker",
+                        "label": "Coin"
+                    },
+                    {
+                        "id": "coin_2",
+                        "type": "image_picker",
+                        "label": "Coin"
+                    },
+                    {
+                        "id": "coin_3",
+                        "type": "image_picker",
+                        "label": "Coin"
+                    },
+                    {
+                        "id": "coin_4",
+                        "type": "image_picker",
+                        "label": "Coin"
+                    }
+                ]
+            }
+        ],
+        "presets": [
+            {
+                "name": "Rewards main"
+            }
+        ]
+    }
+{% endschema %}

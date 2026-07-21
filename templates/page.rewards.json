@@ -1,0 +1,144 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "text-image-hero": {
+      "type": "text-image-hero",
+      "settings": {
+        "header": "Rewards",
+        "text": "<p>Join the Club. Become a member to earn points and exclusive rewards every time you shop.</p>",
+        "btn_text": "Scroll for more.",
+        "hero_image": "shopify://shop_images/rewards.jpg",
+        "hero_image_mobile": "shopify://shop_images/rewards.jpg"
+      }
+    },
+    "rewards-main": {
+      "type": "rewards-main",
+      "blocks": {
+        "title_drawers_EzVwDB": {
+          "type": "title_drawers",
+          "settings": {
+            "title": "How it works",
+            "drawer_title_1": "Sign Up",
+            "drawer_text_1": "Create an account and get 100 points.",
+            "drawer_title_2": "Earn Points",
+            "drawer_text_2": "Earn points every time you shop.",
+            "drawer_title_3": "Get Rewarded",
+            "drawer_text_3": "Redeem your points for exclusive discounts."
+          }
+        },
+        "marquee_Qemp3w": {
+          "type": "marquee",
+          "settings": {
+            "marquee_duration": "20",
+            "marquee_duration_mob": "25",
+            "marquee_text": "Earning Points is Easy"
+          }
+        },
+        "title_list_copy_fqgbn9": {
+          "type": "title_list_copy",
+          "settings": {
+            "title": "Points Awarded",
+            "left_item_1": "Buy something",
+            "right_item_1": "Spend $1, get 1 point",
+            "left_item_2": "Celebrate your birthday",
+            "right_item_2": "100 points",
+            "left_item_3": "Create an account",
+            "right_item_3": "100 points",
+            "left_item_4": "Follow us on TikTok",
+            "right_item_4": "25 points",
+            "left_item_5": "Follow us on Facebook",
+            "right_item_5": "25 points",
+            "left_item_6": "",
+            "right_item_6": "",
+            "copy": "<p>What you earn with your points</p><p>Redeeming points is easy, too. Just click or tap Redeem My Points, then copy and paste your code at checkout.</p>"
+          }
+        },
+        "title_list_cta_rMAVda": {
+          "type": "title_list_cta",
+          "settings": {
+            "title": "Redemption",
+            "left_item_1": "$5 off",
+            "right_item_1": "250 points",
+            "left_item_2": "$10 off",
+            "right_item_2": "500 points",
+            "left_item_3": "$20 off",
+            "right_item_3": "1000 points",
+            "left_item_4": "$30 off",
+            "right_item_4": "1500 points",
+            "left_item_5": "$40 off",
+            "right_item_5": "2000 points",
+            "left_item_6": "$50 off",
+            "right_item_6": "2500 points",
+            "cta_url": "Redeem Points"
+          }
+        },
+        "reward_banner_CLPi7R": {
+          "type": "reward_banner",
+          "settings": {
+            "header": "Give 10%, Get $10",
+            "copy": "Give your friends 10% off their first order of $100 or more and get $10 (in points) for each successful referral.",
+            "coin_1": "shopify://shop_images/coin-1.png",
+            "coin_2": "shopify://shop_images/coin-2.png",
+            "coin_3": "shopify://shop_images/coin-3.png",
+            "coin_4": "shopify://shop_images/coin-4.png"
+          }
+        }
+      },
+      "block_order": [
+        "title_drawers_EzVwDB",
+        "marquee_Qemp3w",
+        "title_list_copy_fqgbn9",
+        "title_list_cta_rMAVda",
+        "reward_banner_CLPi7R"
+      ],
+      "settings": {}
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "text-image-hero",
+    "rewards-main",
+    "our-promise"
+  ]
+}

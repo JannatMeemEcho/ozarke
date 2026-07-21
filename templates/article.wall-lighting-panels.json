@@ -1,0 +1,89 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_xkYiaY": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "promo_image": "shopify://shop_images/outdoor-light.jpg",
+        "intro_text": ""
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_JfGMNa": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<h2>The Future of Wall Lighting in 2026</h2><p>The world of wall lights is evolving rapidly, and 2026 promises to bring even more innovative designs and functional options. Whether you're looking to update your space with decorative wall lighting or want to integrate wall panels with lighting, the possibilities are endless. This 2026 style guide will walk you through the latest trends and help you make the best choices for your home.</p><h2>Section 1: Wall Lights – A Modern Touch for Every Room</h2><h3>Top Wall Lighting Designs in 2026</h3><p>In 2026, wall lights are more than just functional; they are statement pieces. From sleek minimalist designs to bold, artistic fixtures, wall lights are now a core part of home decor. Popular styles this year include integrated LED lighting, which provides both style and energy efficiency, and sconce lighting, perfect for creating a cozy ambiance in bedrooms, living rooms, and hallways.</p><p><strong>Trendy Wall Lighting Features:</strong></p><ul><li>Minimalist LED Wall Lights: Clean lines, energy-efficient, and space-saving.<br/><br/></li><li>Adjustable Wall Sconces: Versatile lighting that can highlight specific areas.<br/><br/></li><li>Smart Wall Lighting: Lights that work with your Alexa or Google Home for easy control.<br/><br/></li></ul><p><em>Internal Links</em>:<a href=\"https://ozarke.com/collections/wall-lighting\"> <span style=\"text-decoration:underline\">Wall Lighting Collection</span></a>, How to Choose Wall Lights for Every Room.</p><h2>Section 2: Wall Panels with Built-in Lighting – The Future of Functional Design</h2><h3>Wall Panels with Lighting: Combining Function and Style</h3><p>As we move into 2026, wall panels with built-in lighting are taking the design world by storm. These panels not only enhance your space with ambient lighting, but they also serve as functional decor. LED wall panels are a game-changer for those looking to add dynamic lighting effects to their living rooms, home theaters, or offices. These versatile panels can be installed seamlessly on walls, providing both lighting and texture.</p><h3>Why Choose Wall Panels with Built-in Lighting?</h3><ul><li>Space-Saving: Perfect for small apartments or rooms where every inch counts.<br/><br/></li><li>Ambient Lighting: Ideal for creating mood lighting without the need for additional fixtures.<br/><br/></li><li>Customizable: Available in various designs and sizes, offering a personalized touch for your walls.<br/><br/></li></ul><p><em>Internal Links</em>:<a href=\"https://ozarke.com/collections/wall-panels\"> <span style=\"text-decoration:underline\">Wall Panels Collection</span></a>,<a href=\"https://ozarke.com/collections/wall-lighting\"> <span style=\"text-decoration:underline\">Wall Lighting Collection</span></a>.</p><h2>Section 3: How to Choose the Right Wall Lights for Every Room</h2><h3>Choosing the Best Wall Lights for Your Bedroom, Hallway, and More</h3><p>Choosing the right wall lighting can be overwhelming with so many options available. In 2026, wall lighting should fit seamlessly with the function and ambiance of each room. Here’s a quick guide to selecting the best wall lights for every room:</p><ul><li>Bedroom Wall Lighting: Soft, adjustable sconces or dimmable wall lights are perfect for creating a relaxing environment.<br/><br/></li><li>Hallway Wall Lighting: Linear wall lamps or pendant lights can add both style and practical illumination for long hallways.<br/><br/></li><li>Living Room Wall Lighting: Statement wall sconces or integrated LED panels to accentuate artwork and create cozy spaces.<br/><br/></li></ul><p><em>Internal Links</em>:<a href=\"https://ozarke.com/collections/wall-lighting\"> <span style=\"text-decoration:underline\">Wall Lighting Collection</span></a>, How to Choose the Right Wall Lights for Every Room.</p><h2>Section 4: Wall Sconces vs. Wall Panels – Which Should You Choose?</h2><h3>Wall Sconces or Wall Panels: A Comparison</h3><p>When it comes to wall lighting, the choice often comes down to wall sconces vs. wall panels. Both have their benefits depending on the desired effect.</p><ul><li>Wall Sconces: Ideal for accent lighting and creating a classic look. They work great in bedrooms, bathrooms, and entryways.<br/><br/></li><li>Wall Panels: For a modern aesthetic and functional lighting, wall panels with integrated lighting are perfect. They provide even illumination and are highly customizable for any space.<br/><br/></li></ul><p><strong>Which Should You Choose?</strong> If you want flexible lighting and an artistic touch, go for wall sconces. For energy-efficient, customizable lighting, wall panels are the way to go.</p><p><em>Internal Links</em>:<a href=\"https://ozarke.com/collections/wall-lighting\"> <span style=\"text-decoration:underline\">Wall Sconces</span></a>,<a href=\"https://ozarke.com/collections/wall-panels\"> <span style=\"text-decoration:underline\">Wall Panels Collection</span></a>.</p><h2>Conclusion: Embrace the Future of Wall Lighting in 2026</h2><p>The future of wall lighting in 2026 is all about blending form and function. Whether you choose wall sconces, LED wall panels, or smart wall lighting, there are endless ways to transform your space. Stay ahead of the trends and make your home more stylish, functional, and energy-efficient with the right lighting solutions.</p>"
+          }
+        },
+        "images_6Xgc8m": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "small_img_1": "shopify://shop_images/outdoor-light-3.jpg",
+            "small_img_2": "shopify://shop_images/outdoor-light-2.jpg",
+            "big_img": "shopify://shop_images/outdoor-light.jpg",
+            "caption": "Picture your living room with these teak acoustic wall slats...gorgeous right?"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_JfGMNa",
+        "images_6Xgc8m"
+      ],
+      "settings": {
+        "cta_text": "Shop Outdoor Lighting",
+        "cta_link": "shopify://collections/outdoor-lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_xkYiaY",
+    "article-body",
+    "our-promise"
+  ]
+}

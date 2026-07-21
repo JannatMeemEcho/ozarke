@@ -1,0 +1,48 @@
+<div class="c-40">
+  <div class="title-form">
+    <h2>{{ section.settings.header }}</h2>
+    {% for block in section.blocks %}
+      {%- case block.type -%}
+        {%- when '@app' -%}
+          <div class="left">
+            {% render block %}
+          </div>
+      {% endcase %}
+    {% endfor %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Contact main",
+  "tag": "section",
+  "class": "contact-main mw",
+  "settings": [
+    {
+      "id": "header",
+      "type": "text",
+      "label": "Header"
+    },
+    {
+      "type": "text",
+      "id": "top_empty",
+      "label": "Top empty image"
+    },
+    {
+      "type": "text",
+      "id": "bottom_empty",
+      "label": "Bottom empty image"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "@app"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Contact main"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,41 @@
+<div class="header-wrapper c-40 no-blend-dist">
+  <h1 id="entrance-header">{{ page.title }}</h1>
+</div>
+<div class="body c-40">
+  <div class="subheader">{{ page.metafields.custom.large_intro_text }}</div>
+  <div class="rich-text">
+    {{ page.content }}
+  </div>
+</div>
+
+
+{% schema %}
+{
+  "name": "Utility page",
+  "tag": "section",
+  "class": "utility-page",
+  "blocks": [
+    {
+      "name": "Text block",
+      "type": "text_block",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "copy",
+          "label": "Copy"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Utility page"
+    }
+  ]
+}
+{% endschema %}

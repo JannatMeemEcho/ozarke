@@ -1,0 +1,244 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_KQQbR7": {
+      "type": "article-hero",
+      "settings": {
+        "promo_image": "shopify:\/\/shop_images\/article-promo.jpg",
+        "intro_text": "Wall lights are more than just a practical necessity—they’re the perfect way to inject some personality, warmth, and even a touch of drama into your home. Whether you’re looking to brighten up a dark corner, highlight some artwork, or just add a little ambiance, the right wall light can totally transform a room. The best part? They come in all kinds of styles to match your vibe."
+      }
+    },
+    "article-body": {
+      "type": "article-body",
+      "blocks": {
+        "richtext_PgzR6i": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>In this blog, we've rounded up the top 10 wall lights from Ozarke that cater to every style and budget. From timeless classics to bold statement pieces, you’re bound to find something that’ll make your walls—and your entire room—shine. Let’s dive in and find the perfect fit for your space!<\/p>"
+          }
+        },
+        "richtext_BkGMyT": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>The Minimalist Marvel: Linear Minimalist and Modern Wall Lamp<\/strong><\/p><p>For those who embrace clean lines and minimalist aesthetics, the <a href=\"https:\/\/ozarke.com\/products\/minimalist-linear-wall-lamp-led-atmosphere-lighting-works-with-alexa-1\" title=\"Linear Minimalist Indoor Wall Light\"><strong>Linear Minimalist and Modern Wall Lamp<\/strong><\/a><strong> <\/strong>is a dream come true. The warm, inviting glow is perfect for creating a cozy atmosphere, whether it’s in your bedroom, living room, or hallway. Its neutral design allows it to blend seamlessly with various decor styles, while its functionality adds value to any room.<\/p>"
+          }
+        },
+        "images_ymWgRf": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "big_img": "shopify:\/\/shop_images\/ozarke-minimalist-home-interior-lighting-blog-1_480x480_35ceffba-0ab4-4f7b-a717-fc4a0a3ad9e0.webp",
+            "caption": " How to Style: Install it in pairs to create a stylish and classy ambiance. The warm glow makes it perfect for relaxing evenings, and its understated design ensures it complements any modern space."
+          }
+        },
+        "richtext_NGK6wM": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>The Outdoor Elegance: Svelte Outdoor Linear Wall Lamp (IP65)<\/strong><\/p><p>Durable, sleek, and weather-resistant, the<strong> <\/strong><a href=\"https:\/\/ozarke.com\/products\/new-outdoor-minimalist-linear-wall-lamp-led-atmosphere\"><strong>Svelte Outdoor Linear Wall Lamp<\/strong><\/a> is the perfect choice for enhancing your outdoor spaces. Its linear design brings a modern edge to your patio, entryway, or garden. Crafted for outdoor use, this fixture is as practical as it is stylish, offering a polished finish that complements contemporary architecture.<\/p>"
+          }
+        },
+        "images_ND94r7": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "big_img": "shopify:\/\/shop_images\/ozarke-minimalist-home-outdoor-lighting-blog-3_480x480_424125e7-6ec2-41c5-931b-c69b8b6cc462.webp",
+            "caption": "How to Style: Frame your front door with these lights for an inviting entrance, or use them along your garden pathway to highlight landscaping features while ensuring safety."
+          }
+        },
+        "richtext_mWUBrG": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>The Timeless Classic: Modern Minimalist Round Wall Sconce<\/strong><\/p><p>This wall sconce proves that simplicity never goes out of style. With its round shape and clean lines, the <a href=\"https:\/\/ozarke.com\/products\/minimalist-wall-lamp-led-light-scone-2\" title=\"Minimalist Round Wall Sconce Product Page\"><strong>Modern Minimalist Round Wall Sconce<\/strong><\/a> is a versatile addition to any decor. It provides a soft, diffused glow that enhances the ambiance of any room while complementing both modern and traditional interiors.<\/p>"
+          }
+        },
+        "images_Q9e8Np": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "big_img": "shopify:\/\/shop_images\/ozarke-minimalist-home-indoor-lighting-blog-4_480x480_d7c74521-86c1-4a64-a1e5-3ddc1bce5dfd.webp",
+            "caption": "How to Style: Install it in a gallery wall to illuminate your favorite art pieces or use it as a bedside lamp for a cozy, contemporary look."
+          }
+        },
+        "richtext_GtnCbD": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>The Double Glow: Dual Globe Wall Sconce<\/strong><\/p><p>If you want a fixture which adds sophistication to your space, <a href=\"https:\/\/ozarke.com\/products\/dual-glow-wall-sconce\" title=\"Dual Glow Wall Sconce Indoor Lighting Product Page\"><strong>this is your pick<\/strong><\/a><strong>.<\/strong> Its symmetrical design is perfect for creating balance and harmony in your interiors, while the sleek metallic accents provide a modern edge. <\/p>"
+          }
+        },
+        "images_nWdKFY": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "big_img": "shopify:\/\/shop_images\/ozarke-minimalist-home-indoor-lighting-blog-6_480x480_8735cfba-7017-4bcc-8d1a-ad0b04e16586.webp",
+            "caption": "How to Style: Place it in your bathroom for a polished look, or place it in your dining area to create a cozy and intimate atmosphere. Its timeless design ensures it works effortlessly with both modern and classic decor."
+          }
+        },
+        "richtext_kWpHqW": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>The Favorite Modern Accent- Linear Glow Lamp<\/strong><\/p><p>The<strong> <\/strong><a href=\"https:\/\/ozarke.com\/products\/linear-glow-lamp\" title=\"Linear Glow Lamp Product Page - Indoor Lighting\"><strong>Linear Glow Lamp<\/strong><\/a> combines minimalist design with high functionality, making it a top pick for anyone looking to elevate their space. With its sleek, long silhouette and soft, ambient glow, this wall light is perfect for creating a calming atmosphere in any room. Its versatility allows it to blend seamlessly with various interior styles, from modern industrial to Scandinavian chic.<\/p>"
+          }
+        },
+        "images_37YYi4": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "big_img": "shopify:\/\/shop_images\/ozarke-minimalist-home-indoor-lighting-blog-7_480x480_e7f4c7b3-c39d-4d49-91dc-ba4a532bcee5.webp",
+            "caption": "How to Style: Place the lamp above a light wood console table or in a bedroom for a soft, Scandinavian aesthetic. Keep the palette light and airy with whites and pastels to complement the lamp’s natural glow."
+          }
+        },
+        "richtext_PnmgBn": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>The Energy-efficient Light- Aero Led Wall Lamp<\/strong><\/p><p>The<strong> <\/strong><a href=\"https:\/\/ozarke.com\/products\/aero-led-wall-lamp\" title=\"Aero Indoor Wall Lamp Product Page\"><strong>Aero LED Wall Light<\/strong><\/a> is a must-have for anyone looking to combine style and practicality. With its slim profile and integrated LED design, it provides a bright, even glow without worrying about high energy costs! This wall light’s clean, minimalist design makes it perfect for contemporary spaces, and its subtle elegance suits everything from living rooms to home offices and even hallways.<\/p>"
+          }
+        },
+        "images_Jf9RAG": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "big_img": "shopify:\/\/shop_images\/ozarke-minimalist-home-_indoor-lighting-blog-8_480x480_ccd3c269-7540-414f-a8cb-ff7c78a2e478.webp",
+            "caption": "How to Style: The Aero LED Wall Light works wonders as an accent light in your living room or bedroom. Mount it in your wall for a minimalist, contemporary vibe."
+          }
+        },
+        "richtext_8UnRE9": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>The Showstopper- Leger Modern Sconce Wall<\/strong><\/p><p>If you're looking for a lighting piece that’s sleek and modern but still super functional, the <a href=\"https:\/\/ozarke.com\/products\/leger-minimalist-black-gold-white-wall-lamp-led-light-sconce\" title=\"Leger Wall Indoor Lighting Lamp Product Page\"><strong>Leger Modern Sconce Wall Lighting<\/strong><\/a> is your go-to. With its clean lines and sleek design, this sconce adds an elegant touch to any space. Its simple, yet bold appearance makes it a standout piece that fits effortlessly into modern and contemporary interiors.<\/p>"
+          }
+        },
+        "images_NrFF9X": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "big_img": "shopify:\/\/shop_images\/ozarke-minimalist-home-_indoor-lighting-blog-9_480x480_42f4970a-0457-4164-8923-122e14d6edec.webp",
+            "caption": "How to Style: Place this sconce in living rooms or hallways for a contemporary touch. Pair it with neutral tones and minimalist furniture for that clean, modern vibe."
+          }
+        },
+        "richtext_Mkqtdr": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>The Scandinavian Charm: Nordic Luxury Wall Light<\/strong><\/p><p>With its sleek design and elegant finish, the <a href=\"https:\/\/ozarke.com\/products\/nordic-moon-wall-light\" title=\"Indoor Wall Lighting-Nordic Moon Product Page\"><strong>Nordic Luxury Wall Ligh<\/strong>t<\/a> gives a vibe of understated luxury to any room. With its soft, warm glow, it makes your space feel cozy and inviting—perfect for the living room, bedroom, or even your entryway.<\/p>"
+          }
+        },
+        "images_3ABTqK": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "big_img": "shopify:\/\/shop_images\/ozarke-minimalist-home-_indoor-lighting-blog-10_480x480_559062a8-7bc4-4fa6-bee9-a66558da4bb3.webp",
+            "caption": "How to Style: Install this light above a console table or in the hallway to make a stylish first impression. It’ll brighten up the space while giving it an elegant, welcoming atmosphere."
+          }
+        },
+        "richtext_73MgfF": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>The Italian Glam: Magic in Milan Wall Sconce<\/strong><\/p><p>Add a little Italian flair to your home with the<a href=\"https:\/\/ozarke.com\/products\/magic-in-milan-wall-sconce-1\" title=\"Indoor Wall Light-Magic In Milan Wall Sconce Product Page\"> <strong>Magic in Milan Wall Sconce<\/strong><\/a>. This stylish piece captures the essence of Milan’s chic, sophisticated vibe while offering a bold yet elegant design. With its sleek lines, modern finish, and eye-catching look, it’s the perfect addition to any room that needs a touch of glamour and grace.<\/p>"
+          }
+        },
+        "images_7FjQEz": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "big_img": "shopify:\/\/shop_images\/ozarke-minimalist-home-_indoor-lighting-blog-11_480x480_0d8fd58f-ee67-49a2-aa45-e9a73b4399fa.webp",
+            "caption": "How to Style: This wall sconce is perfect for creating a luxurious feel. Try placing it in between doors or in hallways to achieve a sophisticated, stylish touch."
+          }
+        },
+        "richtext_RXVYJC": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p><strong>The Celestial Piece- Nordic Moon Light<\/strong><\/p><p>Add a little bit of moonlit magic to your home with the<strong> <\/strong><a href=\"https:\/\/ozarke.com\/products\/nordic-moon-wall-light\" title=\"Nordic Indoor Moon Wall Light Product Page\"><strong>Nordic Moon Light<\/strong><\/a> by Ozarke. Inspired by the soft glow of the moon, this light gives off a calming, ambient vibe that's perfect for any room. Its simple, round shape and minimalist design make it an effortless fit for modern spaces. <\/p>"
+          }
+        },
+        "images_WcbXwU": {
+          "type": "images",
+          "settings": {
+            "big_right": false,
+            "big_img": "shopify:\/\/shop_images\/ozarke-minimalist-home-_indoor-lighting-blog-12_480x480_f1d3c085-f41a-4486-9468-5171e4fcd3a0.webp",
+            "caption": "How to Style: Place this light above your bedside table for a cozy, relaxing glow before bed. It’s also awesome in your living room or hallway for that perfect, calming atmosphere."
+          }
+        },
+        "richtext_CWVA3V": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<p>Wall lights are a simple but powerful way to transform a room, and with these stunning options, you’ll be able to light up your space in a way that’s as stylish as it is functional. So, go ahead and pick your favorite, and get ready to watch your home shine! Happy decorating!<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_PgzR6i",
+        "richtext_BkGMyT",
+        "images_ymWgRf",
+        "richtext_NGK6wM",
+        "images_ND94r7",
+        "richtext_mWUBrG",
+        "images_Q9e8Np",
+        "richtext_GtnCbD",
+        "images_nWdKFY",
+        "richtext_kWpHqW",
+        "images_37YYi4",
+        "richtext_PnmgBn",
+        "images_Jf9RAG",
+        "richtext_8UnRE9",
+        "images_NrFF9X",
+        "richtext_Mkqtdr",
+        "images_3ABTqK",
+        "richtext_73MgfF",
+        "images_7FjQEz",
+        "richtext_RXVYJC",
+        "images_WcbXwU",
+        "richtext_CWVA3V"
+      ],
+      "settings": {
+        "cta_text": "Shop Lightning",
+        "cta_link": "shopify:\/\/collections\/lighting"
+      }
+    },
+    "our-promise": {
+      "type": "our-promise",
+      "blocks": {
+        "bottom_text_UPLRed": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Free Worldwide Shipping",
+            "copy": "Everyone deserves access to high-quality home decor products, and our free shipping offer is just one way that we strive to make that a reality for as many people as possible."
+          }
+        },
+        "bottom_text_F7pKkK": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "World Class Customer Service",
+            "copy": "Connect with us whenever, however. Whether you prefer to speak with someone over the phone, chat with a live representative, or via email, we’re here to help."
+          }
+        },
+        "bottom_text_KLxaTY": {
+          "type": "bottom-text",
+          "settings": {
+            "title": "Easy Returns & Exchanges",
+            "copy": "We want you to love our products, but sometimes things just don’t work out. We get it. Our customer care team will always go above and beyond to make it right for you."
+          }
+        }
+      },
+      "block_order": [
+        "bottom_text_UPLRed",
+        "bottom_text_F7pKkK",
+        "bottom_text_KLxaTY"
+      ],
+      "settings": {
+        "header": "Our Promise"
+      }
+    }
+  },
+  "order": [
+    "article_hero_KQQbR7",
+    "article-body",
+    "our-promise"
+  ]
+}

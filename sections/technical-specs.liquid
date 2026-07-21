@@ -1,0 +1,34 @@
+{%- if product.metafields.custom.tech_specs != blank -%}
+    <div class="c-40 scroll-to-target">
+        <h3>Technical Specifications</h3>
+        <div class="inner">
+            <div class="left">{%- if product.metafields.custom.tech_specs_image != blank -%}<img class="preload" alt="{{ product.metafields.custom.tech_specs_image.alt }}" data-preload-desktop="https:{{ product.metafields.custom.tech_specs_image.value | image_url }}" data-preload-mobile="https:{{ product.metafields.custom.tech_specs_image.value | image_url }}">{%- endif -%}</div>
+            <div class="right">
+                {% assign techSpecs = product.metafields.custom.tech_specs.value %}
+                {% for techSpec in techSpecs %}
+                    <div class="list-block">
+                        <div class="title">{{ techSpec.spec_type.value }}</div>
+                        <div class="list">
+                            <div class="list-item" aria-hidden="true">{{ techSpec.spec_type.value }}</div>
+                            {% for row in techSpec.spec.value %}
+                                <div class="list-item">{{ row.text.value }}</div>
+                            {% endfor %}
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+{%- endif -%}
+{% schema %}
+    {
+        "name": "Technical Specifications",
+        "tag": "section",
+        "class": "technical-specs no-overflow-h mw",
+        "presets": [
+            {
+                "name": "Technical Specifications"
+            }
+        ]
+    }
+{% endschema %}
