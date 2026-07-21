@@ -16,7 +16,7 @@
       <div class="primary-nav" id="primary-nav">
         {% for link in linklists['new-nav-menu'].links %}
           {% assign has_children = link.links.size %}
-          <div class="nav-item {% if has_children > 0 %} has-mega{% endif %}" data-nav-item>
+          <div class="nav-item mega-open{% if has_children > 0 %} has-mega{% endif %}" data-nav-item>
             <a
               href="{{ link.url }}"
               class="nav-link prefetch-critical{% if link.active %} active{% endif %}"
@@ -35,7 +35,7 @@
             </a>
 
             {% if has_children > 0 %}
-              <div class="mega-menu" data-mega-panel>
+              <div class="mega-menu c-40" data-mega-panel>
                 <div class="mega-menu-inner">
                   <div class="mega-columns">
                     {% for col in link.links %}
@@ -70,7 +70,7 @@
                           {{- settings.mega_menu_promo_heading | default: 'The Spring Edit 2026' -}}
                         </span>
                         <span class="mega-promo-cta">
-                          {{- settings.mega_menu_promo_cta | default: 'Shop the Edit' }} →</span
+                          {{- settings.mega_menu_promo_cta | default: 'Shop the Edit' }}</span
                         >
                       </div>
                     </a>
@@ -89,10 +89,9 @@
           title="Account"
           data-router-disabled
         >
-          <svg viewBox="0 0 20 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="10" cy="6" r="5" stroke="#1A1A1A" stroke-width="1.6"/>
-            <path d="M1 21C1 16.0294 4.8 12 10 12C15.2 12 19 16.0294 19 21" stroke="#1A1A1A" stroke-width="1.6"/>
-          </svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15.4938 13.9868C17.643 12.6884 19.1134 10.3513 19.1134 7.68034C19.1134 3.5997 15.72 0.260986 11.5725 0.260986C7.42492 0.260986 4.03148 3.5997 4.03148 7.68034C4.03148 10.3884 5.50197 12.7255 7.68885 14.0239C3.01344 15.0626 0.260986 18.1416 0.260986 22.5191C0.260986 22.9271 0.600331 23.261 1.01508 23.261H22.5069C22.9216 23.261 23.261 22.9271 23.261 22.5191C23.261 18.1045 20.3577 15.0255 15.4938 13.9868ZM5.53967 7.68034C5.53967 4.41582 8.25443 1.74486 11.5725 1.74486C14.8905 1.74486 17.6052 4.41582 17.6052 7.68034C17.6052 10.9449 14.8905 13.6158 11.5725 13.6158C8.25443 13.6158 5.53967 10.9449 5.53967 7.68034ZM1.80689 21.7771C2.18394 17.5852 5.7659 15.0997 11.5725 15.0997C16.2479 15.0997 21.2626 16.8803 21.7151 21.7771H1.80689Z" fill="#010101" stroke="#010101" stroke-width="0.521956"/>
+            </svg>
         </a>
         <button
           class="search expand-hitbox"
@@ -158,60 +157,60 @@
 <div class="header-bg"></div>
 
 {% javascript %}
-document.addEventListener('DOMContentLoaded', function () {
-  var navItems = document.querySelectorAll('[data-nav-item].has-mega');
-  var CLOSE_DELAY = 200; // ms grace period
+// document.addEventListener('DOMContentLoaded', function () {
+//   var navItems = document.querySelectorAll('[data-nav-item].has-mega');
+//   var CLOSE_DELAY = 200; // ms grace period
 
-  function closeAll(except) {
-    navItems.forEach(function (item) {
-      if (item !== except) {
-        item.classList.remove('mega-open');
-      }
-    });
-  }
+//   function closeAll(except) {
+//     navItems.forEach(function (item) {
+//       if (item !== except) {
+//         item.classList.remove('mega-open');
+//       }
+//     });
+//   }
 
-  navItems.forEach(function (item) {
-    var trigger = item.querySelector('[data-mega-trigger]');
-    var panel = item.querySelector('[data-mega-panel]'); // the WHOLE panel, not links inside it
-    var timer = null;
+//   navItems.forEach(function (item) {
+//     var trigger = item.querySelector('[data-mega-trigger]');
+//     var panel = item.querySelector('[data-mega-panel]'); // the WHOLE panel, not links inside it
+//     var timer = null;
 
-    function openMenu() {
-      clearTimeout(timer);
-      closeAll(item);
-      item.classList.add('mega-open');
-    }
+//     function openMenu() {
+//       clearTimeout(timer);
+//       closeAll(item);
+//       item.classList.add('mega-open');
+//     }
 
-    function scheduleClose() {
-      clearTimeout(timer);
-      timer = setTimeout(function () {
-        item.classList.remove('mega-open');
-      }, CLOSE_DELAY);
-    }
+//     function scheduleClose() {
+//       clearTimeout(timer);
+//       timer = setTimeout(function () {
+//         item.classList.remove('mega-open');
+//       }, CLOSE_DELAY);
+//     }
 
-    // Bind to the item (trigger link) AND the panel container as a whole —
-    // not to mega-col-link, mega-col, or any inner element individually.
-    item.addEventListener('mouseenter', openMenu);
-    item.addEventListener('mouseleave', scheduleClose);
+//     // Bind to the item (trigger link) AND the panel container as a whole —
+//     // not to mega-col-link, mega-col, or any inner element individually.
+//     item.addEventListener('mouseenter', openMenu);
+//     item.addEventListener('mouseleave', scheduleClose);
 
-    if (panel) {
-      panel.addEventListener('mouseenter', openMenu);
-      panel.addEventListener('mouseleave', scheduleClose);
-    }
+//     if (panel) {
+//       panel.addEventListener('mouseenter', openMenu);
+//       panel.addEventListener('mouseleave', scheduleClose);
+//     }
 
-    if (trigger) {
-      trigger.addEventListener('click', function (e) {
-        var isOpen = item.classList.contains('mega-open');
-        e.preventDefault();
-        closeAll(item);
-        item.classList.toggle('mega-open', !isOpen);
-      });
-    }
-  });
+//     if (trigger) {
+//       trigger.addEventListener('click', function (e) {
+//         var isOpen = item.classList.contains('mega-open');
+//         e.preventDefault();
+//         closeAll(item);
+//         item.classList.toggle('mega-open', !isOpen);
+//       });
+//     }
+//   });
 
-  document.addEventListener('click', function (e) {
-    if (!e.target.closest('[data-nav-item]')) {
-      closeAll();
-    }
-  });
-});
+//   document.addEventListener('click', function (e) {
+//     if (!e.target.closest('[data-nav-item]')) {
+//       closeAll();
+//     }
+//   });
+// });
 {% endjavascript %}

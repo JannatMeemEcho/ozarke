@@ -129,12 +129,10 @@
 
     .cart-count {
         position: absolute;
-        top: 8px;
+        top: 9px;
         right: 1px;
         color: #030303;
         font-size: 10px;
-        /* width: 7px; */
-        /* height: 14px; */
         font-size: 12px;
         border-radius: 50%;
         display: flex;
@@ -169,7 +167,7 @@
     .mega-menu-inner {
         display: flex;
         gap: 64px;
-        padding: 40px 48px;
+        padding: 48px 40px;
     }
 
     .mega-columns {
@@ -213,7 +211,7 @@
     }
 
     .mega-promo {
-        width: 260px;
+        width: 320px;
         flex-shrink: 0;
         text-decoration: none;
         color: inherit;
@@ -223,36 +221,36 @@
     .mega-promo-image {
         border-radius: 2px;
         overflow: hidden;
-        margin-bottom: 12px;
+        margin-bottom: 16px;
     }
 
     .mega-promo-image img {
+                aspect-ratio: 320 / 200;
         width: 100%;
         display: block;
     }
 
     .mega-promo-text {
+        font-family: 'RiformaLLSub-Regular';
         display: flex;
         flex-direction: column;
-        gap: 2px;
+        gap: 4px;
+        font-size: 14px;
+                line-height: 17px;
+        color: #010101;
     }
 
     .mega-promo-label {
-        font-size: 11px;
         font-weight: 700;
         letter-spacing: 0.04em;
         text-transform: uppercase;
     }
 
     .mega-promo-heading {
-        font-size: 13.5px;
-        color: #1a1a1a;
     }
 
     .mega-promo-cta {
-        font-size: 13px;
         text-decoration: underline;
-        margin-top: 4px;
     }
 
     @media (max-width: 900px) {

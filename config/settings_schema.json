@@ -104,6 +104,47 @@
     ]
   },
   {
+    "name": "Mega Menu Promo",
+    "settings": [
+      {
+        "type": "header",
+        "content": "Navigation Promo Panel"
+      },
+      {
+        "type": "paragraph",
+        "content": "Controls the promo image/card shown in the mega menu dropdown (e.g. New Arrivals)."
+      },
+      {
+        "type": "image_picker",
+        "id": "mega_menu_promo_image",
+        "label": "Promo image"
+      },
+      {
+        "type": "text",
+        "id": "mega_menu_promo_label",
+        "label": "Label (small text above heading)",
+        "default": "New Arrivals"
+      },
+      {
+        "type": "text",
+        "id": "mega_menu_promo_heading",
+        "label": "Heading",
+        "default": "The Spring Edit 2026"
+      },
+      {
+        "type": "text",
+        "id": "mega_menu_promo_cta",
+        "label": "CTA text",
+        "default": "Shop the Edit"
+      },
+      {
+        "type": "url",
+        "id": "mega_menu_promo_url",
+        "label": "Link"
+      }
+    ]
+  },
+  {
     "name": "Footer",
     "settings": [
       {
