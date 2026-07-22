@@ -4,19 +4,17 @@
     visibility: visible !important;
     transform: unset !important;
     opacity: 1 !important;
-}
+    background: hsla(0,0%,94%,.98);
 
-#header.header-new {
+
     .c-40 {
-        max-width: 1440px;
+        /* max-width: 1440px;
         margin: 0 auto;
-        padding: 0 40px;
+        padding: 0 40px; */
     }
 
     /* Navbar shell */
     .navbar {
-        background: #fff;
-        border-bottom: 1px solid #ececec;
         position: relative;
         z-index: 40;
     }
@@ -25,8 +23,8 @@
         display: flex;
         align-items: center;
         justify-content: space-between;
-        height: 80px;
         gap: 24px;
+        margin: auto;
     }
 
     .logo {
@@ -35,17 +33,15 @@
     }
 
     .hammy {
-        display: none;
-        background: none;
-        border: 0;
-        cursor: pointer;
+        display: block;
+        width: 24px;
     }
 
-    /* Primary nav */
+    /* Primary nav - Hidden by default on Mobile */
     .primary-nav {
-        display: flex;
+        display: none;
         align-items: center;
-        gap: 36px;
+        gap: 32px;
         flex: 1;
         justify-content: center;
     }
@@ -65,7 +61,7 @@
         letter-spacing: 0px;
         display: flex;
         align-items: center;
-        gap: 6px;
+        gap: 5px;
         color: #010101;
         text-decoration: none;
         padding: 8px 0;
@@ -78,11 +74,7 @@
     }
 
     .nav-link.active .nav-link-title,
-    .nav-item:hover .nav-link .nav-link-title {
-        border-bottom: 2.5px solid #010101;
-        font-weight: 600;
-    }
-
+    .nav-item:hover .nav-link .nav-link-title,
     .nav-item.mega-open .nav-link .nav-link-title {
         border-bottom: 2.5px solid #010101;
         font-weight: 600;
@@ -120,7 +112,7 @@
     .secondary-links {
         display: flex;
         align-items: center;
-        gap: 20px;
+        gap: 18px;
     }
 
     .secondary-links button,
@@ -132,16 +124,19 @@
         display: flex;
     }
 
+    .account-link {
+        display: none !important;
+    }
+
     .mini-cart-trigger {
         position: relative;
     }
 
     .cart-count {
         position: absolute;
-        top: 9px;
+        top: 8.5px;
         right: 1px;
         color: #030303;
-        font-size: 10px;
         font-size: 12px;
         border-radius: 50%;
         display: flex;
@@ -157,15 +152,16 @@
         margin-bottom: 2px;
     }
 
-    .nav-link.active .icon-wrapper {
-        transform: rotate(135deg);
-
-    }
-
+    .nav-link.active .icon-wrapper,
     .nav-link:hover .icon-wrapper {
-        transform: rotate(135deg); 
+        transform: rotate(135deg);
     }
 
+    .announcement-inner {
+        font-size: 10.5px;
+    }
+
+    /* Mega menu base layout */
     .mega-menu {
         border-top: 1px solid #EAEAE6;
         background: #FFFFFF;
@@ -191,13 +187,14 @@
 
     .mega-menu-inner {
         display: flex;
-        gap: 64px;
+        align-items: flex-start;
+        gap: 40px;
         padding: 48px 40px;
     }
 
     .mega-columns {
         display: flex;
-        gap: 56px;
+        gap: 8%;
         flex: 1;
     }
 
@@ -212,7 +209,7 @@
         font-weight: 600;
         letter-spacing: 0.06em;
         text-transform: uppercase;
-        color: #1a1a1a;
+        color: #010101;
     }
 
     .mega-col-links {
@@ -229,7 +226,6 @@
     }
 
     .mega-col-link {
-
         text-decoration: none;
     }
 
@@ -284,17 +280,56 @@
         text-decoration: underline;
     }
 
-    @media (max-width: 900px) {
-        .hammy {
-            display: block;
+    /* Desktop Breakpoint (> 1024px) */
+    @media (min-width: 1025px) {
+        
+        background: #fff;
+        border-bottom: 1px solid #ececec;
+
+        .navbar>.c-40 {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+            gap: 24px;
         }
 
-        .primary-nav {
+        .hammy {
             display: none;
         }
 
+        .primary-nav {
+            display: flex;
+            gap: 24px;
+        }
+
+        .account-link {
+            display: flex !important;
+        }
+
         .announcement-inner {
-            font-size: 10.5px;
+            font-size: inherit;
+        }
+    }
+
+    /* Large Desktop Breakpoint (> 1280px) */
+    @media (min-width: 1281px) {
+        .primary-nav {
+            gap: 32px;
+        }
+
+        .secondary-links {
+            gap: 24px;
+        }
+
+        .mega-menu-inner {
+            gap: 64px;
+            padding: 48px 80px;
+        }
+
+        .mega-columns {
+            gap: 80px;
         }
     }
 }
+ 
