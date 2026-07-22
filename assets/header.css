@@ -1,6 +1,12 @@
 #header.header-new {
-    top: 40px;
+    position: sticky !important;
+    top: 0px;
+    visibility: visible !important;
+    transform: unset !important;
+    opacity: 1 !important;
+}
 
+#header.header-new {
     .c-40 {
         max-width: 1440px;
         margin: 0 auto;
@@ -60,21 +66,24 @@
         display: flex;
         align-items: center;
         gap: 6px;
-        color: #1a1a1a;
+        color: #010101;
         text-decoration: none;
         padding: 8px 0;
         white-space: nowrap;
         height: 100%;
     }
+
     .nav-link span {
         border-bottom: 2.5px solid transparent;
     }
-    /* .nav-link.active, */
-    .nav-item:hover .nav-link span {
+
+    .nav-link.active .nav-link-title,
+    .nav-item:hover .nav-link .nav-link-title {
         border-bottom: 2.5px solid #010101;
         font-weight: 600;
     }
-    .nav-item.mega-open .nav-link span {
+
+    .nav-item.mega-open .nav-link .nav-link-title {
         border-bottom: 2.5px solid #010101;
         font-weight: 600;
     }
@@ -140,7 +149,23 @@
         justify-content: center;
     }
 
-    /* Mega menu panel */
+    .nav-link .icon-wrapper {
+        width: 10px;
+        height: 10px;
+        display: inline-block;
+        transition: transform 0.5s ease-in-out;
+        margin-bottom: 2px;
+    }
+
+    .nav-link.active .icon-wrapper {
+        transform: rotate(135deg);
+
+    }
+
+    .nav-link:hover .icon-wrapper {
+        transform: rotate(135deg); 
+    }
+
     .mega-menu {
         border-top: 1px solid #EAEAE6;
         background: #FFFFFF;
@@ -156,7 +181,7 @@
         left: 50%;
         transform: translateX(-50%);
         width: 100vw;
-        pointer-events:auto;
+        pointer-events: auto;
         box-shadow: 0 24px 40px rgba(0, 0, 0, 0.08);
     }
 
@@ -175,11 +200,13 @@
         gap: 56px;
         flex: 1;
     }
-    .mega-col{
+
+    .mega-col {
         display: flex;
         flex-direction: column;
         gap: 24px;
     }
+
     .mega-col-title {
         font-size: 12px;
         font-weight: 600;
@@ -202,7 +229,7 @@
     }
 
     .mega-col-link {
-       
+
         text-decoration: none;
     }
 
@@ -225,7 +252,7 @@
     }
 
     .mega-promo-image img {
-                aspect-ratio: 320 / 200;
+        aspect-ratio: 320 / 200;
         width: 100%;
         display: block;
     }
@@ -236,20 +263,24 @@
         flex-direction: column;
         gap: 4px;
         font-size: 14px;
-                line-height: 17px;
+        line-height: 17px;
         color: #010101;
     }
 
     .mega-promo-label {
+        width: fit-content;
         font-weight: 700;
         letter-spacing: 0.04em;
         text-transform: uppercase;
     }
 
     .mega-promo-heading {
+        width: fit-content;
     }
 
     .mega-promo-cta {
+        width: fit-content;
+        text-transform: none;
         text-decoration: underline;
     }
 

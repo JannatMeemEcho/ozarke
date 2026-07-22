@@ -1,3 +1,4 @@
+{{ 'header.css' | asset_url | stylesheet_tag }}
 <header id="header" class="header-new">
   <nav class="navbar" id="navbar">
     {% comment %} <div class="navbar-backdrop" id="navbar-backdrop"><div class="inner"></div></div> {% endcomment %}
@@ -16,19 +17,19 @@
       <div class="primary-nav" id="primary-nav">
         {% for link in linklists['new-nav-menu'].links %}
           {% assign has_children = link.links.size %}
-          <div class="nav-item mega-open{% if has_children > 0 %} has-mega{% endif %}" data-nav-item>
+          <div class="nav-item{% if has_children > 0 %} has-mega{% endif %}" data-nav-item>
             <a
               href="{{ link.url }}"
-              class="nav-link prefetch-critical{% if link.active %} active{% endif %}"
+              class="nav-link prefetch-critical {% if link.active %} active {% endif %}"
               {% if has_children > 0 %}
                 data-mega-trigger
               {% endif %}
             >
-             <span>{{ link.title }}</span> 
+             <span class="nav-link-title">{{ link.title }}</span> 
               {% if has_children > 0 %}
-                <span class="">
+                <span class="icon-wrapper">
                   <svg viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M0.485352 3.54002H3.49535V0.460022H4.61535V3.54002H7.62535V4.66002H4.61535V7.74002H3.49535V4.66002H0.485352V3.54002Z" fill="#1A1A1A"/>
+                    <path d="M0.485352 3.54002H3.49535V0.460022H4.61535V3.54002H7.62535V4.66002H4.61535V7.74002H3.49535V4.66002H0.485352V3.54002Z" fill="currentcolor"/>
                   </svg>
                 </span>
               {% endif %}
@@ -157,60 +158,60 @@
 <div class="header-bg"></div>
 
 {% javascript %}
-// document.addEventListener('DOMContentLoaded', function () {
-//   var navItems = document.querySelectorAll('[data-nav-item].has-mega');
-//   var CLOSE_DELAY = 200; // ms grace period
+document.addEventListener('DOMContentLoaded', function () {
+  var navItems = document.querySelectorAll('[data-nav-item].has-mega');
+  var CLOSE_DELAY = 200; // ms grace period
 
-//   function closeAll(except) {
-//     navItems.forEach(function (item) {
-//       if (item !== except) {
-//         item.classList.remove('mega-open');
-//       }
-//     });
-//   }
+  function closeAll(except) {
+    navItems.forEach(function (item) {
+      if (item !== except) {
+        item.classList.remove('mega-open');
+      }
+    });
+  }
 
-//   navItems.forEach(function (item) {
-//     var trigger = item.querySelector('[data-mega-trigger]');
-//     var panel = item.querySelector('[data-mega-panel]'); // the WHOLE panel, not links inside it
-//     var timer = null;
+  navItems.forEach(function (item) {
+    var trigger = item.querySelector('[data-mega-trigger]');
+    var panel = item.querySelector('[data-mega-panel]'); // the WHOLE panel, not links inside it
+    var timer = null;
 
-//     function openMenu() {
-//       clearTimeout(timer);
-//       closeAll(item);
-//       item.classList.add('mega-open');
-//     }
+    function openMenu() {
+      clearTimeout(timer);
+      closeAll(item);
+      item.classList.add('mega-open');
+    }
 
-//     function scheduleClose() {
-//       clearTimeout(timer);
-//       timer = setTimeout(function () {
-//         item.classList.remove('mega-open');
-//       }, CLOSE_DELAY);
-//     }
+    function scheduleClose() {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        item.classList.remove('mega-open');
+      }, CLOSE_DELAY);
+    }
 
-//     // Bind to the item (trigger link) AND the panel container as a whole —
-//     // not to mega-col-link, mega-col, or any inner element individually.
-//     item.addEventListener('mouseenter', openMenu);
-//     item.addEventListener('mouseleave', scheduleClose);
+    // Bind to the item (trigger link) AND the panel container as a whole —
 
-//     if (panel) {
-//       panel.addEventListener('mouseenter', openMenu);
-//       panel.addEventListener('mouseleave', scheduleClose);
-//     }
+    item.addEventListener('mouseenter', openMenu);
+    item.addEventListener('mouseleave', scheduleClose);
 
-//     if (trigger) {
-//       trigger.addEventListener('click', function (e) {
-//         var isOpen = item.classList.contains('mega-open');
-//         e.preventDefault();
-//         closeAll(item);
-//         item.classList.toggle('mega-open', !isOpen);
-//       });
-//     }
-//   });
+    if (panel) {
+      panel.addEventListener('mouseenter', openMenu);
+      panel.addEventListener('mouseleave', scheduleClose);
+    }
 
-//   document.addEventListener('click', function (e) {
-//     if (!e.target.closest('[data-nav-item]')) {
-//       closeAll();
-//     }
-//   });
-// });
+    if (trigger) {
+      trigger.addEventListener('click', function (e) {
+        var isOpen = item.classList.contains('mega-open');
+        e.preventDefault();
+        closeAll(item);
+        item.classList.toggle('mega-open', !isOpen);
+      });
+    }
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('[data-nav-item]')) {
+      closeAll();
+    }
+  });
+});
 {% endjavascript %}
