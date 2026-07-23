@@ -1,7 +1,7 @@
 {{ 'header.css' | asset_url | stylesheet_tag }}
+
 <header id="header" class="header-new">
   <nav class="navbar" id="navbar">
-    {% comment %} <div class="navbar-backdrop" id="navbar-backdrop"><div class="inner"></div></div> {% endcomment %}
     <div class="c-40">
       <button class="hammy mobile-only" type="button" id="hammy">
         <svg viewBox="0 0 24 14" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -25,7 +25,7 @@
                 data-mega-trigger
               {% endif %}
             >
-             <span class="nav-link-title">{{ link.title }}</span> 
+              <span class="nav-link-title">{{ link.title }}</span>
               {% if has_children > 0 %}
                 <span class="icon-wrapper">
                   <svg viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -71,8 +71,8 @@
                           {{- settings.mega_menu_promo_heading | default: 'The Spring Edit 2026' -}}
                         </span>
                         <span class="mega-promo-cta">
-                          {{- settings.mega_menu_promo_cta | default: 'Shop the Edit' }}</span
-                        >
+                          {{- settings.mega_menu_promo_cta | default: 'Shop the Edit' -}}
+                        </span>
                       </div>
                     </a>
                   {% endif %}
@@ -92,7 +92,7 @@
         >
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M15.4938 13.9868C17.643 12.6884 19.1134 10.3513 19.1134 7.68034C19.1134 3.5997 15.72 0.260986 11.5725 0.260986C7.42492 0.260986 4.03148 3.5997 4.03148 7.68034C4.03148 10.3884 5.50197 12.7255 7.68885 14.0239C3.01344 15.0626 0.260986 18.1416 0.260986 22.5191C0.260986 22.9271 0.600331 23.261 1.01508 23.261H22.5069C22.9216 23.261 23.261 22.9271 23.261 22.5191C23.261 18.1045 20.3577 15.0255 15.4938 13.9868ZM5.53967 7.68034C5.53967 4.41582 8.25443 1.74486 11.5725 1.74486C14.8905 1.74486 17.6052 4.41582 17.6052 7.68034C17.6052 10.9449 14.8905 13.6158 11.5725 13.6158C8.25443 13.6158 5.53967 10.9449 5.53967 7.68034ZM1.80689 21.7771C2.18394 17.5852 5.7659 15.0997 11.5725 15.0997C16.2479 15.0997 21.2626 16.8803 21.7151 21.7771H1.80689Z" fill="#010101" stroke="#010101" stroke-width="0.521956"/>
-            </svg>
+          </svg>
         </a>
         <button
           class="search expand-hitbox"
@@ -112,106 +112,378 @@
           </svg>
           <span class="cart-count">0</span>
         </button>
-
-        {% comment %}
-          <button class="search expand-hitbox" aria-label="Open search" id="search-trigger">
-              <svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 23">
-                  <circle vector-effect="non-scaling-stroke" class="change-color" cx="9" cy="9" r="8" stroke="#1A1A1A" stroke-width="2"/>
-                  <path vector-effect="non-scaling-stroke" class="change-color" d="M14.6074 15.8682L20.2643 21.525" stroke="#1A1A1A" stroke-width="2"/>
-              </svg>
-          </button>
-          <button aria-label="Cart trigger" type="button" class="mini-cart-trigger expand-hitbox" id="mini-cart-trigger">
-              <svg viewBox="0 0 18 23" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect vector-effect="non-scaling-stroke" class="change-color" x="1" y="6" width="16" height="16" stroke="#1A1A1A" stroke-width="2"/>
-                  <path vector-effect="non-scaling-stroke" class="change-color" d="M13 9V1H5V9" stroke="#1A1A1A" stroke-width="2"/>
-              </svg>
-              <span class="cart-count">{{ cart.item_count }}</span>
-          </button>
-        {% endcomment %}
       </div>
     </div>
   </nav>
 </header>
 
-<div class="mobile-menu mw" id="mobile-menu">
-  <div class="menu-bg"></div>
-  <div class="inner">
-    <div class="top">
-      {% for link in linklists['main-menu'].links %}
-        <a href="{{ link.url }}" class="item">{{ link.title }}</a>
-      {% endfor %}
+<!-- Mobile Drawer Menu -->
+<div class="mobile-menu mobile-menu-new" id="mobile-menu" aria-hidden="true">
+  <div class="mobile-menu-overlay" id="mobile-menu-overlay"></div>
+
+  <div class="mobile-menu-drawer">
+    <!-- LEVEL 1: Main Categories -->
+    <div class="menu-panel is-active" data-panel="main">
+      <div class="mobile-menu-header first">
+        {% comment %}
+          <button type="button" class="mobile-menu-close" data-close-drawer aria-label="Close menu">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M18 6L6 18M6 6l12 12"/>
+            </svg>
+          </button>
+          <a href="/" class="mobile-menu-logo">
+            {% render 'mobile-menu-logo' %}
+          </a>
+        {% endcomment %}
+      </div>
+
+      <div class="mobile-menu-content">
+        <ul class="mobile-nav-list">
+          {% for link in linklists['new-nav-menu'].links %}
+            {% assign has_children = link.links.size %}
+            <li class="mobile-nav-item">
+              {% if has_children > 0 %}
+                <button type="button" class="mobile-nav-link" data-open-panel="panel-{{ forloop.index }}">
+                  <span>{{ link.title }}</span>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_156_691)">
+                    <path d="M5 14.3594L12 7.85938L5 1.35938" stroke="#010101" stroke-width="2" stroke-linecap="round"/>
+                    </g>
+                    <defs>
+                    <clipPath id="clip0_156_691">
+                    <rect width="16" height="16" fill="white"/>
+                    </clipPath>
+                    </defs>
+                  </svg>
+                </button>
+              {% else %}
+                <a href="{{ link.url }}" class="mobile-nav-link">
+                  <span>{{ link.title }}</span>
+                </a>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+
+        {% if settings.mega_menu_promo_image != blank %}
+          <div class="divider"></div>
+          <div class="mobile-menu-promo">
+            <a href="{{ settings.mega_menu_promo_url | default: '/collections/new-arrivals' }}" class="mega-promo">
+              <div class="mega-promo-image">
+                <img
+                  src="{{ settings.mega_menu_promo_image | image_url: width: 600 }}"
+                  alt="{{ settings.mega_menu_promo_heading | escape }}"
+                  width="600"
+                  height="{{ 600 | divided_by: settings.mega_menu_promo_image.aspect_ratio }}"
+                  loading="lazy"
+                >
+              </div>
+              <div class="mega-promo-text">
+                <span class="mega-promo-label">
+                  {{- settings.mega_menu_promo_label | default: 'NEW ARRIVALS' -}}
+                </span>
+                <span class="mega-promo-heading">
+                  {{- settings.mega_menu_promo_heading | default: 'The Spring Edit 2026' -}}
+                </span>
+                <span class="mega-promo-cta">
+                  {{- settings.mega_menu_promo_cta | default: 'Shop the Edit' }} &rarr;</span
+                >
+              </div>
+            </a>
+          </div>
+        {% endif %}
+      </div>
+
+      <footer class="mobile-menu-footer">
+        <!-- Primary Navigation Links -->
+        <nav class="footer-nav">
+          <a href="#" class="footer-link">Our Story</a>
+          <a href="#" class="footer-link">The Journal</a>
+          <a href="#" class="footer-link">Trade</a>
+          <a href="#" class="footer-link">Rewards</a>
+          <a href="#" class="footer-link">Contact</a>
+          <a href="#" class="footer-link">My Account</a>
+        </nav>
+
+        <!-- Divider Line -->
+        <hr class="footer-divider" />
+
+        <!-- Contact Information -->
+        <div class="footer-contact">
+          <a href="mailto:info@ozarke.com" class="contact-item">info@ozarke.com</a>
+          <a href="tel:8006047271" class="contact-item">(800) 604-7271</a>
+        </div>
+      </footer>
     </div>
-    <div class="bottom">
-      <a class="item contact-item-begin" href="mailto:{{ settings.pencil_bar_link_2 }}">
-        {{- settings.pencil_bar_link_2 -}}
-      </a>
-      <a class="item" href="tel:{{ settings.pencil_bar_link_1 }}">{{ settings.pencil_bar_link_1 }}</a>
-    </div>
-    <a
-      class="login item"
-      href="{% if customer %}{{ routes.account_url }}{% else %}{{ routes.account_login_url }}{% endif %}"
-      data-router-disabled
-      >Login</a
-    >
+
+    {% for link in linklists['new-nav-menu'].links %}
+      {% if link.links.size > 0 %}
+        <!-- LEVEL 2 PANEL -->
+        <div class="menu-panel p-2" data-panel="panel-{{ forloop.index }}">
+          <div class="mobile-menu-header">
+            <button type="button" class="mobile-menu-back" data-back-to="main">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M11 14.3594L4 7.85938L11 1.35938" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+
+              <span>{{ link.title }}</span>
+            </button>
+            <button type="button" class="mobile-menu-close" data-close-drawer aria-label="Close menu">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M18 6L6 18M6 6l12 12"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="mobile-menu-content">
+            <ul class="mobile-nav-list">
+              {% for child_link in link.links %}
+                {% assign has_subchildren = child_link.links.size %}
+                <li class="mobile-nav-item">
+                  {% if has_subchildren > 0 %}
+                    <button
+                      type="button"
+                      class="mobile-nav-link"
+                      data-open-panel="subpanel-{{ forloop.parentloop.index }}-{{ forloop.index }}"
+                    >
+                      <span>{{ child_link.title }}</span>
+                      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0_156_691)">
+                        <path d="M5 14.3594L12 7.85938L5 1.35938" stroke="#010101" stroke-width="2" stroke-linecap="round"/>
+                        </g>
+                        <defs>
+                        <clipPath id="clip0_156_691">
+                        <rect width="16" height="16" fill="white"/>
+                        </clipPath>
+                        </defs>
+                      </svg>
+                    </button>
+                  {% else %}
+                    <a href="{{ child_link.url }}" class="mobile-nav-link">
+                      <span>{{ child_link.title }}</span>
+                    </a>
+                  {% endif %}
+                </li>
+              {% endfor %}
+            </ul>
+          </div>
+        </div>
+
+        <!-- LEVEL 3 PANELS -->
+        {% for child_link in link.links %}
+          {% if child_link.links.size > 0 %}
+            <div class="menu-panel p-3" data-panel="subpanel-{{ forloop.parentloop.index }}-{{ forloop.index }}">
+              <div class="mobile-menu-header">
+                <button type="button" class="mobile-menu-back" data-back-to="panel-{{ forloop.parentloop.index }}">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M11 14.3594L4 7.85938L11 1.35938" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+
+                  <span>{{ child_link.title }}</span>
+                </button>
+                <button type="button" class="mobile-menu-close" data-close-drawer aria-label="Close menu">
+                  <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="mobile-menu-content">
+                <ul class="mobile-nav-list">
+                  {% for grandchild_link in child_link.links %}
+                    <li class="mobile-nav-item">
+                      <a href="{{ grandchild_link.url }}" class="mobile-nav-link">
+                        <span>{{ grandchild_link.title }}</span>
+                      </a>
+                    </li>
+                  {% endfor %}
+                </ul>
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      {% endif %}
+    {% endfor %}
   </div>
 </div>
-<div class="header-bg"></div>
-
 {% javascript %}
-document.addEventListener('DOMContentLoaded', function () {
-  var navItems = document.querySelectorAll('[data-nav-item].has-mega');
-  var CLOSE_DELAY = 200; // ms grace period
+  document.addEventListener('DOMContentLoaded', function () {
+    var navItems = document.querySelectorAll('[data-nav-item].has-mega');
+    var CLOSE_DELAY = 200; // ms grace period
 
-  function closeAll(except) {
-    navItems.forEach(function (item) {
-      if (item !== except) {
-        item.classList.remove('mega-open');
-      }
-    });
-  }
-
-  navItems.forEach(function (item) {
-    var trigger = item.querySelector('[data-mega-trigger]');
-    var panel = item.querySelector('[data-mega-panel]'); // the WHOLE panel, not links inside it
-    var timer = null;
-
-    function openMenu() {
-      clearTimeout(timer);
-      closeAll(item);
-      item.classList.add('mega-open');
-    }
-
-    function scheduleClose() {
-      clearTimeout(timer);
-      timer = setTimeout(function () {
-        item.classList.remove('mega-open');
-      }, CLOSE_DELAY);
-    }
-
-    // Bind to the item (trigger link) AND the panel container as a whole —
-
-    item.addEventListener('mouseenter', openMenu);
-    item.addEventListener('mouseleave', scheduleClose);
-
-    if (panel) {
-      panel.addEventListener('mouseenter', openMenu);
-      panel.addEventListener('mouseleave', scheduleClose);
-    }
-
-    if (trigger) {
-      trigger.addEventListener('click', function (e) {
-        var isOpen = item.classList.contains('mega-open');
-        e.preventDefault();
-        closeAll(item);
-        item.classList.toggle('mega-open', !isOpen);
+    function closeAll(except) {
+      navItems.forEach(function (item) {
+        if (item !== except) {
+          item.classList.remove('mega-open');
+        }
       });
     }
+
+    navItems.forEach(function (item) {
+      var trigger = item.querySelector('[data-mega-trigger]');
+      var panel = item.querySelector('[data-mega-panel]'); // the WHOLE panel, not links inside it
+      var timer = null;
+
+      function openMenu() {
+        clearTimeout(timer);
+        closeAll(item);
+        item.classList.add('mega-open');
+      }
+
+      function scheduleClose() {
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          item.classList.remove('mega-open');
+        }, CLOSE_DELAY);
+      }
+
+      // Bind to the item (trigger link) AND the panel container as a whole —
+
+      item.addEventListener('mouseenter', openMenu);
+      item.addEventListener('mouseleave', scheduleClose);
+
+      if (panel) {
+        panel.addEventListener('mouseenter', openMenu);
+        panel.addEventListener('mouseleave', scheduleClose);
+      }
+
+      if (trigger) {
+        trigger.addEventListener('click', function (e) {
+          var isOpen = item.classList.contains('mega-open');
+          e.preventDefault();
+          closeAll(item);
+          item.classList.toggle('mega-open', !isOpen);
+        });
+      }
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('[data-nav-item]')) {
+        closeAll();
+      }
+    });
   });
 
-  document.addEventListener('click', function (e) {
-    if (!e.target.closest('[data-nav-item]')) {
-      closeAll();
+  document.addEventListener('DOMContentLoaded', () => {
+    // --- DOM Elements ---
+    const mobileMenu = document.getElementById('mobile-menu');
+    const hammy = document.getElementById('hammy');
+    const overlay = document.getElementById('mobile-menu-overlay');
+    const header = document.getElementById('header');
+
+    if (!mobileMenu) return; // Guard clause if menu element doesn't exist
+
+    // Guard flag to prevent re-opening loops
+    let isClosingFromDrawer = false;
+
+    // --- Helper Functions ---
+    const resetPanels = () => {
+      const allPanels = mobileMenu.querySelectorAll('.menu-panel');
+      allPanels.forEach((panel) => panel.classList.remove('is-active'));
+
+      const mainPanel = mobileMenu.querySelector('[data-panel="main"]');
+      if (mainPanel) mainPanel.classList.add('is-active');
+    };
+
+    const openDrawer = () => {
+      mobileMenu.classList.add('is-open');
+      mobileMenu.setAttribute('aria-hidden', 'false');
+
+      if (header) {
+        header.classList.add('mobile-header-open');
+        if (window.scrollY === 0) {
+          header.classList.add('mobile-header-open-on-top');
+        }
+      }
+
+      document.body.style.overflow = 'hidden';
+    };
+
+    const closeDrawer = () => {
+      mobileMenu.classList.remove('is-open');
+      mobileMenu.setAttribute('aria-hidden', 'true');
+
+      if (header) {
+        header.classList.remove('mobile-header-open', 'mobile-header-open-on-top');
+      }
+
+      document.body.style.overflow = '';
+
+      // Reset subpanels after drawer finish closing animation
+      setTimeout(resetPanels, 300);
+    };
+
+    const triggerHammyClose = () => {
+      if (!mobileMenu.classList.contains('is-open')) return;
+
+      isClosingFromDrawer = true;
+      closeDrawer();
+
+      if (hammy) hammy.click();
+
+      isClosingFromDrawer = false;
+    };
+
+    // --- Event Listeners ---
+
+    // Hamburger Toggle
+    if (hammy) {
+      hammy.addEventListener('click', () => {
+        if (isClosingFromDrawer) return;
+
+        const isOpen = header?.classList.contains('mobile-header-open');
+        isOpen ? closeDrawer() : openDrawer();
+      });
     }
+
+    // Overlay Click
+    overlay?.addEventListener('click', triggerHammyClose);
+
+    // Delegated Clicks inside Mobile Menu (Handles Links, Close, Panel Navigation)
+    mobileMenu.addEventListener('click', (e) => {
+      // 1. Close Button
+      const closeBtn = e.target.closest('[data-close-drawer]');
+      if (closeBtn) {
+        e.preventDefault();
+        triggerHammyClose();
+        return;
+      }
+
+      // 2. Subpanel - Open
+      const openPanelBtn = e.target.closest('[data-open-panel]');
+      if (openPanelBtn) {
+        const targetId = openPanelBtn.getAttribute('data-open-panel');
+        const targetPanel = mobileMenu.querySelector(`[data-panel="${targetId}"]`);
+        targetPanel?.classList.add('is-active');
+        return;
+      }
+
+      // 3. Subpanel - Back
+      const backBtn = e.target.closest('[data-back-to]');
+      if (backBtn) {
+        const currentPanel = backBtn.closest('.menu-panel');
+        currentPanel?.classList.remove('is-active');
+        return;
+      }
+
+      // 4. Menu Links Redirection Logic
+      const link = e.target.closest('a');
+      if (link) {
+        const targetUrl = link.getAttribute('href');
+
+        if (targetUrl && targetUrl !== '#' && !targetUrl.startsWith('javascript:')) {
+          e.preventDefault();
+
+          triggerHammyClose();
+
+          // Optional delay (e.g., 200ms) if you want to let the closing transition render
+          setTimeout(() => {
+            window.location.href = targetUrl;
+          }, 0);
+        } else {
+          triggerHammyClose();
+        }
+      }
+    });
   });
-});
 {% endjavascript %}
