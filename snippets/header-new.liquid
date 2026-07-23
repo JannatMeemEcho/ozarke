@@ -124,7 +124,7 @@
   <div class="mobile-menu-drawer">
     <!-- LEVEL 1: Main Categories -->
     <div class="menu-panel is-active" data-panel="main">
-      <div class="mobile-menu-header first">
+      <div class="mobile-menu-header">
         {% comment %}
           <button type="button" class="mobile-menu-close" data-close-drawer aria-label="Close menu">
             <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
@@ -197,12 +197,14 @@
       <footer class="mobile-menu-footer">
         <!-- Primary Navigation Links -->
         <nav class="footer-nav">
-          <a href="#" class="footer-link">Our Story</a>
-          <a href="#" class="footer-link">The Journal</a>
-          <a href="#" class="footer-link">Trade</a>
-          <a href="#" class="footer-link">Rewards</a>
-          <a href="#" class="footer-link">Contact</a>
-          <a href="#" class="footer-link">My Account</a>
+          {% for link in linklists['nav-menu-two'].links %}
+            <a href="{{ link.url }}" class="footer-link">{{ link.title }}</a>
+          {% endfor %}
+          <a
+            href="{% if customer %}{{ routes.account_url }}{% else %}{{ routes.account_login_url }}{% endif %}"
+            class="footer-link"
+            >My Account</a
+          >
         </nav>
 
         <!-- Divider Line -->

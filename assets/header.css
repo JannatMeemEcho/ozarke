@@ -424,6 +424,7 @@ body:has(.menu-panel.p-2.is-active) #mobile-menu {
     z-index: 9999;
 }
 
+body:has(.mobile-menu-new.is-open) iframe#chat-button { display:none}
 /* Multi-level Navigation Panels */
 .menu-panel {
     position: absolute;
