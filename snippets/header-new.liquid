@@ -17,10 +17,10 @@
       <div class="primary-nav" id="primary-nav">
         {% for link in linklists['new-nav-menu'].links %}
           {% assign has_children = link.links.size %}
-          <div class="nav-item{% if has_children > 0 %} has-mega{% endif %}" data-nav-item>
+          <div class="nav-item {% if link.active or link.child_active %} is-active {% endif %} {% if has_children > 0 %} has-mega{% endif %}" data-nav-item>
             <a
               href="{{ link.url }}"
-              class="nav-link prefetch-critical {% if link.active %} active {% endif %}"
+              class="nav-link prefetch-critical"
               {% if has_children > 0 %}
                 data-mega-trigger
               {% endif %}
@@ -122,19 +122,8 @@
   <div class="mobile-menu-overlay" id="mobile-menu-overlay"></div>
 
   <div class="mobile-menu-drawer">
-    <!-- LEVEL 1: Main Categories -->
-    <div class="menu-panel is-active" data-panel="main">
+    <div class="menu-panel p-1 is-active" data-panel="main">
       <div class="mobile-menu-header">
-        {% comment %}
-          <button type="button" class="mobile-menu-close" data-close-drawer aria-label="Close menu">
-            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M18 6L6 18M6 6l12 12"/>
-            </svg>
-          </button>
-          <a href="/" class="mobile-menu-logo">
-            {% render 'mobile-menu-logo' %}
-          </a>
-        {% endcomment %}
       </div>
 
       <div class="mobile-menu-content">
@@ -195,7 +184,6 @@
       </div>
 
       <footer class="mobile-menu-footer">
-        <!-- Primary Navigation Links -->
         <nav class="footer-nav">
           {% for link in linklists['nav-menu-two'].links %}
             <a href="{{ link.url }}" class="footer-link">{{ link.title }}</a>
@@ -206,14 +194,11 @@
             >My Account</a
           >
         </nav>
-
-        <!-- Divider Line -->
         <hr class="footer-divider" />
 
-        <!-- Contact Information -->
         <div class="footer-contact">
-          <a href="mailto:info@ozarke.com" class="contact-item">info@ozarke.com</a>
-          <a href="tel:8006047271" class="contact-item">(800) 604-7271</a>
+          <a href="mailto:{{ settings.pencil_bar_link_2 }}" class="contact-item">{{ settings.pencil_bar_link_2 }}</a>
+          <a href="tel:{{ settings.pencil_bar_link_1 }}" class="contact-item">{{  settings.pencil_bar_link_1 }}</a>
         </div>
       </footer>
     </div>
@@ -311,7 +296,8 @@
 {% javascript %}
   document.addEventListener('DOMContentLoaded', function () {
     var navItems = document.querySelectorAll('[data-nav-item].has-mega');
-    var CLOSE_DELAY = 200; // ms grace period
+    var allNavItems = document.querySelectorAll('[data-nav-item]');
+    var CLOSE_DELAY = 200; 
 
     function closeAll(except) {
       navItems.forEach(function (item) {
@@ -321,9 +307,23 @@
       });
     }
 
+    allNavItems.forEach(function (item) {
+      var links = item.querySelectorAll('a');
+
+      links.forEach(function (link) {
+        link.addEventListener('click', function () {
+          allNavItems.forEach(function (nav) {
+            nav.classList.remove('is-active');
+          });
+          item.classList.add('is-active');
+        });
+      });
+    });
+
+    // --- MEGA MENU HOVER & TOGGLE LOGIC ---
     navItems.forEach(function (item) {
       var trigger = item.querySelector('[data-mega-trigger]');
-      var panel = item.querySelector('[data-mega-panel]'); // the WHOLE panel, not links inside it
+      var panel = item.querySelector('[data-mega-panel]');
       var timer = null;
 
       function openMenu() {
@@ -339,8 +339,6 @@
         }, CLOSE_DELAY);
       }
 
-      // Bind to the item (trigger link) AND the panel container as a whole —
-
       item.addEventListener('mouseenter', openMenu);
       item.addEventListener('mouseleave', scheduleClose);
 
@@ -352,7 +350,6 @@
       if (trigger) {
         trigger.addEventListener('click', function (e) {
           var isOpen = item.classList.contains('mega-open');
-          e.preventDefault();
           closeAll(item);
           item.classList.toggle('mega-open', !isOpen);
         });

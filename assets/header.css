@@ -66,6 +66,11 @@
         border-bottom: 2.5px solid transparent;
     }
 
+    .nav-item.is-active .nav-link .nav-link-title {
+        border-bottom: 2.5px solid #010101;
+        font-weight: 600;
+    }
+
     .nav-link.active .nav-link-title,
     .nav-item:hover .nav-link .nav-link-title,
     .nav-item.mega-open .nav-link .nav-link-title {
@@ -495,23 +500,29 @@ body:has(.mobile-menu-new.is-open) iframe#chat-button { display:none}
     gap: 12px;
 }
 
+.menu-panel.p-1 .mobile-nav-link{
+    /* font-size: 24px;    */
+}
+
 .mobile-nav-link {
     display: flex;
     align-items: center;
     justify-content: space-between;
     width: 100%;
     height: 32px;
-    /* padding: 6.5px 0; */
     font-weight: 400;
-    font-size: 24px;
+    font-size: 16px;
     line-height: 32px;
     letter-spacing: -0.8px;
-
     text-decoration: none;
     border: none;
     background: transparent;
     cursor: pointer;
     text-align: left;
+}
+
+.menu-panel.p-2 .mobile-nav-link{
+    text-transform:uppercase;
 }
 
 .mobile-menu-logo {
