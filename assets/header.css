@@ -413,7 +413,7 @@
     top: 0;
     left: 0;
     width: 100%;
-    max-width: 768px;
+    /* max-width: 768px; */
     height: 100%;
     background: #ffffff;
     transform: translateX(-100%);
